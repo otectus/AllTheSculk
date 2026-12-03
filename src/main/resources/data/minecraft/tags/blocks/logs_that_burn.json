@@ -1,0 +1,85 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "sculks_of_arda:sculk_log_log",
+      "required": false
+    },
+    {
+      "id": "sculks_of_arda:black_birch_log",
+      "required": false
+    },
+    {
+      "id": "sculks_of_arda:wisterya_log",
+      "required": false
+    },
+    {
+      "id": "sculks_of_arda:radioactive_balsa_log",
+      "required": false
+    },
+    {
+      "id": "sculks_of_arda:sculk_log_wood",
+      "required": false
+    },
+    {
+      "id": "sculks_of_arda:black_birch_wood",
+      "required": false
+    },
+    {
+      "id": "sculks_of_arda:wisterya_wood",
+      "required": false
+    },
+    {
+      "id": "sculks_of_arda:radioactive_balsa_wood",
+      "required": false
+    },
+    {
+      "id": "sculks_of_arda:stripped_sculk_log",
+      "required": false
+    },
+    {
+      "id": "sculks_of_arda:stripped_black_birch_log",
+      "required": false
+    },
+    {
+      "id": "sculks_of_arda:stripped_wisterya_log",
+      "required": false
+    },
+    {
+      "id": "sculks_of_arda:stripped_radioactive_balsa_log",
+      "required": false
+    },
+    {
+      "id": "sculks_of_arda:stripped_sculk_log_wood",
+      "required": false
+    },
+    {
+      "id": "sculks_of_arda:stripped_black_birch_wood",
+      "required": false
+    },
+    {
+      "id": "sculks_of_arda:stripped_wisterya_wood",
+      "required": false
+    },
+    {
+      "id": "sculks_of_arda:stripped_radioactive_balsa_wood",
+      "required": false
+    },
+    {
+      "id": "sculks_of_arda:sculk_resin_black_birch_log",
+      "required": false
+    },
+    {
+      "id": "sculks_of_arda:mossy_wistery_log",
+      "required": false
+    },
+    {
+      "id": "callfromthedepth_:silent_tree",
+      "required": false
+    },
+    {
+      "id": "callfromthedepth_:strippedsilenttreelog",
+      "required": false
+    }
+  ]
+}

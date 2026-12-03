@@ -1,0 +1,29 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "sculks_of_arda:radioactive_sculk",
+      "required": false
+    },
+    {
+      "id": "sculks_of_arda:radioactive_sculk_grass_block",
+      "required": false
+    },
+    {
+      "id": "sculks_of_arda:radioactive_balsa_log",
+      "required": false
+    },
+    {
+      "id": "sculks_of_arda:radioactive_balsa_wood",
+      "required": false
+    },
+    {
+      "id": "sculks_of_arda:radioactive_deep_granulite_stone_bricks",
+      "required": false
+    },
+    {
+      "id": "sculks_of_arda:radioactive_sculk_sensor",
+      "required": false
+    }
+  ]
+}

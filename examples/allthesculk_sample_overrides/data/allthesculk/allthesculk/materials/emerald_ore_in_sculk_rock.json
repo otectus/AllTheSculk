@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "family": "emerald_ore_in_sculk_rock",
+  "sources": [
+    "callfromthedepth_:depthstoneemeraldore"
+  ],
+  "contexts": [
+    "worldgen",
+    "chest_loot"
+  ],
+  "treatment": "Sample pack: Arda's emerald sculk ore is exempt and is awarded as itself. As diamond.",
+  "canonical": "deeperdarker:sculk_stone_emerald_ore",
+  "exceptions": [
+    "sculks_of_arda:emerald_sculk_ore"
+  ]
+}

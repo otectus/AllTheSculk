@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "family": "sculk_bone_lookalikes",
+  "sources": [
+    "deeperdarker:sculk_bone",
+    "sculks_of_arda:warden_claws"
+  ],
+  "contexts": [
+    "tooltips"
+  ],
+  "treatment": "Both are named \"Sculk Bone\" but feed different recipes (D&D: Sonorous Staff, Soul Elytra, Echoing Lure; Arda: sculk arms, arrows, bone blocks and glass, golden claws). Kept distinct; each carries a tooltip naming its uses."
+}

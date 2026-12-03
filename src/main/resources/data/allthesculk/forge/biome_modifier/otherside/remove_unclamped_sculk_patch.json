@@ -1,0 +1,9 @@
+{
+  "type": "forge:remove_features",
+  "biomes": [
+    "callfromthedepth_:deepdepth",
+    "callfromthedepth_:deepforest"
+  ],
+  "features": "minecraft:sculk_patch_deep_dark",
+  "steps": "underground_ores"
+}

@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "#allthesculk:habitat/open_ground",
+    "#allthesculk:habitat/temperate_woods",
+    "#allthesculk:habitat/wet_decay",
+    "callfromthedepth_:deepmagma",
+    "callfromthedepth_:strongsculkswamp",
+    "callfromthedepth_:deepdepth",
+    "callfromthedepth_:deeprot",
+    "callfromthedepth_:deepforest"
+  ]
+}

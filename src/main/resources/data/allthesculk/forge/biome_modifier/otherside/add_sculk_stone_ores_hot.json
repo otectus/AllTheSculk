@@ -1,0 +1,14 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "callfromthedepth_:deepmagma"
+  ],
+  "step": "underground_ores",
+  "features": [
+    "deeperdarker:sculk_copper",
+    "deeperdarker:sculk_redstone",
+    "deeperdarker:sculk_emerald",
+    "deeperdarker:sculk_lapis",
+    "deeperdarker:sculk_diamond"
+  ]
+}

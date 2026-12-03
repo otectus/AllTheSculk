@@ -1,0 +1,18 @@
+{
+  "structures": [
+    {
+      "structure": "sculks_of_arda:sculk_golem_boss_structure",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 72,
+    "separation": 12,
+    "salt": 1745964698,
+    "exclusion_zone": {
+      "other_set": "sculks_of_arda:shadow_hunter_structure",
+      "chunk_count": 6
+    }
+  }
+}

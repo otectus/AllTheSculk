@@ -1,0 +1,34 @@
+{
+  "criteria": {
+    "killed": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "sculks_of_arda:sculk_boss_1_t"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "item": "sculks_of_arda:sculk_crystal"
+    },
+    "title": {
+      "translate": "advancements.allthesculk.boss_sculk_golem.title"
+    },
+    "description": {
+      "translate": "advancements.allthesculk.boss_sculk_golem.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "allthesculk:route/enter_otherside"
+}

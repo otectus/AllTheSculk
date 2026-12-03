@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "family": "geology_with_a_role",
+  "sources": [
+    "callfromthedepth_:heatedstone",
+    "callfromthedepth_:marble_block",
+    "callfromthedepth_:lostsoulssand",
+    "sculks_of_arda:deep_granulite_stone",
+    "deeperdarker:gloomslate"
+  ],
+  "contexts": [
+    "worldgen"
+  ],
+  "treatment": "Distinct materials kept and concentrated: heated stone pockets (deepmagma), marble ore and lost-soul sand (Call habitats; lost-soul sand is also a guaranteed lostsoulsbiome surface), granulite deposits (Arda habitats), gloomslate (overcast columns)."
+}

@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "family": "typo",
+  "canonical": "deeperdarker:sculk_stone_diamond_ore",
+  "sources": [
+    "sculks_of_arda:diamond_sculk_oar"
+  ],
+  "treatment": "typo in a source ID"
+}

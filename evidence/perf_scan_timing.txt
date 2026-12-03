@@ -1,0 +1,17 @@
+Chunk generation + scan timing: /allthesculk scan <cx> <cz> 5 (121 chunks generated to FULL, then scanned)
+Dev dedicated server (runServer), Forge 47.4.23, -Xmx from gradle defaults, seed 20261202, fresh world each run,
+two areas per run: chunk (0,0) and chunk (40,-30), Otherside dimension. Same machine, sequential runs, 2026-12-02.
+
+Baseline = the three content mods + this mod's code with its data pack removed (Otherside placeable=4).
+base run1: 7488 7444 ms
+base run2: 7761 7281 ms
+base run3: 7678 7319 ms
+mean 7495 ms
+
+Integrated = release data (Otherside placeable=21).
+integ run1: 8584 8192 ms
+integ run2: 8585 8501 ms
+integ run3: 8695 7970 ms
+mean 8421 ms  (+12.4%)
+
+Not measured: tick-time percentiles on a populated server, peak memory, large-area pregeneration.

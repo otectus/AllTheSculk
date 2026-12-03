@@ -1,0 +1,18 @@
+{
+  "type": "callfromthedepth_:structure_feature",
+  "config": {
+    "structure": "sculks_of_arda:wisteryarock1",
+    "random_rotation": true,
+    "random_mirror": false,
+    "ignored_blocks": [
+      "minecraft:structure_block",
+      "minecraft:structure_void",
+      "minecraft:air"
+    ],
+    "offset": [
+      -3,
+      0,
+      -3
+    ]
+  }
+}

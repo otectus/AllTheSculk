@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "callfromthedepth_:poisonwater",
+      "required": false
+    },
+    {
+      "id": "callfromthedepth_:flowing_poisonwater",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "structures": [
+    {
+      "structure": "callfromthedepth_:depthstemple",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 40,
+    "separation": 16,
+    "salt": 860766415,
+    "exclusion_zone": {
+      "other_set": "sculks_of_arda:sculk_golem_boss_structure",
+      "chunk_count": 6
+    }
+  }
+}

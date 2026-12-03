@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "#allthesculk:habitat/open_ground",
+    "callfromthedepth_:deepmagma",
+    "callfromthedepth_:strongsculkswamp",
+    "callfromthedepth_:deepdepth",
+    "callfromthedepth_:deeprot",
+    "callfromthedepth_:deepforest"
+  ]
+}

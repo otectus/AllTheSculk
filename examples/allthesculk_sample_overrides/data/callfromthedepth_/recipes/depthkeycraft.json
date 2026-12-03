@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "  T",
+    " B ",
+    "H  "
+  ],
+  "key": {
+    "T": {
+      "item": "sculks_of_arda:sculk_piece"
+    },
+    "B": {
+      "item": "deeperdarker:warden_carapace"
+    },
+    "H": {
+      "item": "minecraft:echo_shard"
+    }
+  },
+  "result": {
+    "item": "callfromthedepth_:depth",
+    "count": 1
+  }
+}

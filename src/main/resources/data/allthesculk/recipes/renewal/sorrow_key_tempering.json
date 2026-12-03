@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "ingredient": {
+    "item": "allthesculk:unforged_sorrow_key"
+  },
+  "result": "callfromthedepth_:sorrowkey",
+  "experience": 5.0,
+  "cookingtime": 12000
+}

@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "family": "gold_ore_in_sculk_rock",
+  "sources": [
+    "sculks_of_arda:gold_sculk_ore",
+    "callfromthedepth_:depthstonegoldore"
+  ],
+  "contexts": [
+    "worldgen",
+    "chest_loot"
+  ],
+  "treatment": "As diamond. Call's heated stone gold ore stays as deepmagma's local host variant (exception).",
+  "canonical": "deeperdarker:sculk_stone_gold_ore",
+  "exceptions": [
+    "callfromthedepth_:heatedstonegoldore"
+  ]
+}

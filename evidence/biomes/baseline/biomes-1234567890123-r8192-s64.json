@@ -1,0 +1,32 @@
+{
+  "seed": 1234567890123,
+  "radius": 8192,
+  "step": 64,
+  "countsByY": {
+    "24": {
+      "deeperdarker:blooming_caverns": 22800,
+      "deeperdarker:deeplands": 19296,
+      "deeperdarker:echoing_forest": 8444,
+      "deeperdarker:overcast_columns": 15509
+    },
+    "56": {
+      "deeperdarker:blooming_caverns": 22800,
+      "deeperdarker:deeplands": 19296,
+      "deeperdarker:echoing_forest": 8444,
+      "deeperdarker:overcast_columns": 15509
+    },
+    "88": {
+      "deeperdarker:blooming_caverns": 22800,
+      "deeperdarker:deeplands": 19296,
+      "deeperdarker:echoing_forest": 8444,
+      "deeperdarker:overcast_columns": 15509
+    }
+  },
+  "nearest": {
+    "deeperdarker:blooming_caverns": 64,
+    "deeperdarker:deeplands": 143,
+    "deeperdarker:echoing_forest": 192,
+    "deeperdarker:overcast_columns": 0
+  },
+  "samples": 198147
+}

@@ -1,0 +1,186 @@
+{
+  "criteria": {
+    "deepdepth": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biome": "callfromthedepth_:deepdepth",
+                "dimension": "deeperdarker:otherside"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "deepforest": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biome": "callfromthedepth_:deepforest",
+                "dimension": "deeperdarker:otherside"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "forgottenforest": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biome": "callfromthedepth_:forgottenforest",
+                "dimension": "deeperdarker:otherside"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "deepamethistforest": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biome": "callfromthedepth_:deepamethistforest",
+                "dimension": "deeperdarker:otherside"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "skulkswamp": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biome": "callfromthedepth_:skulkswamp",
+                "dimension": "deeperdarker:otherside"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "strongsculkswamp": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biome": "callfromthedepth_:strongsculkswamp",
+                "dimension": "deeperdarker:otherside"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "deeprot": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biome": "callfromthedepth_:deeprot",
+                "dimension": "deeperdarker:otherside"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "lostsoulsbiome": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biome": "callfromthedepth_:lostsoulsbiome",
+                "dimension": "deeperdarker:otherside"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "deepmagma": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biome": "callfromthedepth_:deepmagma",
+                "dimension": "deeperdarker:otherside"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "item": "callfromthedepth_:soulrose"
+    },
+    "title": {
+      "translate": "advancements.allthesculk.explore_callfromthedepth.title"
+    },
+    "description": {
+      "translate": "advancements.allthesculk.explore_callfromthedepth.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "allthesculk:route/enter_otherside",
+  "requirements": [
+    [
+      "deepdepth",
+      "deepforest",
+      "forgottenforest",
+      "deepamethistforest",
+      "skulkswamp",
+      "strongsculkswamp",
+      "deeprot",
+      "lostsoulsbiome",
+      "deepmagma"
+    ]
+  ]
+}

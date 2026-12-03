@@ -1,0 +1,34 @@
+{
+  "criteria": {
+    "killed": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "sculks_of_arda:radioactive_warden"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "item": "sculks_of_arda:radioactive_sculk_piece"
+    },
+    "title": {
+      "translate": "advancements.allthesculk.boss_radioactive_warden.title"
+    },
+    "description": {
+      "translate": "advancements.allthesculk.boss_radioactive_warden.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "allthesculk:route/enter_otherside"
+}

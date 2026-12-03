@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "#allthesculk:habitat/open_ground",
+    "#allthesculk:habitat/temperate_woods",
+    "#allthesculk:habitat/crystal_fungal_caverns",
+    "#minecraft:ancientworldbiomes"
+  ]
+}

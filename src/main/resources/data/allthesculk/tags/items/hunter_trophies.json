@@ -1,0 +1,53 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "deeperdarker:sculk_bone",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:soul_dust",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:resonarium",
+      "required": false
+    },
+    {
+      "id": "sculks_of_arda:warden_claws",
+      "required": false
+    },
+    {
+      "id": "sculks_of_arda:sculk_sensor_part",
+      "required": false
+    },
+    {
+      "id": "sculks_of_arda:agile_slime_ball",
+      "required": false
+    },
+    {
+      "id": "sculks_of_arda:sacred_obsidian_shard",
+      "required": false
+    },
+    {
+      "id": "sculks_of_arda:rotten_creaking_shell",
+      "required": false
+    },
+    {
+      "id": "callfromthedepth_:lostsoulitem",
+      "required": false
+    },
+    {
+      "id": "callfromthedepth_:blockofbones",
+      "required": false
+    },
+    {
+      "id": "callfromthedepth_:sculkhearth",
+      "required": false
+    },
+    {
+      "id": "callfromthedepth_:jawsapple",
+      "required": false
+    }
+  ]
+}

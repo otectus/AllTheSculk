@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "#allthesculk:habitat/open_ground",
+    "#allthesculk:habitat/soul_and_heat",
+    "#allthesculk:habitat/wet_decay",
+    "callfromthedepth_:deepdepth",
+    "callfromthedepth_:deepmagma",
+    "callfromthedepth_:deeprot",
+    "callfromthedepth_:deepforest"
+  ]
+}

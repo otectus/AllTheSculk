@@ -1,0 +1,26 @@
+{
+  "criteria": {
+    "entered": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "deeperdarker:otherside"
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "item": "deeperdarker:echo_log"
+    },
+    "title": {
+      "translate": "advancements.allthesculk.enter_otherside.title"
+    },
+    "description": {
+      "translate": "advancements.allthesculk.enter_otherside.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "allthesculk:route/open_the_way"
+}

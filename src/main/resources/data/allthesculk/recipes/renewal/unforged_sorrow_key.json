@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " M ",
+    "MSM",
+    " H "
+  ],
+  "key": {
+    "M": {
+      "item": "callfromthedepth_:marble_gem"
+    },
+    "S": {
+      "item": "callfromthedepth_:immemorialscrap"
+    },
+    "H": {
+      "item": "callfromthedepth_:heatedstone"
+    }
+  },
+  "result": {
+    "item": "allthesculk:unforged_sorrow_key",
+    "count": 1
+  }
+}

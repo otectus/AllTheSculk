@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "callfromthedepth_:stone_of_sacrificial",
+      "required": false
+    },
+    {
+      "id": "callfromthedepth_:corruptedstone",
+      "required": false
+    },
+    {
+      "id": "callfromthedepth_:darkstone",
+      "required": false
+    }
+  ]
+}

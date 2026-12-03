@@ -1,0 +1,168 @@
+{
+  "criteria": {
+    "sculk_plains": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biome": "sculks_of_arda:sculk_plains",
+                "dimension": "deeperdarker:otherside"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "sculk_deserts": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biome": "sculks_of_arda:sculk_deserts",
+                "dimension": "deeperdarker:otherside"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "black_birch_forest": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biome": "sculks_of_arda:black_birch_forest",
+                "dimension": "deeperdarker:otherside"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "sculk_woods": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biome": "sculks_of_arda:sculk_woods",
+                "dimension": "deeperdarker:otherside"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "wisterya_forest": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biome": "sculks_of_arda:wisterya_forest",
+                "dimension": "deeperdarker:otherside"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "mushroom_sculk_forest": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biome": "sculks_of_arda:mushroom_sculk_forest",
+                "dimension": "deeperdarker:otherside"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "radioactive_balsa_forest": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biome": "sculks_of_arda:radioactive_balsa_forest",
+                "dimension": "deeperdarker:otherside"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "soul_sculk_plains": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biome": "sculks_of_arda:soul_sculk_plains",
+                "dimension": "deeperdarker:otherside"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "item": "sculks_of_arda:sculk_flower"
+    },
+    "title": {
+      "translate": "advancements.allthesculk.explore_sculks_of_arda.title"
+    },
+    "description": {
+      "translate": "advancements.allthesculk.explore_sculks_of_arda.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "allthesculk:route/enter_otherside",
+  "requirements": [
+    [
+      "sculk_plains",
+      "sculk_deserts",
+      "black_birch_forest",
+      "sculk_woods",
+      "wisterya_forest",
+      "mushroom_sculk_forest",
+      "radioactive_balsa_forest",
+      "soul_sculk_plains"
+    ]
+  ]
+}

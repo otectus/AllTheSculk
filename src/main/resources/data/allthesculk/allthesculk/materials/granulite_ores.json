@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "family": "granulite_ores",
+  "sources": [
+    "sculks_of_arda:deep_granulite_diamond_ore",
+    "sculks_of_arda:deep_granulite_gold_ore",
+    "sculks_of_arda:deep_granulite_emerald_ore"
+  ],
+  "contexts": [
+    "worldgen"
+  ],
+  "treatment": "Generic minerals in Arda's granulite no longer generate as veins in the Otherside (budget held by sculk stone ores). Granulite itself, sculkerite, amethyst and ancient debris in granulite are kept as Arda's distinctive deposits, and diamond ore stays as the alternate lining of Arda's granulite diamond geodes (a distinctive formation).",
+  "exceptions": [
+    "sculks_of_arda:deep_granulite_sculkerite_ore",
+    "sculks_of_arda:deep_granulite_amethys_ore",
+    "sculks_of_arda:deep_granulite_ancient_debris_ore"
+  ]
+}

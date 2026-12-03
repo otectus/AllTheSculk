@@ -1,0 +1,11 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "sculks_of_arda:mushroom_sculk_forest"
+  ],
+  "step": "vegetal_decoration",
+  "features": [
+    "allthesculk:otherside/arda_mushroom_sculk_forest_tree",
+    "allthesculk:otherside/arda_tall_sculk_mushroom"
+  ]
+}

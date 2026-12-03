@@ -1,0 +1,160 @@
+buildscript {
+    repositories { maven { url = 'https://maven.minecraftforge.net/' }; mavenCentral() }
+    dependencies { classpath 'org.spongepowered:mixingradle:0.7.38' }
+}
+plugins {
+    id 'eclipse'
+    id 'net.minecraftforge.gradle' version '6.0.54'
+}
+// One narrow mixin: the Otherside structure exclusion tag (Structure#findValidGenerationPoint). See docs/ARCHITECTURE.md.
+apply plugin: 'org.spongepowered.mixin'
+
+version = mod_version
+group = mod_group
+base { archivesName = "${mod_archive}-${minecraft_version}" }
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+
+mixin {
+    add sourceSets.main, "${mod_id}.refmap.json"
+    config "${mod_id}.mixins.json"
+}
+
+sourceSets {
+    // GameTests and the opt-in measurement harness. Never shipped.
+    gameTest {
+        compileClasspath += sourceSets.main.output + sourceSets.main.compileClasspath
+        runtimeClasspath += sourceSets.main.output + sourceSets.main.runtimeClasspath
+    }
+}
+
+minecraft {
+    mappings channel: 'official', version: minecraft_version
+    copyIdeResources = true
+    runs {
+        configureEach {
+            workingDirectory project.file('run')
+            property 'forge.logging.console.level', 'info'
+            property 'forge.enabledGameTestNamespaces', mod_id
+            property 'mixin.env.remapRefMap', 'true'
+            property 'mixin.env.refMapRemappingFile', "${projectDir}/build/createSrgToMcp/output.srg"
+            mods { allthesculk { source sourceSets.main } }
+        }
+        client {
+            if (project.hasProperty('devCommands')) property 'allthesculk.devCommands', project.property('devCommands')
+            if (project.hasProperty('musicTrace')) property 'allthesculk.musicTrace', 'true'
+            if (project.hasProperty('quickPlay')) {
+                args '--quickPlaySingleplayer', project.property('quickPlay')
+                property 'allthesculk.devAutoConfirm', 'true'
+            }
+            if (project.hasProperty('examplePack')) {
+                property 'allthesculk.examplePack', file('examples/allthesculk_sample_overrides').absolutePath
+            }
+        }
+        // Dedicated-server boot check: its own directory so it never shares a world with the client.
+        server {
+            workingDirectory project.file(project.findProperty('serverDirectory') ?: 'run-server')
+            args '--nogui'
+            if (project.hasProperty('autostopTicks')) property 'allthesculk.autostopTicks', project.property('autostopTicks')
+            if (project.hasProperty('devCommands')) property 'allthesculk.devCommands', project.property('devCommands')
+        }
+        gameTestServer {
+            workingDirectory project.file(project.findProperty('gameTestDirectory') ?: 'run-gametest')
+            property 'allthesculk.examplesDir', file('examples').absolutePath
+            mods { allthesculk { source sourceSets.gameTest } }
+        }
+    }
+}
+
+repositories {
+    maven {
+        name = 'BlameJared (JEI)'
+        url = 'https://maven.blamejared.com/'
+        content { includeGroup 'mezz.jei' }
+    }
+    maven {
+        url = 'https://api.modrinth.com/maven'
+        content { includeGroup 'maven.modrinth' }
+    }
+    maven {
+        url = 'https://www.cursemaven.com'
+        content { includeGroup 'curse.maven' }
+    }
+    maven {
+        name = 'GeckoLib'
+        url = 'https://dl.cloudsmith.io/public/geckolib3/geckolib/maven/'
+        content { includeGroupByRegex 'software\\.bernie.*' }
+    }
+}
+
+configurations {
+    // The three pinned upstream archives exactly as distributed (not remapped), used only for hash verification.
+    upstreamPins { transitive = false }
+}
+
+dependencies {
+    minecraft "net.minecraftforge:forge:${minecraft_version}-${forge_version}"
+    annotationProcessor 'org.spongepowered:mixin:0.8.5:processor'
+
+    implementation fg.deobf(deeperdarker_coord)
+    implementation fg.deobf(callfromthedepth_coord)
+    implementation fg.deobf(sculks_of_arda_coord)
+    runtimeOnly fg.deobf("software.bernie.geckolib:geckolib-forge-${minecraft_version}:${geckolib_version}")
+
+    // Optional JEI plugin (client/compat/jei). -PnoJei leaves JEI out of the dev runtime.
+    compileOnly fg.deobf("mezz.jei:jei-${minecraft_version}-common-api:${jei_version}")
+    compileOnly fg.deobf("mezz.jei:jei-${minecraft_version}-forge-api:${jei_version}")
+    if (!project.hasProperty('noJei')) {
+        runtimeOnly fg.deobf("mezz.jei:jei-${minecraft_version}-forge:${jei_version}")
+    }
+
+    upstreamPins deeperdarker_coord
+    upstreamPins callfromthedepth_coord
+    upstreamPins sculks_of_arda_coord
+}
+
+// Fails the build if any resolved upstream archive differs from the file named in the handoff.
+tasks.register('verifyUpstreamPins') {
+    group = 'verification'
+    def expected = [
+        (deeperdarker_coord): deeperdarker_sha256,
+        (callfromthedepth_coord): callfromthedepth_sha256,
+        (sculks_of_arda_coord): sculks_of_arda_sha256,
+    ]
+    inputs.files(configurations.upstreamPins)
+    doLast {
+        def artifacts = configurations.upstreamPins.resolvedConfiguration.resolvedArtifacts
+        expected.each { coord, sha ->
+            def parts = coord.split(':')
+            def art = artifacts.find { it.moduleVersion.id.group == parts[0] && it.moduleVersion.id.name == parts[1] }
+            if (art == null) throw new GradleException("Upstream pin not resolved: ${coord}")
+            def digest = java.security.MessageDigest.getInstance('SHA-256').digest(art.file.bytes).encodeHex().toString()
+            if (digest != sha) throw new GradleException("Upstream pin mismatch for ${coord}: got ${digest}, expected ${sha}")
+            logger.lifecycle("verified ${coord} ${digest}")
+        }
+    }
+}
+tasks.named('compileJava') { dependsOn 'verifyUpstreamPins' }
+
+tasks.named('processResources', ProcessResources).configure {
+    def properties = [mod_id: mod_id, mod_name: mod_name, mod_version: mod_version, mod_license: mod_license,
+                      mod_authors: mod_authors, minecraft_version_range: minecraft_version_range,
+                      forge_version_range: forge_version_range, loader_version_range: loader_version_range,
+                      deeperdarker_version_range: deeperdarker_version_range,
+                      callfromthedepth_version_range: callfromthedepth_version_range,
+                      sculks_of_arda_version_range: sculks_of_arda_version_range,
+                      jei_version_range: jei_version_range]
+    inputs.properties properties
+    filesMatching('META-INF/mods.toml') { expand properties }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+tasks.named('jar', Jar).configure {
+    manifest.attributes('Specification-Title': mod_id, 'Specification-Vendor': mod_authors,
+                        'Specification-Version': '1', 'Implementation-Title': project.name,
+                        'Implementation-Version': mod_version, 'Implementation-Vendor': mod_authors,
+                        'MixinConfigs': "${mod_id}.mixins.json")
+    finalizedBy 'reobfJar'
+}

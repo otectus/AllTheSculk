@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "#allthesculk:habitat/open_ground",
+    "#allthesculk:habitat/temperate_woods",
+    "#minecraft:ancientworldbiomes"
+  ]
+}

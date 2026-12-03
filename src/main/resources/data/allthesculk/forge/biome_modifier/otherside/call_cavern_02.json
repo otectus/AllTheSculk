@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "callfromthedepth_:strongsculkswamp"
+  ],
+  "step": "surface_structures",
+  "features": [
+    "allthesculk:otherside/call_swampstrong"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "family": "iron_coal_lapis_in_sculk_rock",
+  "sources": [
+    "callfromthedepth_:deepironore"
+  ],
+  "contexts": [
+    "worldgen"
+  ],
+  "treatment": "Generation only: Call's deepstone iron (and coal/lapis, same treatment) no longer generate in the Otherside; Deeper and Darker's sculk stone ores carry those budgets. Heated stone ores stay in deepmagma pockets.",
+  "canonical": "deeperdarker:sculk_stone_iron_ore",
+  "exceptions": [
+    "callfromthedepth_:heatedstoneironore",
+    "callfromthedepth_:heatedstonecoalore"
+  ]
+}

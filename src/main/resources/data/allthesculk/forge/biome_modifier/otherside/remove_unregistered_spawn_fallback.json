@@ -1,0 +1,8 @@
+{
+  "type": "forge:remove_spawns",
+  "biomes": [
+    "callfromthedepth_:deepforest",
+    "callfromthedepth_:deepdepth"
+  ],
+  "entity_types": "minecraft:pig"
+}

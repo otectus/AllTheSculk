@@ -1,0 +1,15 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "callfromthedepth_:deepdepth",
+    "callfromthedepth_:deepforest",
+    "callfromthedepth_:forgottenforest",
+    "callfromthedepth_:skulkswamp",
+    "callfromthedepth_:strongsculkswamp",
+    "callfromthedepth_:deeprot",
+    "callfromthedepth_:lostsoulsbiome",
+    "callfromthedepth_:deepmagma"
+  ],
+  "step": "underground_ores",
+  "features": "allthesculk:otherside/call_immemorial_debris"
+}

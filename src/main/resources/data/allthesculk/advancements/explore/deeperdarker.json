@@ -1,0 +1,96 @@
+{
+  "criteria": {
+    "deeplands": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biome": "deeperdarker:deeplands",
+                "dimension": "deeperdarker:otherside"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "overcast_columns": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biome": "deeperdarker:overcast_columns",
+                "dimension": "deeperdarker:otherside"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "echoing_forest": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biome": "deeperdarker:echoing_forest",
+                "dimension": "deeperdarker:otherside"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "blooming_caverns": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biome": "deeperdarker:blooming_caverns",
+                "dimension": "deeperdarker:otherside"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "item": "deeperdarker:echo_sapling"
+    },
+    "title": {
+      "translate": "advancements.allthesculk.explore_deeperdarker.title"
+    },
+    "description": {
+      "translate": "advancements.allthesculk.explore_deeperdarker.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "allthesculk:route/enter_otherside",
+  "requirements": [
+    [
+      "deeplands",
+      "overcast_columns",
+      "echoing_forest",
+      "blooming_caverns"
+    ]
+  ]
+}

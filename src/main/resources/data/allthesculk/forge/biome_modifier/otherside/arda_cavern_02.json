@@ -1,0 +1,11 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "sculks_of_arda:radioactive_balsa_forest"
+  ],
+  "step": "vegetal_decoration",
+  "features": [
+    "allthesculk:otherside/arda_radioactive_balsa_forest_tree",
+    "allthesculk:otherside/arda_radioactive_sculk_spawn_p"
+  ]
+}

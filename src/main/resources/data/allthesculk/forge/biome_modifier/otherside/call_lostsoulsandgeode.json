@@ -1,0 +1,9 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "callfromthedepth_:deepforest",
+    "callfromthedepth_:forgottenforest"
+  ],
+  "step": "surface_structures",
+  "features": "allthesculk:otherside/call_lostsoulsandgeode"
+}

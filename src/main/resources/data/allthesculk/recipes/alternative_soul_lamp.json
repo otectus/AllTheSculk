@@ -1,0 +1,33 @@
+{
+  "conditions": [
+    {
+      "type": "allthesculk:config",
+      "option": "alternativeSoulLamp"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "NPN",
+    "DFD",
+    "NPN"
+  ],
+  "key": {
+    "N": {
+      "item": "minecraft:iron_nugget"
+    },
+    "P": {
+      "item": "sculks_of_arda:sculk_piece"
+    },
+    "D": {
+      "item": "deeperdarker:soul_dust"
+    },
+    "F": {
+      "item": "callfromthedepth_:fullsoul"
+    }
+  },
+  "result": {
+    "item": "callfromthedepth_:soullight",
+    "count": 1
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "criteria": {
+    "opened": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "item": "deeperdarker:sculk_stone"
+    },
+    "title": {
+      "translate": "advancements.allthesculk.open_the_way.title"
+    },
+    "description": {
+      "translate": "advancements.allthesculk.open_the_way.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "allthesculk:route/craft_key"
+}

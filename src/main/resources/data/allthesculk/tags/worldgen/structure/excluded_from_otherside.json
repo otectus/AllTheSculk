@@ -1,0 +1,41 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "minecraft:mineshaft",
+      "required": false
+    },
+    {
+      "id": "minecraft:mineshaft_mesa",
+      "required": false
+    },
+    {
+      "id": "minecraft:buried_treasure",
+      "required": false
+    },
+    {
+      "id": "minecraft:nether_fossil",
+      "required": false
+    },
+    {
+      "id": "minecraft:monument",
+      "required": false
+    },
+    {
+      "id": "minecraft:ruined_portal_nether",
+      "required": false
+    },
+    {
+      "id": "sculks_of_arda:wisterya_rock_spawn",
+      "required": false
+    },
+    {
+      "id": "sculks_of_arda:wisterya_rock_2_spawn",
+      "required": false
+    },
+    {
+      "id": "sculks_of_arda:wisterya_tree_spawn",
+      "required": false
+    }
+  ]
+}

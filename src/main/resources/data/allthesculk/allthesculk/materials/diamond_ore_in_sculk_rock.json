@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "family": "diamond_ore_in_sculk_rock",
+  "sources": [
+    "sculks_of_arda:diamond_sculk_ore",
+    "callfromthedepth_:deepdiamondore"
+  ],
+  "contexts": [
+    "worldgen",
+    "chest_loot"
+  ],
+  "treatment": "Otherside generation uses only sculk stone diamond ore (Call/Arda placements removed); Ancient City chest awards of Arda's block become the canonical block. Placed legacy blocks keep their own drops: Call and Arda drop exactly 1 diamond with no Fortune or Silk Touch handling, the canonical block follows vanilla (Fortune, Silk Touch, XP).",
+  "canonical": "deeperdarker:sculk_stone_diamond_ore"
+}

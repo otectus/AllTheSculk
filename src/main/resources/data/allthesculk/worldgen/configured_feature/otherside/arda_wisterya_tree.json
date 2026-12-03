@@ -1,0 +1,18 @@
+{
+  "type": "callfromthedepth_:structure_feature",
+  "config": {
+    "structure": "sculks_of_arda:wisa1",
+    "random_rotation": false,
+    "random_mirror": false,
+    "ignored_blocks": [
+      "minecraft:structure_block",
+      "minecraft:structure_void",
+      "minecraft:air"
+    ],
+    "offset": [
+      -8,
+      0,
+      -8
+    ]
+  }
+}

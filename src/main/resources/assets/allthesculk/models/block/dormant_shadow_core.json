@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "allthesculk:block/dormant_shadow_core"
+  }
+}

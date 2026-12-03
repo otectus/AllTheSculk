@@ -1,0 +1,13 @@
+{
+  "type": "allthesculk:canonical_award",
+  "conditions": [
+    {
+      "condition": "forge:loot_table_id",
+      "loot_table_id": "minecraft:chests/ancient_city"
+    }
+  ],
+  "mapping": {
+    "sculks_of_arda:diamond_sculk_ore": "deeperdarker:sculk_stone_diamond_ore",
+    "sculks_of_arda:gold_sculk_ore": "deeperdarker:sculk_stone_gold_ore"
+  }
+}

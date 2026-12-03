@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "family": "base_deep_rock",
+  "sources": [
+    "callfromthedepth_:deepstone"
+  ],
+  "contexts": [
+    "worldgen",
+    "recipes"
+  ],
+  "treatment": "Sculk stone is the Otherside's rock (drops cobbled sculk stone). Call's deepstone is legacy: still obtainable by smelting rotted depth stone (deeprot floors), still drops itself; cobbled sculk stone also smelts into Call's depth brick and counts as stone for tools and furnaces.",
+  "canonical": "deeperdarker:sculk_stone"
+}

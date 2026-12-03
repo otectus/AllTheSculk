@@ -1,0 +1,18 @@
+{
+  "structures": [
+    {
+      "structure": "callfromthedepth_:ancientcitadel",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 56,
+    "separation": 16,
+    "salt": 529222336,
+    "exclusion_zone": {
+      "other_set": "callfromthedepth_:ancientprison",
+      "chunk_count": 6
+    }
+  }
+}

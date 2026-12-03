@@ -1,0 +1,23 @@
+{
+  "type": "forge:remove_features",
+  "biomes": [
+    "deeperdarker:deeplands",
+    "deeperdarker:overcast_columns",
+    "deeperdarker:echoing_forest",
+    "deeperdarker:blooming_caverns",
+    "callfromthedepth_:deepdepth",
+    "callfromthedepth_:deepforest",
+    "callfromthedepth_:forgottenforest",
+    "callfromthedepth_:deepamethistforest",
+    "callfromthedepth_:skulkswamp",
+    "callfromthedepth_:strongsculkswamp",
+    "callfromthedepth_:deeprot",
+    "callfromthedepth_:lostsoulsbiome",
+    "callfromthedepth_:deepmagma"
+  ],
+  "features": [
+    "sculks_of_arda:ancient_granite_wall",
+    "sculks_of_arda:sculk_eye_block"
+  ],
+  "steps": "underground_ores"
+}

@@ -1,0 +1,34 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_unforged_sorrow_key": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "allthesculk:unforged_sorrow_key"
+            ]
+          }
+        ]
+      }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "allthesculk:renewal/sorrow_key_tempering"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_unforged_sorrow_key",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "allthesculk:renewal/sorrow_key_tempering"
+    ]
+  }
+}

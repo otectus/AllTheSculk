@@ -1,0 +1,18 @@
+{
+  "structures": [
+    {
+      "structure": "callfromthedepth_:ancientsacrificialbastion",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 40,
+    "separation": 16,
+    "salt": 1476898825,
+    "exclusion_zone": {
+      "other_set": "callfromthedepth_:depthstemple",
+      "chunk_count": 6
+    }
+  }
+}

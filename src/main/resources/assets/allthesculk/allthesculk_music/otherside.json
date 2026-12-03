@@ -1,0 +1,245 @@
+{
+  "dimensions": [
+    "deeperdarker:otherside"
+  ],
+  "timing": {
+    "first_delay": [
+      8,
+      20
+    ],
+    "gap": [
+      30,
+      90
+    ],
+    "fade_in": 4,
+    "fade_out": 8,
+    "habitat_switch": 20,
+    "boss_fade_in": 2,
+    "boss_fade_out": 6,
+    "boss_linger": 8,
+    "boss_resume": [
+      10,
+      20
+    ]
+  },
+  "tracks": {
+    "deeperdarker:music.otherside.deeplands": {
+      "gain": 0.785,
+      "lufs": -15.9
+    },
+    "deeperdarker:music.otherside.overcast_columns": {
+      "gain": 0.759,
+      "lufs": -15.6
+    },
+    "minecraft:music.overworld.deep_dark": {
+      "gain": 0.767,
+      "lufs": -15.7
+    },
+    "callfromthedepth_:memory": {
+      "gain": 0.912,
+      "lufs": -17.2
+    },
+    "deeperdarker:music.otherside.echoing_forest": {
+      "gain": 0.861,
+      "lufs": -16.7
+    },
+    "callfromthedepth_:forgotten_chants": {
+      "gain": 1.0,
+      "lufs": -32.1
+    },
+    "callfromthedepth_:lost_harmony": {
+      "gain": 1.0,
+      "lufs": -35.3
+    },
+    "callfromthedepth_:hymn_for_the_lost_souls": {
+      "gain": 0.468,
+      "lufs": -11.4
+    },
+    "callfromthedepth_:agony_soul_boss_music_2": {
+      "gain": 1.0,
+      "lufs": -22.1
+    },
+    "callfromthedepth_:marble_knight_boss_music": {
+      "gain": 1.0,
+      "lufs": -16.6
+    },
+    "callfromthedepth_:sbm1": {
+      "gain": 0.61,
+      "lufs": -11.7
+    },
+    "callfromthedepth_:sbm2": {
+      "gain": 0.589,
+      "lufs": -11.4
+    },
+    "callfromthedepth_:dark_spawn_revelations": {
+      "gain": 1.0,
+      "lufs": -29.4
+    },
+    "callfromthedepth_:rn6_lostharmony": {
+      "gain": 1.0,
+      "lufs": -34.9
+    },
+    "callfromthedepth_:ctf8l2n11s": {
+      "gain": 1.0,
+      "lufs": -17.9
+    }
+  },
+  "pools": [
+    {
+      "habitat": "allthesculk:habitat/open_ground",
+      "tracks": [
+        {
+          "sound": "deeperdarker:music.otherside.deeplands",
+          "weight": 3
+        },
+        {
+          "sound": "deeperdarker:music.otherside.overcast_columns",
+          "weight": 2
+        },
+        {
+          "sound": "minecraft:music.overworld.deep_dark",
+          "weight": 2
+        },
+        {
+          "sound": "callfromthedepth_:memory",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "habitat": "allthesculk:habitat/temperate_woods",
+      "tracks": [
+        {
+          "sound": "deeperdarker:music.otherside.echoing_forest",
+          "weight": 3
+        },
+        {
+          "sound": "callfromthedepth_:forgotten_chants",
+          "weight": 2
+        },
+        {
+          "sound": "callfromthedepth_:memory",
+          "weight": 2
+        },
+        {
+          "sound": "deeperdarker:music.otherside.deeplands",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "habitat": "allthesculk:habitat/crystal_fungal_caverns",
+      "tracks": [
+        {
+          "sound": "deeperdarker:music.otherside.echoing_forest",
+          "weight": 2
+        },
+        {
+          "sound": "minecraft:music.overworld.deep_dark",
+          "weight": 2
+        },
+        {
+          "sound": "callfromthedepth_:lost_harmony",
+          "weight": 2
+        },
+        {
+          "sound": "callfromthedepth_:memory",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "habitat": "allthesculk:habitat/wet_decay",
+      "tracks": [
+        {
+          "sound": "deeperdarker:music.otherside.overcast_columns",
+          "weight": 2
+        },
+        {
+          "sound": "callfromthedepth_:forgotten_chants",
+          "weight": 2
+        },
+        {
+          "sound": "minecraft:music.overworld.deep_dark",
+          "weight": 1
+        },
+        {
+          "sound": "deeperdarker:music.otherside.echoing_forest",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "habitat": "allthesculk:habitat/soul_and_heat",
+      "tracks": [
+        {
+          "sound": "callfromthedepth_:hymn_for_the_lost_souls",
+          "weight": 2
+        },
+        {
+          "sound": "deeperdarker:music.otherside.overcast_columns",
+          "weight": 2
+        },
+        {
+          "sound": "callfromthedepth_:forgotten_chants",
+          "weight": 2
+        },
+        {
+          "sound": "deeperdarker:music.otherside.deeplands",
+          "weight": 1
+        }
+      ]
+    }
+  ],
+  "fallback": "allthesculk:habitat/open_ground",
+  "bosses": [
+    {
+      "entity": "callfromthedepth_:agonysoul",
+      "sound": "callfromthedepth_:agony_soul_boss_music_2",
+      "range": 64,
+      "priority": 1
+    },
+    {
+      "entity": "callfromthedepth_:injured_ancient_guard",
+      "sound": "callfromthedepth_:marble_knight_boss_music",
+      "range": 64,
+      "priority": 1
+    },
+    {
+      "entity": "callfromthedepth_:deepdarkestspawn",
+      "sound": "callfromthedepth_:sbm1",
+      "range": 72,
+      "priority": 1
+    },
+    {
+      "entity": "callfromthedepth_:deepdarkestspwansecondphase",
+      "sound": "callfromthedepth_:sbm2",
+      "range": 72,
+      "priority": 2
+    },
+    {
+      "entity": "sculks_of_arda:sculk_boss_1_t",
+      "sound": "callfromthedepth_:dark_spawn_revelations",
+      "range": 64,
+      "priority": 1
+    },
+    {
+      "entity": "sculks_of_arda:shadow_hunter",
+      "sound": "callfromthedepth_:rn6_lostharmony",
+      "range": 64,
+      "priority": 1
+    },
+    {
+      "entity": "sculks_of_arda:radioactive_warden",
+      "sound": "callfromthedepth_:ctf8l2n11s",
+      "range": 64,
+      "priority": 1
+    },
+    {
+      "entity": "deeperdarker:stalker",
+      "sound": "",
+      "range": 32,
+      "priority": 0
+    }
+  ]
+}

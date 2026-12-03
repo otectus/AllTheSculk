@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.otectus.allthesculk.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "allthesculk.refmap.json",
+  "mixins": [
+    "StructureMixin",
+    "WorldDimensionsMixin",
+    "compat.DepthPortalBlockMixin",
+    "compat.SculkWorldPortalBlockMixin"
+  ],
+  "client": [],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

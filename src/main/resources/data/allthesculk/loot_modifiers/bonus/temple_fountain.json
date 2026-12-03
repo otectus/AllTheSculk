@@ -1,0 +1,10 @@
+{
+  "type": "allthesculk:add_table",
+  "conditions": [
+    {
+      "condition": "forge:loot_table_id",
+      "loot_table_id": "deeperdarker:chests/ancient_temple_fountain"
+    }
+  ],
+  "table": "allthesculk:bonus/temple_building_stone"
+}

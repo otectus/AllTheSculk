@@ -1,0 +1,42 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": [
+    "callfromthedepth_:deepdepth",
+    "callfromthedepth_:deepforest",
+    "callfromthedepth_:forgottenforest",
+    "callfromthedepth_:deepamethistforest",
+    "callfromthedepth_:skulkswamp",
+    "callfromthedepth_:strongsculkswamp",
+    "callfromthedepth_:deeprot",
+    "callfromthedepth_:lostsoulsbiome",
+    "callfromthedepth_:deepmagma",
+    "sculks_of_arda:sculk_plains",
+    "sculks_of_arda:sculk_deserts",
+    "sculks_of_arda:black_birch_forest",
+    "sculks_of_arda:sculk_woods",
+    "sculks_of_arda:wisterya_forest",
+    "sculks_of_arda:mushroom_sculk_forest",
+    "sculks_of_arda:radioactive_balsa_forest",
+    "sculks_of_arda:soul_sculk_plains"
+  ],
+  "spawners": [
+    {
+      "type": "deeperdarker:shattered",
+      "weight": 4,
+      "minCount": 1,
+      "maxCount": 2
+    },
+    {
+      "type": "deeperdarker:sculk_snapper",
+      "weight": 3,
+      "minCount": 1,
+      "maxCount": 2
+    },
+    {
+      "type": "deeperdarker:sculk_centipede",
+      "weight": 2,
+      "minCount": 1,
+      "maxCount": 2
+    }
+  ]
+}

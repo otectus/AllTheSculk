@@ -1,0 +1,25 @@
+{
+  "conditions": [
+    {
+      "type": "allthesculk:config",
+      "option": "echoReliquary"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "sculks_of_arda:sculk_crystal"
+    },
+    {
+      "item": "deeperdarker:soul_dust"
+    },
+    {
+      "item": "callfromthedepth_:echoshardfragment"
+    }
+  ],
+  "result": {
+    "item": "allthesculk:echo_reliquary",
+    "count": 1
+  }
+}

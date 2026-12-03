@@ -1,0 +1,47 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_abysskey": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "callfromthedepth_:abysskey"
+            ]
+          }
+        ]
+      }
+    },
+    "has_soulrose": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "callfromthedepth_:soulrose"
+            ]
+          }
+        ]
+      }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "allthesculk:renewal/dim_abyss_key"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_abysskey",
+      "has_soulrose",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "allthesculk:renewal/dim_abyss_key"
+    ]
+  }
+}

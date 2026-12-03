@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "item": "callfromthedepth_:immemorialsword"
+    },
+    "title": {
+      "translate": "advancements.depthsentrance.title"
+    },
+    "description": {
+      "translate": "advancements.depthsentrance.descr"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "depthsentrance_0": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "deeperdarker:otherside"
+      }
+    }
+  },
+  "parent": "callfromthedepth_:portal_key"
+}

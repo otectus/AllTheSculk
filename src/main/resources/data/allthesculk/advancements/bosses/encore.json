@@ -1,0 +1,23 @@
+{
+  "criteria": {
+    "renewed": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "item": "allthesculk:echoing_lure"
+    },
+    "title": {
+      "translate": "advancements.allthesculk.encore.title"
+    },
+    "description": {
+      "translate": "advancements.allthesculk.encore.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "allthesculk:route/enter_otherside"
+}

@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "family": "emerald_ore_in_sculk_rock",
+  "sources": [
+    "sculks_of_arda:emerald_sculk_ore",
+    "callfromthedepth_:depthstoneemeraldore"
+  ],
+  "contexts": [
+    "worldgen",
+    "chest_loot"
+  ],
+  "treatment": "As diamond.",
+  "canonical": "deeperdarker:sculk_stone_emerald_ore"
+}

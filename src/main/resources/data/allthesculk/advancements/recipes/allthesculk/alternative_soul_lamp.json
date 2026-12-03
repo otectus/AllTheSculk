@@ -1,0 +1,47 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_fullsoul": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "callfromthedepth_:fullsoul"
+            ]
+          }
+        ]
+      }
+    },
+    "has_soul_dust": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "deeperdarker:soul_dust"
+            ]
+          }
+        ]
+      }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "allthesculk:alternative_soul_lamp"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_fullsoul",
+      "has_soul_dust",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "allthesculk:alternative_soul_lamp"
+    ]
+  }
+}

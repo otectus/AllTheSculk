@@ -1,0 +1,47 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_sorrowkey": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "callfromthedepth_:sorrowkey"
+            ]
+          }
+        ]
+      }
+    },
+    "has_marble_gem": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "callfromthedepth_:marble_gem"
+            ]
+          }
+        ]
+      }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "allthesculk:renewal/unforged_sorrow_key"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_sorrowkey",
+      "has_marble_gem",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "allthesculk:renewal/unforged_sorrow_key"
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "sculks_of_arda:sculk_plains",
+    "sculks_of_arda:sculk_woods"
+  ],
+  "step": "vegetal_decoration",
+  "features": [
+    "allthesculk:otherside/arda_tall_sculk_grass",
+    "allthesculk:otherside/arda_sculk_spawn_p"
+  ]
+}

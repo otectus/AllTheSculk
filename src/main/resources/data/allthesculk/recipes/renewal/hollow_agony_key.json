@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "FGF",
+    "LSL",
+    " L "
+  ],
+  "key": {
+    "F": {
+      "item": "callfromthedepth_:echoshardfragment"
+    },
+    "G": {
+      "item": "minecraft:gold_ingot"
+    },
+    "L": {
+      "item": "callfromthedepth_:lostsoulitem"
+    },
+    "S": {
+      "item": "callfromthedepth_:fullsoul"
+    }
+  },
+  "result": {
+    "item": "allthesculk:hollow_agony_key",
+    "count": 1
+  }
+}

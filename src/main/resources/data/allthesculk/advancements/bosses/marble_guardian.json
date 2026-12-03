@@ -1,0 +1,34 @@
+{
+  "criteria": {
+    "killed": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "callfromthedepth_:injured_ancient_guard"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "item": "callfromthedepth_:sorrowkey"
+    },
+    "title": {
+      "translate": "advancements.allthesculk.boss_marble_guardian.title"
+    },
+    "description": {
+      "translate": "advancements.allthesculk.boss_marble_guardian.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "allthesculk:route/enter_otherside"
+}

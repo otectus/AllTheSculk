@@ -1,0 +1,32 @@
+{
+  "criteria": {
+    "has_echo_reliquary": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "allthesculk:echo_reliquary"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "item": "allthesculk:echo_reliquary"
+    },
+    "title": {
+      "translate": "advancements.allthesculk.echo_reliquary.title"
+    },
+    "description": {
+      "translate": "advancements.allthesculk.echo_reliquary.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "allthesculk:explore/sculks_of_arda"
+}

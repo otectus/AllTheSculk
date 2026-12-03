@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "RLR",
+    " E ",
+    " L "
+  ],
+  "key": {
+    "R": {
+      "item": "callfromthedepth_:soulrose"
+    },
+    "L": {
+      "item": "callfromthedepth_:lostsoulitem"
+    },
+    "E": {
+      "item": "minecraft:echo_shard"
+    }
+  },
+  "result": {
+    "item": "allthesculk:dim_abyss_key",
+    "count": 1
+  }
+}

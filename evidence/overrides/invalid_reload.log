@@ -1,0 +1,210 @@
+[02Dec2026 17:34:23.887] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserveruserdev, --gameDir, ., --fml.forgeVersion, 47.4.23, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412, --nogui, --mixin.config, allthesculk.mixins.json]
+[02Dec2026 17:34:23.890] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 17.0.21.1 by Arch Linux; OS Linux arch amd64 version 6.18.60-2-cachyos-lts
+[02Dec2026 17:34:23.987] [main/INFO] [net.minecraftforge.fml.loading.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forgeserveruserdev
+[02Dec2026 17:34:24.026] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:~/.gradle/caches/modules-2/files-2.1/org.spongepowered/mixin/0.8.5/9d1c0c3a304ae6697ecd477218fa61b850bf57fc/mixin-0.8.5.jar%23116!/ Service=ModLauncher Env=SERVER
+[02Dec2026 17:34:24.247] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file ~/.gradle/caches/modules-2/files-2.1/net.minecraftforge/javafmllanguage/1.20.1-47.4.23/103ee0ecf6e5e4a971ee1ae68384e96fd73b097f/javafmllanguage-1.20.1-47.4.23.jar is missing mods.toml file
+[02Dec2026 17:34:24.249] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file ~/.gradle/caches/modules-2/files-2.1/net.minecraftforge/lowcodelanguage/1.20.1-47.4.23/2531b2da1460bc09c8ec3bf946e641de664b460d/lowcodelanguage-1.20.1-47.4.23.jar is missing mods.toml file
+[02Dec2026 17:34:24.250] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file ~/.gradle/caches/modules-2/files-2.1/net.minecraftforge/mclanguage/1.20.1-47.4.23/eebf4eae01f6fde63717bb38b77f9b6b1b50f8/mclanguage-1.20.1-47.4.23.jar is missing mods.toml file
+[02Dec2026 17:34:24.250] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file ~/.gradle/caches/modules-2/files-2.1/net.minecraftforge/fmlcore/1.20.1-47.4.23/ef56cfb608a4356c3f99dd6a4fa81ce33029bcde/fmlcore-1.20.1-47.4.23.jar is missing mods.toml file
+[02Dec2026 17:34:24.335] [main/INFO] [net.minecraftforge.fml.loading.moddiscovery.JarInJarDependencyLocator/]: Found 1 dependencies adding them to mods collection
+[02Dec2026 17:34:25.384] [main/INFO] [mixin/]: Compatibility level set to JAVA_17
+[02Dec2026 17:34:25.395] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeserveruserdev' with arguments [--gameDir, ., --nogui]
+[02Dec2026 17:34:25.420] [main/WARN] [mixin/]: Reference map 'allthesculk.refmap.json' for allthesculk.mixins.json could not be read. If this is a development environment you can ignore this message
+[02Dec2026 17:34:25.567] [main/INFO] [mixin/]: Remapping refMap geckolib.refmap.json using ~/Projects/AllTheSculk/build/createSrgToMcp/output.srg
+[02Dec2026 17:34:25.568] [main/INFO] [mixin/]: Remapping refMap mixins.deeperdarker.refmap.json using ~/Projects/AllTheSculk/build/createSrgToMcp/output.srg
+[02Dec2026 17:34:25.654] [main/ERROR] [net.minecraftforge.fml.loading.RuntimeDistCleaner/DISTXFORM]: Attempted to load class net/minecraft/client/renderer/entity/PhantomRenderer for invalid dist DEDICATED_SERVER
+[02Dec2026 17:34:25.655] [main/WARN] [mixin/]: Error loading class: net/minecraft/client/renderer/entity/PhantomRenderer (java.lang.RuntimeException: Attempted to load class net/minecraft/client/renderer/entity/PhantomRenderer for invalid dist DEDICATED_SERVER)
+[02Dec2026 17:34:25.655] [main/WARN] [mixin/]: @Mixin target net.minecraft.client.renderer.entity.PhantomRenderer was not found mixins.deeperdarker.json:PhantomRendererMixin
+[02Dec2026 17:34:31.149] [modloading-worker-0/INFO] [net.minecraftforge.common.ForgeMod/FORGEMOD]: Forge mod loading, version 47.4.23, for MC 1.20.1 with MCP 20230612.114412
+[02Dec2026 17:34:31.151] [modloading-worker-0/INFO] [net.minecraftforge.common.MinecraftForge/FORGE]: MinecraftForge v47.4.23 Initialized
+[02Dec2026 17:34:32.475] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [forge] Starting version check at https://files.minecraftforge.net/net/minecraftforge/forge/promotions_slim.json
+[02Dec2026 17:34:32.757] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [forge] Found status: OUTDATED Current: 47.4.23 Target: 47.4.28
+[02Dec2026 17:34:33.157] [main/INFO] [com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService/]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
+[02Dec2026 17:34:33.650] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:~/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.4.23_mapped_official_1.20.1/forge-1.20.1-47.4.23_mapped_official_1.20.1.jar%23181!/assets/.mcassetsroot' uses unexpected schema
+[02Dec2026 17:34:33.650] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:~/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.4.23_mapped_official_1.20.1/forge-1.20.1-47.4.23_mapped_official_1.20.1.jar%23181!/data/.mcassetsroot' uses unexpected schema
+[02Dec2026 17:34:34.467] [Worker-Main-9/ERROR] [net.minecraft.tags.TagLoader/]: Couldn't load tag minecraft:arthropod as it is missing following references: callfromthedepth_:deepspider (from call-from-the-depths-1013658-8608390_mapped_official_1.20.1.jar)
+[02Dec2026 17:34:34.485] [Worker-Main-20/ERROR] [net.minecraft.tags.TagLoader/]: Couldn't load tag minecraft:enchantable/durability as it is missing following references: callfromthedepth_:pillsfordarkness (from call-from-the-depths-1013658-8608390_mapped_official_1.20.1.jar)
+[02Dec2026 17:34:34.486] [Worker-Main-20/ERROR] [net.minecraft.tags.TagLoader/]: Couldn't load tag minecraft:leg_armor as it is missing following references: callfromthedepth_:depth_armor_leggings (from call-from-the-depths-1013658-8608390_mapped_official_1.20.1.jar)
+[02Dec2026 17:34:34.487] [Worker-Main-20/ERROR] [net.minecraft.tags.TagLoader/]: Couldn't load tag minecraft:head_armor as it is missing following references: callfromthedepth_:depth_armor_helmet (from call-from-the-depths-1013658-8608390_mapped_official_1.20.1.jar)
+[02Dec2026 17:34:34.488] [Worker-Main-20/ERROR] [net.minecraft.tags.TagLoader/]: Couldn't load tag minecraft:chest_armor as it is missing following references: callfromthedepth_:depth_armor_chestplate (from call-from-the-depths-1013658-8608390_mapped_official_1.20.1.jar)
+[02Dec2026 17:34:34.488] [Worker-Main-20/ERROR] [net.minecraft.tags.TagLoader/]: Couldn't load tag minecraft:foot_armor as it is missing following references: callfromthedepth_:depth_armor_boots (from call-from-the-depths-1013658-8608390_mapped_official_1.20.1.jar)
+[02Dec2026 17:34:34.489] [Worker-Main-17/ERROR] [net.minecraft.tags.TagLoader/]: Couldn't load tag fabric:mineable/needs_tool_level_3 as it is missing following references: ardas_vanilla:sapphire_ore (from LfM2UVYA-haa8Slx0_mapped_official_1.20.1.jar), 
+	ardas_vanilla:sapphire_block (from LfM2UVYA-haa8Slx0_mapped_official_1.20.1.jar)
+[02Dec2026 17:34:34.490] [Worker-Main-17/ERROR] [net.minecraft.tags.TagLoader/]: Couldn't load tag fabric:mineable/needs_tool_level_0 as it is missing following references: ardas_vanilla:acacia_planks_bricks_decoration (from LfM2UVYA-haa8Slx0_mapped_official_1.20.1.jar), 
+	ardas_vanilla:oak_planks_bricks_decoration (from LfM2UVYA-haa8Slx0_mapped_official_1.20.1.jar), 
+	ardas_vanilla:birch_planks_bricks_decoration (from LfM2UVYA-haa8Slx0_mapped_official_1.20.1.jar), 
+	ardas_vanilla:cherry_planks_bricks_decoration (from LfM2UVYA-haa8Slx0_mapped_official_1.20.1.jar), 
+	ardas_vanilla:dark_oak_planks_bricks_decoration (from LfM2UVYA-haa8Slx0_mapped_official_1.20.1.jar), 
+	ardas_vanilla:jungle_planks_bricks_decoration (from LfM2UVYA-haa8Slx0_mapped_official_1.20.1.jar), 
+	ardas_vanilla:mangrove_planks_bricks_decoration (from LfM2UVYA-haa8Slx0_mapped_official_1.20.1.jar), 
+	ardas_vanilla:spruce_planks_bricks_decoration (from LfM2UVYA-haa8Slx0_mapped_official_1.20.1.jar)
+[02Dec2026 17:34:34.490] [Worker-Main-17/ERROR] [net.minecraft.tags.TagLoader/]: Couldn't load tag fabric:mineable/needs_tool_level_2 as it is missing following references: ardas_vanilla:ruby_ore (from LfM2UVYA-haa8Slx0_mapped_official_1.20.1.jar), 
+	ardas_vanilla:ruby_block (from LfM2UVYA-haa8Slx0_mapped_official_1.20.1.jar), 
+	ardas_vanilla:ruby_block_bricks_decoration (from LfM2UVYA-haa8Slx0_mapped_official_1.20.1.jar), 
+	ardas_vanilla:cut_ruby_block (from LfM2UVYA-haa8Slx0_mapped_official_1.20.1.jar), 
+	ardas_vanilla:ruby_block_obsidian_decoration (from LfM2UVYA-haa8Slx0_mapped_official_1.20.1.jar), 
+	ardas_vanilla:bone_ruby_block (from LfM2UVYA-haa8Slx0_mapped_official_1.20.1.jar), 
+	ardas_vanilla:uranium_ore (from LfM2UVYA-haa8Slx0_mapped_official_1.20.1.jar), 
+	ardas_vanilla:uranium_block (from LfM2UVYA-haa8Slx0_mapped_official_1.20.1.jar)
+[02Dec2026 17:34:34.779] [main/ERROR] [net.minecraft.world.item.crafting.RecipeManager/]: Parsing error loading recipe sculks_of_arda:deepslate_light_craft
+com.google.gson.JsonSyntaxException: Empty ingredient not allowed here
+	at net.minecraft.world.item.crafting.ShapedRecipe.itemFromJson(ShapedRecipe.java:295) ~[forge-1.20.1-47.4.23_mapped_official_1.20.1.jar:?]
+	at net.minecraft.world.item.crafting.Ingredient.valueFromJson(Ingredient.java:219) ~[forge-1.20.1-47.4.23_mapped_official_1.20.1.jar:?]
+	at net.minecraftforge.common.crafting.VanillaIngredientSerializer.parse(VanillaIngredientSerializer.java:27) ~[forge-1.20.1-47.4.23_mapped_official_1.20.1.jar:?]
+	at net.minecraftforge.common.crafting.CraftingHelper.getIngredient(CraftingHelper.java:148) ~[forge-1.20.1-47.4.23_mapped_official_1.20.1.jar:?]
+	at net.minecraft.world.item.crafting.Ingredient.fromJson(Ingredient.java:194) ~[forge-1.20.1-47.4.23_mapped_official_1.20.1.jar:?]
+	at net.minecraft.world.item.crafting.ShapedRecipe.keyFromJson(ShapedRecipe.java:278) ~[forge-1.20.1-47.4.23_mapped_official_1.20.1.jar:?]
+	at net.minecraft.world.item.crafting.ShapedRecipe$Serializer.fromJson(ShapedRecipe.java:306) ~[forge-1.20.1-47.4.23_mapped_official_1.20.1.jar:?]
+	at net.minecraft.world.item.crafting.ShapedRecipe$Serializer.fromJson(ShapedRecipe.java:301) ~[forge-1.20.1-47.4.23_mapped_official_1.20.1.jar:?]
+	at net.minecraftforge.common.extensions.IForgeRecipeSerializer.fromJson(IForgeRecipeSerializer.java:23) ~[forge-1.20.1-47.4.23_mapped_official_1.20.1.jar:?]
+	at net.minecraft.world.item.crafting.RecipeManager.fromJson(RecipeManager.java:171) ~[forge-1.20.1-47.4.23_mapped_official_1.20.1.jar:?]
+	at net.minecraft.world.item.crafting.RecipeManager.apply(RecipeManager.java:67) ~[forge-1.20.1-47.4.23_mapped_official_1.20.1.jar:?]
+	at net.minecraft.world.item.crafting.RecipeManager.apply(RecipeManager.java:34) ~[forge-1.20.1-47.4.23_mapped_official_1.20.1.jar:?]
+	at net.minecraft.server.packs.resources.SimplePreparableReloadListener.lambda$reload$1(SimplePreparableReloadListener.java:13) ~[forge-1.20.1-47.4.23_mapped_official_1.20.1.jar:?]
+	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:718) ~[?:?]
+	at java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:482) ~[?:?]
+	at net.minecraft.server.packs.resources.SimpleReloadInstance.lambda$new$3(SimpleReloadInstance.java:69) ~[forge-1.20.1-47.4.23_mapped_official_1.20.1.jar:?]
+	at net.minecraft.Util.blockUntilDone(Util.java:783) ~[forge-1.20.1-47.4.23_mapped_official_1.20.1.jar:?]
+	at net.minecraft.Util.blockUntilDone(Util.java:772) ~[forge-1.20.1-47.4.23_mapped_official_1.20.1.jar:?]
+	at net.minecraft.server.Main.main(Main.java:166) ~[forge-1.20.1-47.4.23_mapped_official_1.20.1.jar:?]
+	at jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?]
+	at jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[?:?]
+	at jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?]
+	at java.lang.reflect.Method.invoke(Method.java:569) ~[?:?]
+	at net.minecraftforge.fml.loading.targets.CommonLaunchHandler.runTarget(CommonLaunchHandler.java:111) ~[fmlloader-1.20.1-47.4.23.jar:?]
+	at net.minecraftforge.fml.loading.targets.CommonLaunchHandler.serverService(CommonLaunchHandler.java:103) ~[fmlloader-1.20.1-47.4.23.jar:?]
+	at net.minecraftforge.fml.loading.targets.ForgeServerUserdevLaunchHandler.devService(ForgeServerUserdevLaunchHandler.java:16) ~[fmlloader-1.20.1-47.4.23.jar:?]
+	at net.minecraftforge.fml.loading.targets.CommonDevLaunchHandler.lambda$makeService$7(CommonDevLaunchHandler.java:135) ~[fmlloader-1.20.1-47.4.23.jar:?]
+	at cpw.mods.modlauncher.LaunchServiceHandlerDecorator.launch(LaunchServiceHandlerDecorator.java:30) ~[modlauncher-10.0.9.jar:?]
+	at cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:53) ~[modlauncher-10.0.9.jar:?]
+	at cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:71) ~[modlauncher-10.0.9.jar:?]
+	at cpw.mods.modlauncher.Launcher.run(Launcher.java:108) ~[modlauncher-10.0.9.jar:?]
+	at cpw.mods.modlauncher.Launcher.main(Launcher.java:78) ~[modlauncher-10.0.9.jar:?]
+	at cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:26) ~[modlauncher-10.0.9.jar:?]
+	at cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:23) ~[modlauncher-10.0.9.jar:?]
+	at cpw.mods.bootstraplauncher.BootstrapLauncher.main(BootstrapLauncher.java:141) ~[bootstraplauncher-1.1.2.jar:?]
+[02Dec2026 17:34:34.790] [main/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Loaded 7 recipes
+[02Dec2026 17:34:34.853] [main/INFO] [net.minecraft.advancements.AdvancementList/]: Loaded 1575 advancements
+[02Dec2026 17:34:34.856] [main/INFO] [com.otectus.allthesculk.AllTheSculk/]: [allthesculk] loaded 9 material records
+[02Dec2026 17:34:35.284] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Starting minecraft server version 1.20.1
+[02Dec2026 17:34:35.284] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Loading properties
+[02Dec2026 17:34:35.284] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Default game type: SURVIVAL
+[02Dec2026 17:34:35.284] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Generating keypair
+[02Dec2026 17:34:35.319] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Starting Minecraft server on *:25565
+[02Dec2026 17:34:35.339] [Server thread/INFO] [net.minecraft.server.network.ServerConnectionListener/]: Using epoll channel type
+[02Dec2026 17:34:35.392] [Server thread/WARN] [net.minecraft.server.dedicated.DedicatedServer/]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[02Dec2026 17:34:35.392] [Server thread/WARN] [net.minecraft.server.dedicated.DedicatedServer/]: The server will make no attempt to authenticate usernames. Beware.
+[02Dec2026 17:34:35.392] [Server thread/WARN] [net.minecraft.server.dedicated.DedicatedServer/]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[02Dec2026 17:34:35.392] [Server thread/WARN] [net.minecraft.server.dedicated.DedicatedServer/]: To change this, set "online-mode" to "true" in the server.properties file.
+[02Dec2026 17:34:35.415] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Preparing level "world"
+[02Dec2026 17:34:36.029] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Preparing start region for dimension minecraft:overworld
+[02Dec2026 17:34:37.290] [Worker-Main-13/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[02Dec2026 17:34:37.296] [Worker-Main-1/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[02Dec2026 17:34:37.299] [Worker-Main-3/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[02Dec2026 17:34:37.530] [Worker-Main-13/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[02Dec2026 17:34:37.945] [Server thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Time elapsed: 1915 ms
+[02Dec2026 17:34:37.945] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Done (2.547s)! For help, type "help"
+[02Dec2026 17:34:37.957] [Server thread/INFO] [net.minecraftforge.gametest.ForgeGameTestHooks/]: Enabled Gametest Namespaces: [allthesculk]
+[02Dec2026 17:34:37.961] [Server thread/INFO] [net.minecraftforge.server.permission.PermissionAPI/]: Successfully initialized permission handler forge:default_handler
+[02Dec2026 17:34:37.971] [Server thread/INFO] [com.otectus.allthesculk.AllTheSculk/]: [allthesculk] versions: forge=47.4.23, deeperdarker=1.3.3, callfromthedepth_=1.22.1, sculks_of_arda=1.4.3.5, geckolib=4.8.4, allthesculk=0.1.0
+[02Dec2026 17:34:37.971] [Server thread/INFO] [com.otectus.allthesculk.AllTheSculk/]: [allthesculk] data pack order: mod:allthesculk at 6 of 8 (above all three content mods)
+[02Dec2026 17:34:37.971] [Server thread/INFO] [com.otectus.allthesculk.AllTheSculk/]: [allthesculk] otherside: generator=NoiseBasedChunkGenerator settings=deeperdarker:otherside biome_source=MultiNoiseBiomeSource placeable=21 intended_habitats_enabled=21/21
+[02Dec2026 17:34:37.971] [Server thread/INFO] [com.otectus.allthesculk.AllTheSculk/]: [allthesculk] key recipe: callfromthedepth_:depthkeycraft -> 1x callfromthedepth_:depth from [sculks_of_arda:sculk_piece, deeperdarker:warden_carapace, minecraft:echo_shard]
+[02Dec2026 17:34:37.971] [Server thread/INFO] [com.otectus.allthesculk.AllTheSculk/]: [allthesculk] optional recipes: [echo_shard_split=on, alternative_soul_lamp=on, mixed_marble_bricks=off, echo_reliquary=on], legacy igniter recipe=off
+[02Dec2026 17:34:37.971] [Server thread/INFO] [com.otectus.allthesculk.AllTheSculk/]: [allthesculk] portal policy: single igniter=callfromthedepth_:depth, reusable=true, heart ignites=false, donor dimensions sealed=true, legacy portals relit=true, linked returns=true, links=0, anchors=0
+[02Dec2026 17:34:37.971] [Server thread/INFO] [com.otectus.allthesculk.AllTheSculk/]: [allthesculk] structures: cavern-placed=23 excluded_from_otherside=9
+[02Dec2026 17:34:37.971] [Server thread/INFO] [com.otectus.allthesculk.AllTheSculk/]: [allthesculk] materials: records=9 canonical families=5 invalid=0
+[02Dec2026 17:34:37.971] [Server thread/INFO] [com.otectus.allthesculk.AllTheSculk/]: [allthesculk] status: no problems found
+[02Dec2026 17:34:37.971] [Server thread/INFO] [com.otectus.allthesculk.AllTheSculk/]: [allthesculk] dev command: datapack enable "file/allthesculk_invalid_mapping_demo"
+[02Dec2026 17:34:37.974] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Enabling data pack [file/allthesculk_invalid_mapping_demo (world)]
+[02Dec2026 17:34:37.985] [Worker-Main-8/ERROR] [net.minecraft.tags.TagLoader/]: Couldn't load tag minecraft:arthropod as it is missing following references: callfromthedepth_:deepspider (from call-from-the-depths-1013658-8608390_mapped_official_1.20.1.jar)
+[02Dec2026 17:34:38.009] [Worker-Main-3/ERROR] [net.minecraft.tags.TagLoader/]: Couldn't load tag minecraft:enchantable/durability as it is missing following references: callfromthedepth_:pillsfordarkness (from call-from-the-depths-1013658-8608390_mapped_official_1.20.1.jar)
+[02Dec2026 17:34:38.010] [Worker-Main-3/ERROR] [net.minecraft.tags.TagLoader/]: Couldn't load tag minecraft:leg_armor as it is missing following references: callfromthedepth_:depth_armor_leggings (from call-from-the-depths-1013658-8608390_mapped_official_1.20.1.jar)
+[02Dec2026 17:34:38.011] [Worker-Main-3/ERROR] [net.minecraft.tags.TagLoader/]: Couldn't load tag minecraft:head_armor as it is missing following references: callfromthedepth_:depth_armor_helmet (from call-from-the-depths-1013658-8608390_mapped_official_1.20.1.jar)
+[02Dec2026 17:34:38.012] [Worker-Main-3/ERROR] [net.minecraft.tags.TagLoader/]: Couldn't load tag minecraft:chest_armor as it is missing following references: callfromthedepth_:depth_armor_chestplate (from call-from-the-depths-1013658-8608390_mapped_official_1.20.1.jar)
+[02Dec2026 17:34:38.012] [Worker-Main-3/ERROR] [net.minecraft.tags.TagLoader/]: Couldn't load tag minecraft:foot_armor as it is missing following references: callfromthedepth_:depth_armor_boots (from call-from-the-depths-1013658-8608390_mapped_official_1.20.1.jar)
+[02Dec2026 17:34:38.013] [Worker-Main-21/ERROR] [net.minecraft.tags.TagLoader/]: Couldn't load tag fabric:mineable/needs_tool_level_3 as it is missing following references: ardas_vanilla:sapphire_ore (from LfM2UVYA-haa8Slx0_mapped_official_1.20.1.jar), 
+	ardas_vanilla:sapphire_block (from LfM2UVYA-haa8Slx0_mapped_official_1.20.1.jar)
+[02Dec2026 17:34:38.014] [Worker-Main-21/ERROR] [net.minecraft.tags.TagLoader/]: Couldn't load tag fabric:mineable/needs_tool_level_0 as it is missing following references: ardas_vanilla:acacia_planks_bricks_decoration (from LfM2UVYA-haa8Slx0_mapped_official_1.20.1.jar), 
+	ardas_vanilla:oak_planks_bricks_decoration (from LfM2UVYA-haa8Slx0_mapped_official_1.20.1.jar), 
+	ardas_vanilla:birch_planks_bricks_decoration (from LfM2UVYA-haa8Slx0_mapped_official_1.20.1.jar), 
+	ardas_vanilla:cherry_planks_bricks_decoration (from LfM2UVYA-haa8Slx0_mapped_official_1.20.1.jar), 
+	ardas_vanilla:dark_oak_planks_bricks_decoration (from LfM2UVYA-haa8Slx0_mapped_official_1.20.1.jar), 
+	ardas_vanilla:jungle_planks_bricks_decoration (from LfM2UVYA-haa8Slx0_mapped_official_1.20.1.jar), 
+	ardas_vanilla:mangrove_planks_bricks_decoration (from LfM2UVYA-haa8Slx0_mapped_official_1.20.1.jar), 
+	ardas_vanilla:spruce_planks_bricks_decoration (from LfM2UVYA-haa8Slx0_mapped_official_1.20.1.jar)
+[02Dec2026 17:34:38.014] [Worker-Main-21/ERROR] [net.minecraft.tags.TagLoader/]: Couldn't load tag fabric:mineable/needs_tool_level_2 as it is missing following references: ardas_vanilla:ruby_ore (from LfM2UVYA-haa8Slx0_mapped_official_1.20.1.jar), 
+	ardas_vanilla:ruby_block (from LfM2UVYA-haa8Slx0_mapped_official_1.20.1.jar), 
+	ardas_vanilla:ruby_block_bricks_decoration (from LfM2UVYA-haa8Slx0_mapped_official_1.20.1.jar), 
+	ardas_vanilla:cut_ruby_block (from LfM2UVYA-haa8Slx0_mapped_official_1.20.1.jar), 
+	ardas_vanilla:ruby_block_obsidian_decoration (from LfM2UVYA-haa8Slx0_mapped_official_1.20.1.jar), 
+	ardas_vanilla:bone_ruby_block (from LfM2UVYA-haa8Slx0_mapped_official_1.20.1.jar), 
+	ardas_vanilla:uranium_ore (from LfM2UVYA-haa8Slx0_mapped_official_1.20.1.jar), 
+	ardas_vanilla:uranium_block (from LfM2UVYA-haa8Slx0_mapped_official_1.20.1.jar)
+[02Dec2026 17:34:38.188] [Server thread/ERROR] [net.minecraft.world.item.crafting.RecipeManager/]: Parsing error loading recipe sculks_of_arda:deepslate_light_craft
+com.google.gson.JsonSyntaxException: Empty ingredient not allowed here
+	at net.minecraft.world.item.crafting.ShapedRecipe.itemFromJson(ShapedRecipe.java:295) ~[forge-1.20.1-47.4.23_mapped_official_1.20.1.jar%23181!/:?]
+	at net.minecraft.world.item.crafting.Ingredient.valueFromJson(Ingredient.java:219) ~[forge-1.20.1-47.4.23_mapped_official_1.20.1.jar%23181!/:?]
+	at net.minecraftforge.common.crafting.VanillaIngredientSerializer.parse(VanillaIngredientSerializer.java:27) ~[forge-1.20.1-47.4.23_mapped_official_1.20.1.jar%23180%23187!/:?]
+	at net.minecraftforge.common.crafting.CraftingHelper.getIngredient(CraftingHelper.java:148) ~[forge-1.20.1-47.4.23_mapped_official_1.20.1.jar%23180%23187!/:?]
+	at net.minecraft.world.item.crafting.Ingredient.fromJson(Ingredient.java:194) ~[forge-1.20.1-47.4.23_mapped_official_1.20.1.jar%23181!/:?]
+	at net.minecraft.world.item.crafting.ShapedRecipe.keyFromJson(ShapedRecipe.java:278) ~[forge-1.20.1-47.4.23_mapped_official_1.20.1.jar%23181!/:?]
+	at net.minecraft.world.item.crafting.ShapedRecipe$Serializer.fromJson(ShapedRecipe.java:306) ~[forge-1.20.1-47.4.23_mapped_official_1.20.1.jar%23181!/:?]
+	at net.minecraft.world.item.crafting.ShapedRecipe$Serializer.fromJson(ShapedRecipe.java:301) ~[forge-1.20.1-47.4.23_mapped_official_1.20.1.jar%23181!/:?]
+	at net.minecraftforge.common.extensions.IForgeRecipeSerializer.fromJson(IForgeRecipeSerializer.java:23) ~[forge-1.20.1-47.4.23_mapped_official_1.20.1.jar%23180%23187!/:?]
+	at net.minecraft.world.item.crafting.RecipeManager.fromJson(RecipeManager.java:171) ~[forge-1.20.1-47.4.23_mapped_official_1.20.1.jar%23181!/:?]
+	at net.minecraft.world.item.crafting.RecipeManager.apply(RecipeManager.java:67) ~[forge-1.20.1-47.4.23_mapped_official_1.20.1.jar%23181!/:?]
+	at net.minecraft.world.item.crafting.RecipeManager.apply(RecipeManager.java:34) ~[forge-1.20.1-47.4.23_mapped_official_1.20.1.jar%23181!/:?]
+	at net.minecraft.server.packs.resources.SimplePreparableReloadListener.lambda$reload$1(SimplePreparableReloadListener.java:13) ~[forge-1.20.1-47.4.23_mapped_official_1.20.1.jar%23181!/:?]
+	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:718) ~[?:?]
+	at java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:482) ~[?:?]
+	at net.minecraft.server.packs.resources.SimpleReloadInstance.lambda$new$3(SimpleReloadInstance.java:69) ~[forge-1.20.1-47.4.23_mapped_official_1.20.1.jar%23181!/:?]
+	at net.minecraft.server.TickTask.run(TickTask.java:18) ~[forge-1.20.1-47.4.23_mapped_official_1.20.1.jar%23181!/:?]
+	at net.minecraft.util.thread.BlockableEventLoop.doRunTask(BlockableEventLoop.java:156) ~[forge-1.20.1-47.4.23_mapped_official_1.20.1.jar%23181!/:?]
+	at net.minecraft.util.thread.ReentrantBlockableEventLoop.doRunTask(ReentrantBlockableEventLoop.java:23) ~[forge-1.20.1-47.4.23_mapped_official_1.20.1.jar%23181!/:?]
+	at net.minecraft.server.MinecraftServer.doRunTask(MinecraftServer.java:770) ~[forge-1.20.1-47.4.23_mapped_official_1.20.1.jar%23181!/:?]
+	at net.minecraft.server.MinecraftServer.doRunTask(MinecraftServer.java:161) ~[forge-1.20.1-47.4.23_mapped_official_1.20.1.jar%23181!/:?]
+	at net.minecraft.util.thread.BlockableEventLoop.pollTask(BlockableEventLoop.java:130) ~[forge-1.20.1-47.4.23_mapped_official_1.20.1.jar%23181!/:?]
+	at net.minecraft.server.MinecraftServer.pollTaskInternal(MinecraftServer.java:753) ~[forge-1.20.1-47.4.23_mapped_official_1.20.1.jar%23181!/:?]
+	at net.minecraft.server.MinecraftServer.pollTask(MinecraftServer.java:747) ~[forge-1.20.1-47.4.23_mapped_official_1.20.1.jar%23181!/:?]
+	at net.minecraft.util.thread.BlockableEventLoop.managedBlock(BlockableEventLoop.java:139) ~[forge-1.20.1-47.4.23_mapped_official_1.20.1.jar%23181!/:?]
+	at net.minecraft.server.MinecraftServer.reloadResources(MinecraftServer.java:1345) ~[forge-1.20.1-47.4.23_mapped_official_1.20.1.jar%23181!/:?]
+	at net.minecraft.server.commands.ReloadCommand.reloadPacks(ReloadCommand.java:22) ~[forge-1.20.1-47.4.23_mapped_official_1.20.1.jar%23181!/:?]
+	at net.minecraft.server.commands.DataPackCommand.enablePack(DataPackCommand.java:118) ~[forge-1.20.1-47.4.23_mapped_official_1.20.1.jar%23181!/:?]
+	at net.minecraft.server.commands.DataPackCommand.lambda$register$11(DataPackCommand.java:61) ~[forge-1.20.1-47.4.23_mapped_official_1.20.1.jar%23181!/:?]
+	at com.mojang.brigadier.CommandDispatcher.execute(CommandDispatcher.java:264) ~[brigadier-1.1.8.jar%23123!/:?]
+	at net.minecraft.commands.Commands.performCommand(Commands.java:257) ~[forge-1.20.1-47.4.23_mapped_official_1.20.1.jar%23181!/:?]
+	at net.minecraft.commands.Commands.performPrefixedCommand(Commands.java:237) ~[forge-1.20.1-47.4.23_mapped_official_1.20.1.jar%23181!/:?]
+	at com.otectus.allthesculk.AllTheSculk$DevAutoStop.lambda$install$0(AllTheSculk.java:96) ~[%23186!/:?]
+	at net.minecraftforge.eventbus.EventBus.doCastFilter(EventBus.java:267) ~[eventbus-6.2.33.jar%23103!/:?]
+	at net.minecraftforge.eventbus.EventBus.lambda$addListener$4(EventBus.java:258) ~[eventbus-6.2.33.jar%23103!/:?]
+	at net.minecraftforge.eventbus.EventBus.post(EventBus.java:312) ~[eventbus-6.2.33.jar%23103!/:?]
+	at net.minecraftforge.eventbus.EventBus.post(EventBus.java:298) ~[eventbus-6.2.33.jar%23103!/:?]
+	at net.minecraftforge.server.ServerLifecycleHooks.handleServerStarted(ServerLifecycleHooks.java:115) ~[forge-1.20.1-47.4.23_mapped_official_1.20.1.jar%23180%23187!/:?]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:638) ~[forge-1.20.1-47.4.23_mapped_official_1.20.1.jar%23181!/:?]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:251) ~[forge-1.20.1-47.4.23_mapped_official_1.20.1.jar%23181!/:?]
+	at java.lang.Thread.run(Thread.java:840) ~[?:?]
+[02Dec2026 17:34:38.192] [Server thread/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Loaded 7 recipes
+[02Dec2026 17:34:38.232] [Server thread/INFO] [net.minecraft.advancements.AdvancementList/]: Loaded 1575 advancements
+[02Dec2026 17:34:38.233] [Server thread/ERROR] [com.otectus.allthesculk.AllTheSculk/]: [allthesculk] material record rejected: example:unknown_id: source sculks_of_arda:diamond_sculk_oar is not a registered item
+[02Dec2026 17:34:38.233] [Server thread/ERROR] [com.otectus.allthesculk.AllTheSculk/]: [allthesculk] material record rejected: allthesculk:diamond_ore_in_sculk_rock: canonical deeperdarker:sculk_stone_diamond_ore is mapped again by example:chain (chain/cycle)
+[02Dec2026 17:34:38.233] [Server thread/ERROR] [com.otectus.allthesculk.AllTheSculk/]: [allthesculk] material record rejected: example:chain: canonical callfromthedepth_:deepdiamondore is mapped again by allthesculk:diamond_ore_in_sculk_rock (chain/cycle)
+[02Dec2026 17:34:38.233] [Server thread/ERROR] [com.otectus.allthesculk.AllTheSculk/]: [allthesculk] material record rejected: example:unknown_id: canonical deeperdarker:sculk_stone_diamond_ore is mapped again by example:chain (chain/cycle)
+[02Dec2026 17:34:38.233] [Server thread/ERROR] [com.otectus.allthesculk.AllTheSculk/]: [allthesculk] 4 material record error(s); keeping the previous 9 record(s)
+[02Dec2026 17:34:41.778] [Server thread/INFO] [com.otectus.allthesculk.AllTheSculk/]: [allthesculk] autostop reached; halting server
+[02Dec2026 17:34:41.826] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Stopping server
+[02Dec2026 17:34:41.826] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving players
+[02Dec2026 17:34:41.827] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving worlds
+[02Dec2026 17:34:42.303] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[02Dec2026 17:34:52.989] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[world]'/callfromthedepth_:depth
+[02Dec2026 17:34:52.990] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[world]'/sculks_of_arda:sculk_world
+[02Dec2026 17:34:52.990] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[02Dec2026 17:34:52.991] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[02Dec2026 17:34:52.991] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[world]'/deeperdarker:otherside
+[02Dec2026 17:34:53.008] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[02Dec2026 17:34:53.008] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (depth): All chunks are saved
+[02Dec2026 17:34:53.008] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (sculk_world): All chunks are saved
+[02Dec2026 17:34:53.008] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[02Dec2026 17:34:53.008] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[02Dec2026 17:34:53.008] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (otherside): All chunks are saved
+[02Dec2026 17:34:53.008] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage: All dimensions are saved

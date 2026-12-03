@@ -1,0 +1,11 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "sculks_of_arda:soul_sculk_plains"
+  ],
+  "step": "vegetal_decoration",
+  "features": [
+    "allthesculk:otherside/arda_soul_sculk_plains_tree",
+    "allthesculk:otherside/arda_soul_sculk_spawn_p"
+  ]
+}

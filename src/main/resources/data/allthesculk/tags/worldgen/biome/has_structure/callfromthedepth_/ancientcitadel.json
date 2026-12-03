@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "#allthesculk:habitat/open_ground",
+    "#allthesculk:habitat/temperate_woods",
+    "#allthesculk:habitat/soul_and_heat",
+    "callfromthedepth_:deepforest",
+    "callfromthedepth_:deepdepth",
+    "callfromthedepth_:deeprot",
+    "callfromthedepth_:lostsoulsbiome"
+  ]
+}

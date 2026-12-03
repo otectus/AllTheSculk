@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "item": "callfromthedepth_:deepflower"
+    },
+    "title": {
+      "translate": "advancements.sunlight.title"
+    },
+    "description": {
+      "translate": "advancements.sunlight.descr"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "sunlight_0": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "from": "deeperdarker:otherside"
+      }
+    }
+  },
+  "rewards": {
+    "experience": 25
+  },
+  "parent": "callfromthedepth_:depthsentrance"
+}

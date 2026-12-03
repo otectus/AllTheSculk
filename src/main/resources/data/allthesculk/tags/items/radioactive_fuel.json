@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "sculks_of_arda:radioactive_mushroom",
+      "required": false
+    }
+  ]
+}

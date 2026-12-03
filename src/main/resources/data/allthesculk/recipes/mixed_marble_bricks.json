@@ -1,0 +1,26 @@
+{
+  "conditions": [
+    {
+      "type": "allthesculk:config",
+      "option": "mixedMasonry"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "MG",
+    "GM"
+  ],
+  "key": {
+    "M": {
+      "item": "callfromthedepth_:marble_block"
+    },
+    "G": {
+      "item": "deeperdarker:grime_brick"
+    }
+  },
+  "result": {
+    "item": "callfromthedepth_:marble_bricks",
+    "count": 1
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "entries": [
+    "allthesculk:bonus/bastion_and_citadel_supplies",
+    "allthesculk:bonus/marble_forge_supplies",
+    "allthesculk:bonus/temple_storage",
+    "allthesculk:bonus/temple_fountain",
+    "allthesculk:canonical/ancient_city_ores"
+  ]
+}

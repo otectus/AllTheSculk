@@ -1,0 +1,9 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "callfromthedepth_:deepdepth",
+    "callfromthedepth_:deepforest"
+  ],
+  "step": "underground_ores",
+  "features": "allthesculk:otherside/sculk_patch_deep_dark"
+}

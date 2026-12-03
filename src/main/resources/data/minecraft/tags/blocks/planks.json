@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "sculks_of_arda:sculk_log_planks",
+      "required": false
+    },
+    {
+      "id": "sculks_of_arda:black_birch_planks",
+      "required": false
+    },
+    {
+      "id": "sculks_of_arda:wisterya_planks",
+      "required": false
+    },
+    {
+      "id": "sculks_of_arda:radioactive_balsa_planks",
+      "required": false
+    },
+    {
+      "id": "callfromthedepth_:silentreeplanks",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "callfromthedepth_:deepdepth",
+    "callfromthedepth_:deepforest",
+    "callfromthedepth_:skulkswamp",
+    "callfromthedepth_:strongsculkswamp",
+    "callfromthedepth_:deeprot",
+    "callfromthedepth_:deepmagma"
+  ],
+  "step": "surface_structures",
+  "features": "allthesculk:otherside/call_marblespawn"
+}

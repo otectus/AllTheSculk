@@ -1,0 +1,1869 @@
+== callfromthedepth/data/callfromthedepth_/structures/ametyststonegrowth.nbt size=[11, 37, 11] blocks=4477 entities={}
+   palette: {'minecraft:reinforced_deepslate': 281, 'callfromthedepth_:immemorial_debris': 2}
+== callfromthedepth/data/callfromthedepth_/structures/ance.nbt size=[51, 80, 51] blocks=208080 entities={}
+   palette: {'callfromthedepth_:deepgrib': 1251, 'minecraft:reinforced_deepslate': 52, 'minecraft:sculk_catalyst': 11, 'callfromthedepth_:corruptedstone': 1}
+   BE {"pos": [14, 32, 30], "block": "minecraft:sculk_catalyst"}
+   BE {"pos": [27, 32, 14], "block": "minecraft:sculk_catalyst"}
+   BE {"pos": [31, 32, 47], "block": "minecraft:sculk_catalyst"}
+   BE {"pos": [39, 32, 29], "block": "minecraft:sculk_catalyst"}
+   BE {"pos": [44, 32, 36], "block": "minecraft:sculk_catalyst"}
+   BE {"pos": [2, 33, 16], "block": "minecraft:sculk_catalyst"}
+   BE {"pos": [50, 33, 26], "block": "minecraft:sculk_catalyst"}
+   BE {"pos": [18, 34, 2], "block": "minecraft:sculk_catalyst"}
+   BE {"pos": [32, 34, 2], "block": "minecraft:sculk_catalyst"}
+   BE {"pos": [1, 36, 29], "block": "minecraft:sculk_catalyst"}
+   BE {"pos": [16, 36, 48], "block": "minecraft:sculk_catalyst"}
+== callfromthedepth/data/callfromthedepth_/structures/ancient_belfry.nbt size=[17, 67, 17] blocks=19363 entities={'minecraft:warden': 1}
+   palette: {'minecraft:reinforced_deepslate': 1134, 'minecraft:sculk_catalyst': 7, 'minecraft:sculk_shrieker': 3, 'minecraft:chest': 2}
+   BE {"pos": [5, 5, 16], "block": "minecraft:sculk_catalyst"}
+   BE {"pos": [7, 5, 3], "block": "minecraft:sculk_catalyst"}
+   BE {"pos": [3, 31, 12], "block": "minecraft:sculk_catalyst"}
+   BE {"pos": [5, 31, 3], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [7, 31, 9], "block": "minecraft:sculk_catalyst"}
+   BE {"pos": [9, 31, 6], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [11, 31, 15], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [12, 31, 9], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [12, 31, 15], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [1, 42, 9], "block": "minecraft:chest", "LootTable": "minecraft:chests/ancient_tower_lootmid"}
+   BE {"pos": [3, 42, 13], "block": "minecraft:sculk_catalyst"}
+   BE {"pos": [6, 42, 4], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [8, 42, 2], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [10, 42, 1], "block": "minecraft:sculk_catalyst"}
+   BE {"pos": [12, 42, 5], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [5, 52, 6], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [8, 52, 15], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [9, 52, 3], "block": "minecraft:sculk_catalyst"}
+   BE {"pos": [15, 52, 8], "block": "minecraft:chest", "LootTable": "minecraft:chests/ancient_tower_lootmid"}
+== callfromthedepth/data/callfromthedepth_/structures/ancient_belfry10.nbt size=[17, 67, 17] blocks=19363 entities={'minecraft:warden': 1}
+   palette: {'minecraft:reinforced_deepslate': 1134, 'minecraft:sculk_catalyst': 7, 'minecraft:sculk_shrieker': 3, 'minecraft:chest': 2, 'minecraft:trapped_chest': 1}
+   BE {"pos": [5, 5, 16], "block": "minecraft:sculk_catalyst"}
+   BE {"pos": [7, 5, 3], "block": "minecraft:sculk_catalyst"}
+   BE {"pos": [3, 31, 12], "block": "minecraft:sculk_catalyst"}
+   BE {"pos": [5, 31, 3], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [7, 31, 9], "block": "minecraft:sculk_catalyst"}
+   BE {"pos": [9, 31, 6], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [11, 31, 15], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [12, 31, 9], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [12, 31, 15], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [1, 42, 9], "block": "minecraft:chest", "LootTable": "minecraft:chests/ancient_tower_lootmid"}
+   BE {"pos": [3, 42, 13], "block": "minecraft:sculk_catalyst"}
+   BE {"pos": [6, 42, 4], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [8, 42, 2], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [10, 42, 1], "block": "minecraft:sculk_catalyst"}
+   BE {"pos": [12, 42, 5], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [5, 52, 6], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [8, 52, 1], "block": "minecraft:trapped_chest", "LootTable": "minecraft:chests/rare"}
+   BE {"pos": [8, 52, 15], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [9, 52, 3], "block": "minecraft:sculk_catalyst"}
+   BE {"pos": [15, 52, 8], "block": "minecraft:chest", "LootTable": "minecraft:chests/ancient_tower_lootmid"}
+== callfromthedepth/data/callfromthedepth_/structures/ancient_dark_secrets.nbt size=[71, 15, 61] blocks=64965 entities={}
+   palette: {'minecraft:reinforced_deepslate': 447, 'callfromthedepth_:deepgrib': 1}
+   BE {"pos": [6, 0, 23], "block": "minecraft:lectern"}
+   BE {"pos": [8, 0, 19], "block": "minecraft:dispenser"}
+   BE {"pos": [8, 0, 28], "block": "minecraft:dispenser"}
+   BE {"pos": [8, 0, 32], "block": "minecraft:dispenser"}
+   BE {"pos": [14, 0, 39], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [16, 0, 13], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [20, 0, 45], "block": "minecraft:dispenser"}
+   BE {"pos": [26, 0, 34], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [32, 0, 6], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [35, 0, 28], "block": "minecraft:dispenser"}
+   BE {"pos": [35, 0, 45], "block": "minecraft:dispenser"}
+   BE {"pos": [44, 0, 25], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [49, 0, 51], "block": "minecraft:lectern"}
+   BE {"pos": [50, 0, 12], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [50, 0, 19], "block": "minecraft:dispenser"}
+   BE {"pos": [55, 0, 16], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [60, 0, 12], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [60, 0, 26], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [60, 0, 34], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [62, 0, 25], "block": "minecraft:dispenser"}
+   BE {"pos": [62, 0, 41], "block": "minecraft:dispenser"}
+   BE {"pos": [8, 1, 19], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [8, 1, 28], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [8, 1, 32], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [20, 1, 45], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [35, 1, 28], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [35, 1, 45], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [50, 1, 19], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [62, 1, 25], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [62, 1, 41], "block": "minecraft:sculk_sensor"}
+== callfromthedepth/data/callfromthedepth_/structures/ancient_library.nbt size=[71, 15, 61] blocks=64965 entities={}
+   palette: {'minecraft:reinforced_deepslate': 447, 'minecraft:chest': 4, 'callfromthedepth_:deepgrib': 1}
+   BE {"pos": [6, 0, 23], "block": "minecraft:lectern"}
+   BE {"pos": [8, 0, 19], "block": "minecraft:dispenser", "Items": [["callfromthedepth_:sculkcreeper_spawn_egg", 1]]}
+   BE {"pos": [8, 0, 28], "block": "minecraft:dispenser", "Items": [["callfromthedepth_:sculkcreeper_spawn_egg", 1], ["callfromthedepth_:sculkcreeper_spawn_egg", 1]]}
+   BE {"pos": [8, 0, 32], "block": "minecraft:dispenser", "Items": [["callfromthedepth_:sculkcreeper_spawn_egg", 2]]}
+   BE {"pos": [14, 0, 39], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [16, 0, 13], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [17, 0, 16], "block": "minecraft:chest", "LootTable": "minecraft:chests/library_1"}
+   BE {"pos": [17, 0, 18], "block": "minecraft:chest", "LootTable": "minecraft:chests/library_1"}
+   BE {"pos": [20, 0, 45], "block": "minecraft:dispenser", "Items": [["callfromthedepth_:sculkcreeper_spawn_egg", 1]]}
+   BE {"pos": [23, 0, 44], "block": "minecraft:chest", "LootTable": "minecraft:chests/library_1"}
+   BE {"pos": [26, 0, 34], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [32, 0, 6], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [35, 0, 28], "block": "minecraft:dispenser", "Items": [["callfromthedepth_:sculkcreeper_spawn_egg", 2]]}
+   BE {"pos": [35, 0, 45], "block": "minecraft:dispenser", "Items": [["callfromthedepth_:sculkcreeper_spawn_egg", 1]]}
+   BE {"pos": [44, 0, 25], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [49, 0, 51], "block": "minecraft:lectern"}
+   BE {"pos": [50, 0, 12], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [50, 0, 19], "block": "minecraft:dispenser", "Items": [["callfromthedepth_:sculkcreeper_spawn_egg", 1]]}
+   BE {"pos": [55, 0, 16], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [60, 0, 12], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [60, 0, 26], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [60, 0, 34], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [62, 0, 25], "block": "minecraft:dispenser"}
+   BE {"pos": [62, 0, 41], "block": "minecraft:dispenser"}
+   BE {"pos": [64, 0, 46], "block": "minecraft:chest", "LootTable": "minecraft:chests/library_1"}
+   BE {"pos": [8, 1, 19], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [8, 1, 28], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [8, 1, 32], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [20, 1, 45], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [35, 1, 28], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [35, 1, 45], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [50, 1, 19], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [62, 1, 25], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [62, 1, 41], "block": "minecraft:sculk_sensor"}
+== callfromthedepth/data/callfromthedepth_/structures/ancient_prison.nbt size=[135, 92, 143] blocks=1776060 entities={'callfromthedepth_:citadelguardian': 16, 'callfromthedepth_:marbleextruder': 11, 'minecraft:armor_stand': 8}
+   palette: {'callfromthedepth_:depthsstonestairs': 136, 'callfromthedepth_:lostsoulssand': 91, 'callfromthedepth_:bonespiralcolumn': 23, 'minecraft:chest': 20, 'callfromthedepth_:silenttreetrapdoor': 8, 'callfromthedepth_:silenttreefence': 5, 'minecraft:spawner': 4, 'callfromthedepth_:chiseleddepthstonetiles': 2, 'minecraft:trapped_chest': 2}
+   BE {"pos": [109, 8, 80], "block": "minecraft:skeleton_skull"}
+   BE {"pos": [111, 8, 78], "block": "minecraft:skeleton_skull"}
+   BE {"pos": [119, 8, 95], "block": "minecraft:chest"}
+   BE {"pos": [119, 8, 96], "block": "minecraft:chest", "LootTable": "minecraft:chests/ancient_city"}
+   BE {"pos": [107, 9, 76], "block": "minecraft:skeleton_skull"}
+   BE {"pos": [107, 9, 81], "block": "minecraft:skeleton_skull"}
+   BE {"pos": [108, 9, 77], "block": "minecraft:skeleton_skull"}
+   BE {"pos": [110, 9, 77], "block": "minecraft:skeleton_skull"}
+   BE {"pos": [111, 9, 93], "block": "minecraft:skeleton_skull"}
+   BE {"pos": [116, 9, 92], "block": "minecraft:skeleton_skull"}
+   BE {"pos": [120, 9, 93], "block": "minecraft:skeleton_skull"}
+   BE {"pos": [124, 9, 76], "block": "minecraft:skeleton_skull"}
+   BE {"pos": [124, 9, 84], "block": "minecraft:skeleton_skull"}
+   BE {"pos": [125, 9, 76], "block": "minecraft:skeleton_skull"}
+   BE {"pos": [125, 9, 79], "block": "minecraft:skeleton_skull"}
+   BE {"pos": [127, 9, 76], "block": "minecraft:skeleton_skull"}
+   BE {"pos": [107, 10, 78], "block": "minecraft:skeleton_skull"}
+   BE {"pos": [115, 10, 96], "block": "minecraft:skeleton_skull"}
+   BE {"pos": [126, 10, 82], "block": "minecraft:skeleton_skull"}
+   BE {"pos": [127, 10, 79], "block": "minecraft:skeleton_skull"}
+   BE {"pos": [3, 29, 37], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [4, 29, 38], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [6, 29, 39], "block": "minecraft:chest", "LootTable": "minecraft:chests/library_1"}
+   BE {"pos": [7, 29, 27], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [8, 29, 27], "block": "minecraft:chest", "LootTable": "minecraft:chests/library_1"}
+   BE {"pos": [9, 29, 27], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [10, 29, 39], "block": "minecraft:chest", "LootTable": "minecraft:chests/library_1"}
+   BE {"pos": [12, 29, 38], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [13, 29, 37], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [3, 30, 37], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [4, 30, 38], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [7, 30, 27], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [9, 30, 27], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [12, 30, 38], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [13, 30, 37], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [3, 31, 37], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [4, 31, 38], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [6, 31, 27], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [10, 31, 27], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [12, 31, 38], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [13, 31, 37], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [37, 31, 76], "block": "minecraft:skeleton_skull"}
+   BE {"pos": [37, 31, 92], "block": "minecraft:skeleton_skull"}
+   BE {"pos": [37, 31, 95], "block": "minecraft:cyan_bed"}
+   BE {"pos": [37, 31, 96], "block": "minecraft:cyan_bed"}
+   BE {"pos": [38, 31, 76], "block": "minecraft:cyan_bed"}
+   BE {"pos": [38, 31, 77], "block": "minecraft:cyan_bed"}
+   BE {"pos": [40, 31, 95], "block": "minecraft:cyan_bed"}
+   BE {"pos": [40, 31, 96], "block": "minecraft:cyan_bed"}
+   BE {"pos": [41, 31, 76], "block": "minecraft:cyan_bed"}
+   BE {"pos": [41, 31, 77], "block": "minecraft:cyan_bed"}
+   BE {"pos": [42, 31, 77], "block": "minecraft:skeleton_skull"}
+   BE {"pos": [43, 31, 95], "block": "minecraft:cyan_bed"}
+   BE {"pos": [43, 31, 96], "block": "minecraft:cyan_bed"}
+   BE {"pos": [44, 31, 76], "block": "minecraft:cyan_bed"}
+   BE {"pos": [44, 31, 77], "block": "minecraft:cyan_bed"}
+   BE {"pos": [44, 31, 96], "block": "minecraft:skeleton_skull"}
+   BE {"pos": [46, 31, 95], "block": "minecraft:cyan_bed"}
+   BE {"pos": [46, 31, 96], "block": "minecraft:cyan_bed"}
+   BE {"pos": [47, 31, 76], "block": "minecraft:cyan_bed"}
+   BE {"pos": [47, 31, 77], "block": "minecraft:cyan_bed"}
+   BE {"pos": [49, 31, 95], "block": "minecraft:cyan_bed"}
+   BE {"pos": [49, 31, 96], "block": "minecraft:cyan_bed"}
+   BE {"pos": [50, 31, 76], "block": "minecraft:cyan_bed"}
+   BE {"pos": [50, 31, 77], "block": "minecraft:cyan_bed"}
+   BE {"pos": [51, 31, 77], "block": "minecraft:skeleton_skull"}
+   BE {"pos": [52, 31, 95], "block": "minecraft:cyan_bed"}
+   BE {"pos": [52, 31, 96], "block": "minecraft:cyan_bed"}
+   BE {"pos": [53, 31, 76], "block": "minecraft:cyan_bed"}
+   BE {"pos": [53, 31, 77], "block": "minecraft:cyan_bed"}
+   BE {"pos": [53, 31, 96], "block": "minecraft:skeleton_skull"}
+   BE {"pos": [54, 31, 76], "block": "minecraft:chest", "LootTable": "minecraft:chests/ancient_city"}
+   BE {"pos": [54, 31, 96], "block": "minecraft:chest"}
+   BE {"pos": [55, 31, 96], "block": "minecraft:chest", "LootTable": "minecraft:chests/ancient_city"}
+   BE {"pos": [56, 31, 76], "block": "minecraft:cyan_bed"}
+   BE {"pos": [56, 31, 77], "block": "minecraft:cyan_bed"}
+   BE {"pos": [56, 31, 95], "block": "minecraft:cyan_bed"}
+   BE {"pos": [56, 31, 96], "block": "minecraft:cyan_bed"}
+   BE {"pos": [3, 32, 37], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [4, 32, 38], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [6, 32, 27], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [10, 32, 27], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [12, 32, 38], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [13, 32, 37], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [71, 32, 22], "block": "minecraft:dispenser", "Items": [["minecraft:tnt", 1]]}
+   BE {"pos": [3, 33, 37], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [4, 33, 38], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [6, 33, 27], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [10, 33, 27], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [12, 33, 38], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [13, 33, 37], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [71, 33, 22], "block": "minecraft:trapped_chest"}
+   BE {"pos": [72, 33, 39], "block": "minecraft:cyan_bed"}
+   BE {"pos": [72, 33, 40], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [72, 33, 41], "block": "minecraft:cyan_bed"}
+   BE {"pos": [72, 33, 45], "block": "minecraft:cyan_bed"}
+   BE {"pos": [72, 33, 46], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [72, 33, 47], "block": "minecraft:cyan_bed"}
+   BE {"pos": [73, 33, 39], "block": "minecraft:cyan_bed"}
+   BE {"pos": [73, 33, 41], "block": "minecraft:cyan_bed"}
+   BE {"pos": [73, 33, 45], "block": "minecraft:cyan_bed"}
+   BE {"pos": [73, 33, 47], "block": "minecraft:cyan_bed"}
+   BE {"pos": [75, 33, 48], "block": "minecraft:cyan_bed"}
+   BE {"pos": [75, 33, 49], "block": "minecraft:cyan_bed"}
+   BE {"pos": [76, 33, 49], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [77, 33, 16], "block": "minecraft:chest", "LootTable": "minecraft:chests/deep_citadel_loot_hight"}
+   BE {"pos": [77, 33, 48], "block": "minecraft:cyan_bed"}
+   BE {"pos": [77, 33, 49], "block": "minecraft:cyan_bed"}
+   BE {"pos": [78, 33, 49], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [79, 33, 48], "block": "minecraft:cyan_bed"}
+   BE {"pos": [79, 33, 49], "block": "minecraft:cyan_bed"}
+   BE {"pos": [81, 33, 48], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [92, 33, 39], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [93, 33, 38], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [95, 33, 49], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [96, 33, 49], "block": "minecraft:lectern"}
+   BE {"pos": [97, 33, 49], "block": "minecraft:jukebox"}
+   BE {"pos": [99, 33, 49], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [101, 33, 38], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [102, 33, 39], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [83, 34, 22], "block": "minecraft:skeleton_skull"}
+   BE {"pos": [83, 34, 24], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [92, 34, 39], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [93, 34, 38], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [95, 34, 49], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [99, 34, 49], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [101, 34, 38], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [102, 34, 39], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [71, 35, 42], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [71, 35, 43], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [71, 35, 44], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [83, 35, 24], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [92, 35, 39], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [93, 35, 38], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [95, 35, 49], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [99, 35, 49], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [101, 35, 38], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [102, 35, 39], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [71, 36, 41], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [71, 36, 42], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [71, 36, 43], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [71, 36, 45], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [83, 36, 24], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [92, 36, 39], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [93, 36, 38], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [95, 36, 49], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [99, 36, 49], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [101, 36, 38], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [102, 36, 39], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [71, 37, 42], "block": "minecraft:skeleton_skull"}
+   BE {"pos": [71, 37, 45], "block": "minecraft:skeleton_skull"}
+   BE {"pos": [92, 37, 39], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [93, 37, 38], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [95, 37, 49], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [99, 37, 49], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [101, 37, 38], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [102, 37, 39], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [83, 38, 21], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [95, 38, 49], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [96, 38, 49], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [97, 38, 49], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [98, 38, 49], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [99, 38, 49], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [36, 39, 76], "block": "minecraft:cyan_bed"}
+   BE {"pos": [36, 39, 77], "block": "minecraft:cyan_bed"}
+   BE {"pos": [37, 39, 76], "block": "minecraft:skeleton_skull"}
+   BE {"pos": [38, 39, 95], "block": "minecraft:cyan_bed"}
+   BE {"pos": [38, 39, 96], "block": "minecraft:cyan_bed"}
+   BE {"pos": [39, 39, 76], "block": "minecraft:cyan_bed"}
+   BE {"pos": [39, 39, 77], "block": "minecraft:cyan_bed"}
+   BE {"pos": [39, 39, 96], "block": "minecraft:skeleton_skull"}
+   BE {"pos": [41, 39, 76], "block": "minecraft:cyan_bed"}
+   BE {"pos": [41, 39, 77], "block": "minecraft:cyan_bed"}
+   BE {"pos": [41, 39, 95], "block": "minecraft:cyan_bed"}
+   BE {"pos": [41, 39, 96], "block": "minecraft:cyan_bed"}
+   BE {"pos": [44, 39, 76], "block": "minecraft:cyan_bed"}
+   BE {"pos": [44, 39, 77], "block": "minecraft:cyan_bed"}
+   BE {"pos": [44, 39, 95], "block": "minecraft:cyan_bed"}
+   BE {"pos": [44, 39, 96], "block": "minecraft:cyan_bed"}
+   BE {"pos": [45, 39, 96], "block": "minecraft:skeleton_skull"}
+   BE {"pos": [46, 39, 76], "block": "minecraft:skeleton_skull"}
+   BE {"pos": [47, 39, 76], "block": "minecraft:cyan_bed"}
+   BE {"pos": [47, 39, 77], "block": "minecraft:cyan_bed"}
+   BE {"pos": [47, 39, 95], "block": "minecraft:cyan_bed"}
+   BE {"pos": [47, 39, 96], "block": "minecraft:cyan_bed"}
+   BE {"pos": [48, 39, 76], "block": "minecraft:chest", "LootTable": "minecraft:chests/ancient_city"}
+   BE {"pos": [48, 39, 96], "block": "minecraft:chest"}
+   BE {"pos": [49, 39, 76], "block": "minecraft:chest"}
+   BE {"pos": [49, 39, 96], "block": "minecraft:chest", "LootTable": "minecraft:chests/ancient_city"}
+   BE {"pos": [50, 39, 76], "block": "minecraft:cyan_bed"}
+   BE {"pos": [50, 39, 77], "block": "minecraft:cyan_bed"}
+   BE {"pos": [50, 39, 95], "block": "minecraft:cyan_bed"}
+   BE {"pos": [50, 39, 96], "block": "minecraft:cyan_bed"}
+   BE {"pos": [51, 39, 96], "block": "minecraft:skeleton_skull"}
+   BE {"pos": [52, 39, 76], "block": "minecraft:skeleton_skull"}
+   BE {"pos": [53, 39, 76], "block": "minecraft:cyan_bed"}
+   BE {"pos": [53, 39, 77], "block": "minecraft:cyan_bed"}
+   BE {"pos": [53, 39, 95], "block": "minecraft:cyan_bed"}
+   BE {"pos": [53, 39, 96], "block": "minecraft:cyan_bed"}
+   BE {"pos": [56, 39, 76], "block": "minecraft:cyan_bed"}
+   BE {"pos": [56, 39, 77], "block": "minecraft:cyan_bed"}
+   BE {"pos": [56, 39, 95], "block": "minecraft:cyan_bed"}
+   BE {"pos": [56, 39, 96], "block": "minecraft:cyan_bed"}
+   BE {"pos": [8, 48, 1], "block": "minecraft:spawner", "SpawnData": "callfromthedepth_:marbleextruder"}
+   BE {"pos": [32, 48, 86], "block": "minecraft:spawner", "SpawnData": "callfromthedepth_:marbleextruder"}
+   BE {"pos": [46, 48, 141], "block": "minecraft:spawner", "SpawnData": "callfromthedepth_:marbleextruder"}
+   BE {"pos": [77, 48, 16], "block": "minecraft:spawner", "SpawnData": "callfromthedepth_:marbleextruder"}
+   BE {"pos": [107, 49, 77], "block": "minecraft:skeleton_skull"}
+   BE {"pos": [107, 49, 78], "block": "minecraft:cyan_bed"}
+   BE {"pos": [107, 49, 79], "block": "minecraft:cyan_bed"}
+   BE {"pos": [107, 49, 94], "block": "minecraft:cyan_bed"}
+   BE {"pos": [107, 49, 95], "block": "minecraft:cyan_bed"}
+   BE {"pos": [107, 49, 96], "block": "minecraft:chest"}
+   BE {"pos": [108, 49, 78], "block": "minecraft:cyan_bed"}
+   BE {"pos": [108, 49, 79], "block": "minecraft:cyan_bed"}
+   BE {"pos": [108, 49, 96], "block": "minecraft:skeleton_skull"}
+   BE {"pos": [127, 49, 76], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [127, 49, 77], "block": "minecraft:lectern"}
+   BE {"pos": [127, 49, 78], "block": "minecraft:lectern"}
+   BE {"pos": [127, 49, 79], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [127, 49, 93], "block": "minecraft:cyan_bed"}
+   BE {"pos": [127, 49, 94], "block": "minecraft:cyan_bed"}
+   BE {"pos": [127, 49, 96], "block": "minecraft:skeleton_skull"}
+   BE {"pos": [127, 50, 76], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [127, 50, 77], "block": "minecraft:skeleton_wall_skull"}
+   BE {"pos": [127, 50, 78], "block": "minecraft:skeleton_wall_skull"}
+   BE {"pos": [127, 50, 79], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [127, 51, 76], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [127, 51, 79], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [107, 59, 94], "block": "minecraft:cyan_bed"}
+   BE {"pos": [107, 59, 95], "block": "minecraft:cyan_bed"}
+   BE {"pos": [31, 74, 71], "block": "minecraft:soul_campfire"}
+   BE {"pos": [31, 74, 102], "block": "minecraft:soul_campfire"}
+   BE {"pos": [61, 74, 71], "block": "minecraft:soul_campfire"}
+   BE {"pos": [61, 74, 102], "block": "minecraft:soul_campfire"}
+   BE {"pos": [116, 81, 76], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [117, 81, 76], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [118, 81, 76], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [115, 82, 76], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [116, 82, 76], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [118, 82, 76], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [119, 82, 76], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [117, 83, 76], "block": "minecraft:skeleton_wall_skull"}
+   BE {"pos": [97, 86, 50], "block": "minecraft:dispenser", "Items": [["minecraft:tnt", 1]]}
+   BE {"pos": [90, 87, 43], "block": "minecraft:chest", "LootTable": "minecraft:chests/deep_citadel_loot_hight"}
+   BE {"pos": [97, 87, 36], "block": "minecraft:chest", "LootTable": "minecraft:chests/deep_citadel_loot_hight"}
+   BE {"pos": [97, 87, 50], "block": "minecraft:trapped_chest"}
+   BE {"pos": [101, 90, 73], "block": "minecraft:chest", "LootTable": "minecraft:chests/deep_citadel_loot_hight"}
+   BE {"pos": [101, 90, 97], "block": "minecraft:chest", "LootTable": "minecraft:chests/rare"}
+   BE {"pos": [105, 90, 71], "block": "minecraft:chest", "LootTable": "minecraft:chests/ancient_tower_lootmid"}
+   BE {"pos": [105, 90, 101], "block": "minecraft:chest", "LootTable": "minecraft:chests/deep_citadel_loot_hight"}
+== callfromthedepth/data/callfromthedepth_/structures/ancient_sacrificial_bastion.nbt size=[62, 78, 109] blocks=527124 entities={'callfromthedepth_:citadelguardian': 4}
+   palette: {'callfromthedepth_:silentleaves': 4734, 'callfromthedepth_:marble_block': 2168, 'callfromthedepth_:deepgrass': 1685, 'callfromthedepth_:silent_tree': 1681, 'minecraft:reinforced_deepslate': 755, 'callfromthedepth_:deep_energylight_stone': 302, 'callfromthedepth_:depthcone': 130, 'callfromthedepth_:lushsilentvines': 63, 'callfromthedepth_:soultree': 60, 'callfromthedepth_:depthsforestgrass': 28, 'callfromthedepth_:bluecrystall': 21, 'callfromthedepth_:deepflower': 18, 'callfromthedepth_:depthsstonetiles': 12, 'callfromthedepth_:chiseleddepthstonebricks': 12, 'minecraft:sculk_catalyst': 8, 'callfromthedepth_:silenttreetrapdoor': 4, 'minecraft:trapped_chest': 4, 'minecraft:chest': 1, 'callfromthedepth_:stone_of_sacrificial': 1}
+   BE {"pos": [31, 1, 73], "block": "minecraft:trapped_chest", "Items": [["callfromthedepth_:depth", 1]]}
+   BE {"pos": [18, 36, 25], "block": "minecraft:sculk_catalyst"}
+   BE {"pos": [22, 36, 15], "block": "minecraft:sculk_catalyst"}
+   BE {"pos": [37, 36, 21], "block": "minecraft:sculk_catalyst"}
+   BE {"pos": [39, 36, 40], "block": "minecraft:sculk_catalyst"}
+   BE {"pos": [42, 36, 33], "block": "minecraft:sculk_catalyst"}
+   BE {"pos": [33, 46, 44], "block": "minecraft:chest", "Items": [["minecraft:golden_apple", 1], ["minecraft:golden_apple", 1], ["callfromthedepth_:agonykey", 1], ["minecraft:golden_apple", 1], ["callfromthedepth_:transmutationnote", 1], ["minecraft:golden_apple", 1]]}
+   BE {"pos": [31, 48, 78], "block": "callfromthedepth_:stone_of_sacrificial"}
+   BE {"pos": [2, 52, 44], "block": "minecraft:trapped_chest", "LootTable": "minecraft:chests/deep_citadel_loot_hight"}
+   BE {"pos": [7, 52, 40], "block": "minecraft:sculk_catalyst"}
+   BE {"pos": [47, 52, 48], "block": "minecraft:sculk_catalyst"}
+   BE {"pos": [48, 52, 41], "block": "minecraft:sculk_catalyst"}
+   BE {"pos": [12, 75, 44], "block": "minecraft:trapped_chest", "LootTable": "minecraft:chests/deep_citadel_loot_hight"}
+   BE {"pos": [50, 75, 44], "block": "minecraft:trapped_chest", "LootTable": "minecraft:chests/rare"}
+== callfromthedepth/data/callfromthedepth_/structures/ancient_shrine.nbt size=[15, 19, 15] blocks=4275 entities={}
+   palette: {'minecraft:reinforced_deepslate': 129, 'minecraft:chest': 3, 'minecraft:sculk_shrieker': 2, 'minecraft:sculk_catalyst': 1, 'minecraft:command_block': 1}
+   BE {"pos": [1, 1, 5], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [1, 1, 13], "block": "minecraft:chest", "LootTable": "minecraft:chests/tample"}
+   BE {"pos": [2, 1, 2], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [7, 1, 5], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [10, 1, 10], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [13, 1, 12], "block": "minecraft:dispenser"}
+   BE {"pos": [13, 2, 12], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [1, 9, 3], "block": "minecraft:chest", "LootTable": "minecraft:chests/tample"}
+   BE {"pos": [1, 9, 13], "block": "minecraft:sculk_catalyst"}
+   BE {"pos": [5, 9, 12], "block": "minecraft:dispenser", "Items": [["callfromthedepth_:citadelguardian_spawn_egg", 1]]}
+   BE {"pos": [9, 9, 13], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [11, 9, 2], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [12, 9, 13], "block": "minecraft:chest"}
+   BE {"pos": [13, 9, 10], "block": "minecraft:lectern"}
+   BE {"pos": [5, 10, 12], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [12, 11, 13], "block": "minecraft:command_block"}
+== callfromthedepth/data/callfromthedepth_/structures/ancient_shrines.nbt size=[15, 19, 15] blocks=4275 entities={'callfromthedepth_:citadelguardian': 1}
+   palette: {'minecraft:reinforced_deepslate': 129, 'minecraft:sculk_shrieker': 2, 'minecraft:chest': 2, 'minecraft:sculk_catalyst': 1}
+   BE {"pos": [1, 1, 5], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [1, 1, 13], "block": "minecraft:chest", "LootTable": "minecraft:chests/tample"}
+   BE {"pos": [2, 1, 2], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [7, 1, 5], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [10, 1, 10], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [13, 1, 12], "block": "minecraft:dispenser"}
+   BE {"pos": [13, 2, 12], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [1, 9, 3], "block": "minecraft:chest", "LootTable": "minecraft:chests/tample"}
+   BE {"pos": [1, 9, 13], "block": "minecraft:sculk_catalyst"}
+   BE {"pos": [5, 9, 12], "block": "minecraft:dispenser"}
+   BE {"pos": [9, 9, 13], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [11, 9, 2], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [13, 9, 10], "block": "minecraft:lectern"}
+   BE {"pos": [5, 10, 12], "block": "minecraft:sculk_sensor"}
+== callfromthedepth/data/callfromthedepth_/structures/ancient_tower.nbt size=[17, 67, 17] blocks=19363 entities={'minecraft:warden': 1}
+   palette: {'minecraft:reinforced_deepslate': 1134, 'minecraft:sculk_catalyst': 5, 'minecraft:sculk_shrieker': 3, 'minecraft:chest': 2}
+   BE {"pos": [3, 31, 12], "block": "minecraft:sculk_catalyst"}
+   BE {"pos": [5, 31, 3], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [7, 31, 9], "block": "minecraft:sculk_catalyst"}
+   BE {"pos": [9, 31, 6], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [11, 31, 15], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [12, 31, 9], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [12, 31, 15], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [1, 42, 7], "block": "minecraft:chest", "LootTable": "minecraft:chests/ancient_tower_lootmid"}
+   BE {"pos": [3, 42, 13], "block": "minecraft:sculk_catalyst"}
+   BE {"pos": [6, 42, 4], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [8, 42, 2], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [10, 42, 1], "block": "minecraft:sculk_catalyst"}
+   BE {"pos": [12, 42, 5], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [5, 52, 6], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [8, 52, 15], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [9, 52, 3], "block": "minecraft:sculk_catalyst"}
+   BE {"pos": [15, 52, 8], "block": "minecraft:chest", "LootTable": "minecraft:chests/ancient_tower_loothight"}
+== callfromthedepth/data/callfromthedepth_/structures/ancient_tower_ruins.nbt size=[50, 39, 64] blocks=124800 entities={}
+   palette: {'minecraft:reinforced_deepslate': 889, 'callfromthedepth_:marble_block': 775, 'minecraft:sculk_catalyst': 6, 'callfromthedepth_:bonedsculkstone': 5, 'minecraft:chest': 5}
+   BE {"pos": [21, 19, 10], "block": "minecraft:chest", "LootTable": "minecraft:chests/rare"}
+   BE {"pos": [23, 19, 5], "block": "minecraft:sculk_catalyst"}
+   BE {"pos": [23, 19, 11], "block": "minecraft:sculk_catalyst"}
+   BE {"pos": [24, 19, 13], "block": "minecraft:sculk_catalyst"}
+   BE {"pos": [27, 20, 3], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [5, 22, 33], "block": "minecraft:chest", "LootTable": "minecraft:chests/tample"}
+   BE {"pos": [9, 22, 25], "block": "minecraft:furnace"}
+   BE {"pos": [9, 22, 37], "block": "minecraft:furnace"}
+   BE {"pos": [10, 22, 25], "block": "minecraft:furnace"}
+   BE {"pos": [10, 22, 37], "block": "minecraft:furnace"}
+   BE {"pos": [12, 22, 25], "block": "minecraft:furnace"}
+   BE {"pos": [12, 22, 37], "block": "minecraft:furnace"}
+   BE {"pos": [13, 22, 25], "block": "minecraft:furnace"}
+   BE {"pos": [13, 22, 37], "block": "minecraft:furnace"}
+   BE {"pos": [17, 22, 29], "block": "minecraft:chest", "LootTable": "minecraft:chests/library_1"}
+   BE {"pos": [25, 29, 56], "block": "minecraft:sculk_catalyst"}
+   BE {"pos": [26, 29, 56], "block": "minecraft:sculk_catalyst"}
+   BE {"pos": [29, 29, 48], "block": "minecraft:chest", "LootTable": "minecraft:chests/tample"}
+   BE {"pos": [34, 29, 53], "block": "minecraft:sculk_catalyst"}
+   BE {"pos": [21, 33, 11], "block": "minecraft:chest", "LootTable": "minecraft:chests/tample"}
+== callfromthedepth/data/callfromthedepth_/structures/ancientruins2.nbt size=[10, 5, 10] blocks=500 entities={}
+   palette: {'minecraft:reinforced_deepslate': 19, 'minecraft:chest': 1, 'minecraft:sculk_catalyst': 1}
+   BE {"pos": [1, 0, 4], "block": "minecraft:chest", "Items": [["minecraft:experience_bottle", 1], ["minecraft:silence_armor_trim_smithing_template", 1]]}
+   BE {"pos": [7, 0, 6], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [2, 1, 2], "block": "minecraft:sculk_catalyst"}
+== callfromthedepth/data/callfromthedepth_/structures/aq.nbt size=[3, 52, 79] blocks=12324 entities={}
+   palette: {}
+== callfromthedepth/data/callfromthedepth_/structures/aq2.nbt size=[3, 52, 79] blocks=12324 entities={}
+   palette: {}
+== callfromthedepth/data/callfromthedepth_/structures/bigtest1.nbt size=[64, 64, 100] blocks=409600 entities={}
+   palette: {}
+== callfromthedepth/data/callfromthedepth_/structures/bscn.nbt size=[70, 70, 90] blocks=441000 entities={}
+   palette: {'minecraft:reinforced_deepslate': 63, 'callfromthedepth_:lostsoulssand': 33, 'callfromthedepth_:corruptedstone': 1}
+== callfromthedepth/data/callfromthedepth_/structures/bscn2.nbt size=[70, 70, 90] blocks=441000 entities={}
+   palette: {'minecraft:reinforced_deepslate': 63, 'callfromthedepth_:lostsoulssand': 33, 'callfromthedepth_:corruptedstone': 1}
+== callfromthedepth/data/callfromthedepth_/structures/catacombs1.nbt size=[117, 10, 117] blocks=136890 entities={'callfromthedepth_:cursedghost': 2}
+   palette: {'minecraft:sculk_shrieker': 63, 'minecraft:chest': 21, 'minecraft:trapped_chest': 3}
+   BE {"pos": [17, 0, 49], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [18, 0, 49], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [19, 0, 44], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [19, 0, 46], "block": "minecraft:dispenser", "Items": [["minecraft:arrow", 1], ["minecraft:arrow", 1], ["minecraft:arrow", 1], ["minecraft:arrow", 1], ["minecraft:arrow", 1]]}
+   BE {"pos": [19, 0, 50], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [20, 0, 43], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [20, 0, 48], "block": "minecraft:dispenser", "Items": [["minecraft:arrow", 1]]}
+   BE {"pos": [20, 0, 49], "block": "minecraft:dispenser"}
+   BE {"pos": [20, 0, 50], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [21, 0, 44], "block": "minecraft:dispenser", "Items": [["minecraft:arrow", 1], ["minecraft:arrow", 1], ["minecraft:arrow", 1], ["minecraft:arrow", 1]]}
+   BE {"pos": [21, 0, 45], "block": "minecraft:dispenser"}
+   BE {"pos": [23, 0, 44], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [24, 0, 43], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [24, 0, 48], "block": "minecraft:dispenser", "Items": [["minecraft:arrow", 1], ["minecraft:arrow", 1], ["minecraft:arrow", 1], ["minecraft:arrow", 1], ["minecraft:arrow", 1], ["minecraft:arrow", 1], ["minecraft:arrow", 1], ["minecraft:arrow", 1], ["minecraft:arrow", 1]]}
+   BE {"pos": [26, 0, 44], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [31, 0, 64], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [32, 0, 64], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [32, 0, 66], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [32, 0, 68], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 2], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [33, 0, 64], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [33, 0, 67], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [35, 0, 66], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [35, 0, 67], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [35, 0, 68], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [54, 0, 93], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [54, 0, 96], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [55, 0, 93], "block": "minecraft:dispenser", "Items": [["minecraft:tnt", 1]]}
+   BE {"pos": [55, 0, 95], "block": "minecraft:dispenser", "Items": [["minecraft:arrow", 1]]}
+   BE {"pos": [56, 0, 93], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [56, 0, 95], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [57, 0, 20], "block": "minecraft:dispenser", "Items": [["minecraft:tnt", 1]]}
+   BE {"pos": [93, 0, 66], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [93, 0, 67], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [93, 0, 68], "block": "minecraft:dispenser"}
+   BE {"pos": [93, 0, 83], "block": "minecraft:dispenser", "Items": [["minecraft:arrow", 1], ["minecraft:arrow", 1], ["minecraft:arrow", 1], ["minecraft:arrow", 1]]}
+   BE {"pos": [93, 0, 84], "block": "minecraft:dispenser", "Items": [["minecraft:tnt", 1]]}
+   BE {"pos": [93, 0, 85], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [94, 0, 65], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [95, 0, 59], "block": "minecraft:dispenser", "Items": [["minecraft:tnt", 1]]}
+   BE {"pos": [95, 0, 67], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [95, 0, 83], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [96, 0, 65], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [96, 0, 66], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [96, 0, 69], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [96, 0, 84], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [96, 0, 86], "block": "minecraft:dispenser", "Items": [["minecraft:arrow", 1], ["minecraft:arrow", 1]]}
+   BE {"pos": [97, 0, 68], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [97, 0, 70], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [98, 0, 83], "block": "minecraft:dispenser", "Items": [["minecraft:tnt", 1]]}
+   BE {"pos": [99, 0, 66], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [99, 0, 67], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [99, 0, 68], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 2]]}
+   BE {"pos": [99, 0, 83], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [99, 0, 84], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [99, 0, 85], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [101, 0, 66], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [101, 0, 67], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [101, 0, 69], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [102, 0, 65], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [102, 0, 68], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 2], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [104, 0, 66], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [104, 0, 67], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [104, 0, 68], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [104, 0, 96], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [105, 0, 95], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [106, 0, 94], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [106, 0, 96], "block": "minecraft:dispenser", "Items": [["minecraft:arrow", 1], ["minecraft:arrow", 1], ["minecraft:arrow", 1], ["minecraft:arrow", 1], ["minecraft:arrow", 1], ["minecraft:arrow", 1], ["minecraft:arrow", 1]]}
+   BE {"pos": [107, 0, 93], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [107, 0, 95], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [107, 0, 97], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [107, 0, 99], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [2, 1, 11], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [2, 1, 69], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [3, 1, 11], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [3, 1, 69], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [5, 1, 36], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [5, 1, 94], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [7, 1, 30], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [7, 1, 34], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [7, 1, 66], "block": "minecraft:dispenser", "Items": [["minecraft:arrow", 1], ["minecraft:arrow", 1], ["minecraft:arrow", 1], ["minecraft:arrow", 1]]}
+   BE {"pos": [7, 1, 67], "block": "minecraft:dispenser", "Items": [["minecraft:arrow", 1], ["minecraft:arrow", 1], ["minecraft:arrow", 1], ["minecraft:arrow", 1], ["minecraft:arrow", 1], ["minecraft:arrow", 1]]}
+   BE {"pos": [7, 1, 68], "block": "minecraft:dispenser", "Items": [["minecraft:arrow", 1], ["minecraft:arrow", 1], ["minecraft:arrow", 1], ["minecraft:arrow", 1], ["minecraft:arrow", 1]]}
+   BE {"pos": [7, 1, 88], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [7, 1, 92], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [11, 1, 40], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [11, 1, 55], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [11, 1, 56], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [11, 1, 98], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [11, 1, 113], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [11, 1, 114], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [12, 1, 37], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [12, 1, 38], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 2], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [12, 1, 39], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [13, 1, 16], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [13, 1, 74], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [16, 1, 45], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [16, 1, 103], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [18, 1, 11], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [18, 1, 24], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [18, 1, 69], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [18, 1, 82], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [18, 1, 112], "block": "minecraft:chest"}
+   BE {"pos": [18, 1, 113], "block": "minecraft:chest", "LootTable": "minecraft:chests/deep_citadel_loot_hight"}
+   BE {"pos": [18, 1, 114], "block": "minecraft:chest"}
+   BE {"pos": [19, 1, 24], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [19, 1, 36], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [19, 1, 82], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [20, 1, 36], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [20, 1, 78], "block": "minecraft:soul_campfire"}
+   BE {"pos": [20, 1, 80], "block": "minecraft:chest"}
+   BE {"pos": [21, 1, 36], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [22, 1, 5], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [22, 1, 9], "block": "minecraft:chest"}
+   BE {"pos": [22, 1, 63], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [22, 1, 78], "block": "minecraft:chest"}
+   BE {"pos": [22, 1, 80], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [24, 1, 7], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [24, 1, 39], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [24, 1, 40], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [24, 1, 65], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [24, 1, 97], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [24, 1, 98], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [28, 1, 7], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [28, 1, 65], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [30, 1, 51], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [30, 1, 109], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [34, 1, 18], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [34, 1, 19], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [34, 1, 51], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [34, 1, 76], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [34, 1, 77], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [34, 1, 109], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [36, 1, 53], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [36, 1, 111], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [39, 1, 34], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [39, 1, 59], "block": "minecraft:chest", "Items": [["callfromthedepth_:immemorialupgradesmithingtemplate", 1], ["minecraft:golden_carrot", 1], ["minecraft:golden_carrot", 1], ["callfromthedepth_:immemorialscrap", 1], ["minecraft:golden_carrot", 1], ["callfromthedepth_:immemorialupgradesmithingtemplate", 1], ["minecraft:diamond_helmet", 1], ["callfromthedepth_:immemorialscrap", 1], ["minecr
+   BE {"pos": [39, 1, 92], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [40, 1, 34], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [40, 1, 47], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [40, 1, 59], "block": "minecraft:chest", "Items": [["callfromthedepth_:immemorialscrap", 1], ["minecraft:golden_carrot", 1], ["minecraft:golden_carrot", 1], ["minecraft:golden_carrot", 1], ["minecraft:diamond", 1], ["callfromthedepth_:immemorialupgradesmithingtemplate", 1], ["minecraft:golden_carrot", 1], ["minecraft:golden_carrot", 1], ["minecraft:diamond_boots", 1], ["callfromthedepth_:i
+   BE {"pos": [40, 1, 92], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [40, 1, 105], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [42, 1, 13], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [42, 1, 71], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [45, 1, 42], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [45, 1, 100], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [47, 1, 2], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [47, 1, 3], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [47, 1, 18], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [47, 1, 60], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [47, 1, 61], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [47, 1, 76], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [51, 1, 24], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [51, 1, 28], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [51, 1, 82], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [51, 1, 86], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [53, 1, 22], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [53, 1, 80], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [55, 1, 47], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [55, 1, 105], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [56, 1, 47], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [56, 1, 105], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [57, 1, 20], "block": "minecraft:trapped_chest"}
+   BE {"pos": [57, 1, 98], "block": "minecraft:chest", "LootTable": "minecraft:chests/deep_citadel_loot_hight"}
+   BE {"pos": [59, 1, 7], "block": "minecraft:furnace"}
+   BE {"pos": [60, 1, 11], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [60, 1, 69], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [61, 1, 9], "block": "minecraft:soul_campfire"}
+   BE {"pos": [61, 1, 69], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [63, 1, 11], "block": "minecraft:chest", "LootTable": "minecraft:chests/deep_citadel_loot_hight"}
+   BE {"pos": [63, 1, 36], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [63, 1, 94], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [65, 1, 30], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [65, 1, 34], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [65, 1, 88], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [65, 1, 92], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [66, 1, 53], "block": "minecraft:chest", "LootTable": "minecraft:chests/deep_citadel_loot_hight"}
+   BE {"pos": [66, 1, 57], "block": "minecraft:chest"}
+   BE {"pos": [67, 1, 53], "block": "minecraft:chest"}
+   BE {"pos": [67, 1, 57], "block": "minecraft:chest", "LootTable": "minecraft:chests/rare"}
+   BE {"pos": [69, 1, 40], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [69, 1, 55], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [69, 1, 56], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [69, 1, 98], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [69, 1, 113], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [69, 1, 114], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [71, 1, 16], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [71, 1, 74], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [74, 1, 45], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [74, 1, 103], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [76, 1, 11], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [76, 1, 24], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [76, 1, 69], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [76, 1, 82], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [77, 1, 24], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [77, 1, 82], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [80, 1, 5], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [80, 1, 63], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [82, 1, 7], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [82, 1, 39], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [82, 1, 40], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [82, 1, 65], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [82, 1, 97], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [82, 1, 98], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [86, 1, 7], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [86, 1, 65], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [88, 1, 51], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [88, 1, 109], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [90, 1, 45], "block": "minecraft:trapped_chest"}
+   BE {"pos": [90, 1, 47], "block": "minecraft:chest", "LootTable": "minecraft:chests/deep_citadel_loot_hight"}
+   BE {"pos": [92, 1, 18], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [92, 1, 19], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [92, 1, 51], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [92, 1, 76], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [92, 1, 77], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [92, 1, 109], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [94, 1, 22], "block": "minecraft:chest", "Items": [["callfromthedepth_:soulbell", 1]]}
+   BE {"pos": [94, 1, 53], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [94, 1, 111], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [95, 1, 59], "block": "minecraft:trapped_chest"}
+   BE {"pos": [97, 1, 34], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [97, 1, 92], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [98, 1, 34], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [98, 1, 47], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [98, 1, 61], "block": "minecraft:chest", "LootTable": "minecraft:chests/ancient_tower_lootmid"}
+   BE {"pos": [98, 1, 92], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [98, 1, 105], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [100, 1, 13], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [100, 1, 71], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [103, 1, 42], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [103, 1, 100], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [105, 1, 2], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [105, 1, 3], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [105, 1, 18], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [105, 1, 60], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [105, 1, 61], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [105, 1, 76], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [109, 1, 24], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [109, 1, 28], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [109, 1, 82], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [109, 1, 86], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [111, 1, 22], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [111, 1, 80], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [111, 1, 107], "block": "minecraft:chest"}
+   BE {"pos": [111, 1, 108], "block": "minecraft:chest", "LootTable": "minecraft:chests/deep_citadel_loot_hight"}
+   BE {"pos": [113, 1, 47], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [113, 1, 105], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [114, 1, 47], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [114, 1, 105], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [115, 1, 107], "block": "minecraft:chest", "LootTable": "minecraft:chests/ancient_tower_lootmid"}
+   BE {"pos": [115, 1, 108], "block": "minecraft:chest"}
+   BE {"pos": [7, 2, 66], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [7, 2, 67], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [7, 2, 68], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [12, 2, 37], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [12, 2, 38], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [12, 2, 39], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [19, 2, 36], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [20, 2, 36], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [21, 2, 36], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [59, 2, 7], "block": "minecraft:furnace"}
+   BE {"pos": [6, 9, 17], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [6, 9, 75], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [17, 9, 52], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [17, 9, 110], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [41, 9, 6], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [41, 9, 64], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [52, 9, 41], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [52, 9, 99], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [64, 9, 17], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [64, 9, 75], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [75, 9, 52], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [75, 9, 110], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [99, 9, 6], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [99, 9, 64], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [110, 9, 41], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [110, 9, 99], "block": "minecraft:sculk_sensor"}
+== callfromthedepth/data/callfromthedepth_/structures/catacombs3.nbt size=[117, 10, 117] blocks=136890 entities={'callfromthedepth_:cursedghost': 10}
+   palette: {'minecraft:sculk_shrieker': 63, 'minecraft:chest': 21, 'minecraft:trapped_chest': 3}
+   BE {"pos": [17, 0, 49], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [18, 0, 49], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [19, 0, 44], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [19, 0, 46], "block": "minecraft:dispenser", "Items": [["minecraft:arrow", 1], ["minecraft:arrow", 1], ["minecraft:arrow", 1], ["minecraft:arrow", 1], ["minecraft:arrow", 1]]}
+   BE {"pos": [19, 0, 50], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [20, 0, 43], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [20, 0, 48], "block": "minecraft:dispenser", "Items": [["minecraft:arrow", 1]]}
+   BE {"pos": [20, 0, 49], "block": "minecraft:dispenser"}
+   BE {"pos": [20, 0, 50], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [21, 0, 44], "block": "minecraft:dispenser", "Items": [["minecraft:arrow", 1], ["minecraft:arrow", 1], ["minecraft:arrow", 1], ["minecraft:arrow", 1]]}
+   BE {"pos": [21, 0, 45], "block": "minecraft:dispenser"}
+   BE {"pos": [23, 0, 44], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [24, 0, 43], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [24, 0, 48], "block": "minecraft:dispenser", "Items": [["minecraft:arrow", 1], ["minecraft:arrow", 1], ["minecraft:arrow", 1], ["minecraft:arrow", 1], ["minecraft:arrow", 1], ["minecraft:arrow", 1], ["minecraft:arrow", 1], ["minecraft:arrow", 1], ["minecraft:arrow", 1]]}
+   BE {"pos": [26, 0, 44], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [31, 0, 64], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [32, 0, 64], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [32, 0, 66], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [32, 0, 68], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 2], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [33, 0, 64], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [33, 0, 67], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [35, 0, 66], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [35, 0, 67], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [35, 0, 68], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [54, 0, 93], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [54, 0, 96], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [55, 0, 93], "block": "minecraft:dispenser", "Items": [["minecraft:tnt", 1]]}
+   BE {"pos": [55, 0, 95], "block": "minecraft:dispenser", "Items": [["minecraft:arrow", 1]]}
+   BE {"pos": [56, 0, 93], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [56, 0, 95], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [57, 0, 20], "block": "minecraft:dispenser", "Items": [["minecraft:tnt", 1]]}
+   BE {"pos": [93, 0, 66], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [93, 0, 67], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [93, 0, 68], "block": "minecraft:dispenser"}
+   BE {"pos": [93, 0, 83], "block": "minecraft:dispenser", "Items": [["minecraft:arrow", 1], ["minecraft:arrow", 1], ["minecraft:arrow", 1], ["minecraft:arrow", 1]]}
+   BE {"pos": [93, 0, 84], "block": "minecraft:dispenser", "Items": [["minecraft:tnt", 1]]}
+   BE {"pos": [93, 0, 85], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [94, 0, 65], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [95, 0, 59], "block": "minecraft:dispenser", "Items": [["minecraft:tnt", 1]]}
+   BE {"pos": [95, 0, 67], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [95, 0, 83], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [96, 0, 65], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [96, 0, 66], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [96, 0, 69], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [96, 0, 84], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [96, 0, 86], "block": "minecraft:dispenser", "Items": [["minecraft:arrow", 1], ["minecraft:arrow", 1]]}
+   BE {"pos": [97, 0, 68], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [97, 0, 70], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [98, 0, 83], "block": "minecraft:dispenser", "Items": [["minecraft:tnt", 1]]}
+   BE {"pos": [99, 0, 66], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [99, 0, 67], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [99, 0, 68], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 2]]}
+   BE {"pos": [99, 0, 83], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [99, 0, 84], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [99, 0, 85], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [101, 0, 66], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [101, 0, 67], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [101, 0, 69], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [102, 0, 65], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [102, 0, 68], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 2], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [104, 0, 66], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [104, 0, 67], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [104, 0, 68], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [104, 0, 96], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [105, 0, 95], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [106, 0, 94], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [106, 0, 96], "block": "minecraft:dispenser", "Items": [["minecraft:arrow", 1], ["minecraft:arrow", 1], ["minecraft:arrow", 1], ["minecraft:arrow", 1], ["minecraft:arrow", 1], ["minecraft:arrow", 1], ["minecraft:arrow", 1]]}
+   BE {"pos": [107, 0, 93], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [107, 0, 95], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [107, 0, 97], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [107, 0, 99], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [2, 1, 11], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [2, 1, 69], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [3, 1, 11], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [3, 1, 69], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [5, 1, 36], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [5, 1, 94], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [7, 1, 30], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [7, 1, 34], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [7, 1, 66], "block": "minecraft:dispenser", "Items": [["minecraft:arrow", 1], ["minecraft:arrow", 1], ["minecraft:arrow", 1], ["minecraft:arrow", 1]]}
+   BE {"pos": [7, 1, 67], "block": "minecraft:dispenser", "Items": [["minecraft:arrow", 1], ["minecraft:arrow", 1], ["minecraft:arrow", 1], ["minecraft:arrow", 1], ["minecraft:arrow", 1], ["minecraft:arrow", 1]]}
+   BE {"pos": [7, 1, 68], "block": "minecraft:dispenser", "Items": [["minecraft:arrow", 1], ["minecraft:arrow", 1], ["minecraft:arrow", 1], ["minecraft:arrow", 1], ["minecraft:arrow", 1]]}
+   BE {"pos": [7, 1, 88], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [7, 1, 92], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [11, 1, 40], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [11, 1, 55], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [11, 1, 56], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [11, 1, 98], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [11, 1, 113], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [11, 1, 114], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [12, 1, 37], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [12, 1, 38], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 2], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [12, 1, 39], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [13, 1, 16], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [13, 1, 74], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [16, 1, 45], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [16, 1, 103], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [18, 1, 11], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [18, 1, 24], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [18, 1, 69], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [18, 1, 82], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [18, 1, 112], "block": "minecraft:chest"}
+   BE {"pos": [18, 1, 113], "block": "minecraft:chest", "LootTable": "minecraft:chests/deep_citadel_loot_hight"}
+   BE {"pos": [18, 1, 114], "block": "minecraft:chest"}
+   BE {"pos": [19, 1, 24], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [19, 1, 36], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [19, 1, 82], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [20, 1, 36], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [20, 1, 78], "block": "minecraft:soul_campfire"}
+   BE {"pos": [20, 1, 80], "block": "minecraft:chest"}
+   BE {"pos": [21, 1, 36], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1], ["minecraft:tipped_arrow", 1]]}
+   BE {"pos": [22, 1, 5], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [22, 1, 9], "block": "minecraft:chest"}
+   BE {"pos": [22, 1, 63], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [22, 1, 78], "block": "minecraft:chest"}
+   BE {"pos": [22, 1, 80], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [24, 1, 7], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [24, 1, 39], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [24, 1, 40], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [24, 1, 65], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [24, 1, 97], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [24, 1, 98], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [28, 1, 7], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [28, 1, 65], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [30, 1, 51], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [30, 1, 109], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [34, 1, 18], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [34, 1, 19], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [34, 1, 51], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [34, 1, 76], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [34, 1, 77], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [34, 1, 109], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [36, 1, 53], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [36, 1, 111], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [39, 1, 34], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [39, 1, 59], "block": "minecraft:chest", "Items": [["callfromthedepth_:immemorialupgradesmithingtemplate", 1], ["minecraft:golden_carrot", 1], ["minecraft:golden_carrot", 1], ["callfromthedepth_:immemorialscrap", 1], ["minecraft:golden_carrot", 1], ["callfromthedepth_:immemorialupgradesmithingtemplate", 1], ["minecraft:diamond_helmet", 1], ["callfromthedepth_:immemorialscrap", 1], ["minecr
+   BE {"pos": [39, 1, 92], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [40, 1, 34], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [40, 1, 47], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [40, 1, 59], "block": "minecraft:chest", "Items": [["callfromthedepth_:immemorialscrap", 1], ["minecraft:golden_carrot", 1], ["minecraft:golden_carrot", 1], ["minecraft:golden_carrot", 1], ["minecraft:diamond", 1], ["callfromthedepth_:immemorialupgradesmithingtemplate", 1], ["minecraft:golden_carrot", 1], ["minecraft:golden_carrot", 1], ["minecraft:diamond_boots", 1], ["callfromthedepth_:i
+   BE {"pos": [40, 1, 92], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [40, 1, 105], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [42, 1, 13], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [42, 1, 71], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [45, 1, 42], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [45, 1, 100], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [47, 1, 2], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [47, 1, 3], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [47, 1, 18], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [47, 1, 60], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [47, 1, 61], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [47, 1, 76], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [51, 1, 24], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [51, 1, 28], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [51, 1, 82], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [51, 1, 86], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [53, 1, 22], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [53, 1, 80], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [55, 1, 47], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [55, 1, 105], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [56, 1, 47], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [56, 1, 105], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [57, 1, 20], "block": "minecraft:trapped_chest"}
+   BE {"pos": [57, 1, 98], "block": "minecraft:chest", "LootTable": "minecraft:chests/deep_citadel_loot_hight"}
+   BE {"pos": [59, 1, 7], "block": "minecraft:furnace"}
+   BE {"pos": [60, 1, 11], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [60, 1, 69], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [61, 1, 9], "block": "minecraft:soul_campfire"}
+   BE {"pos": [61, 1, 69], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [63, 1, 11], "block": "minecraft:chest", "LootTable": "minecraft:chests/deep_citadel_loot_hight"}
+   BE {"pos": [63, 1, 36], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [63, 1, 94], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [65, 1, 30], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [65, 1, 34], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [65, 1, 88], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [65, 1, 92], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [66, 1, 53], "block": "minecraft:chest", "LootTable": "minecraft:chests/deep_citadel_loot_hight"}
+   BE {"pos": [66, 1, 57], "block": "minecraft:chest"}
+   BE {"pos": [67, 1, 53], "block": "minecraft:chest"}
+   BE {"pos": [67, 1, 57], "block": "minecraft:chest", "LootTable": "minecraft:chests/rare"}
+   BE {"pos": [69, 1, 40], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [69, 1, 55], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [69, 1, 56], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [69, 1, 98], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [69, 1, 113], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [69, 1, 114], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [71, 1, 16], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [71, 1, 74], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [74, 1, 45], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [74, 1, 103], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [76, 1, 11], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [76, 1, 24], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [76, 1, 69], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [76, 1, 82], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [77, 1, 24], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [77, 1, 82], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [80, 1, 5], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [80, 1, 63], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [82, 1, 7], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [82, 1, 39], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [82, 1, 40], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [82, 1, 65], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [82, 1, 97], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [82, 1, 98], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [86, 1, 7], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [86, 1, 65], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [88, 1, 51], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [88, 1, 109], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [90, 1, 45], "block": "minecraft:trapped_chest"}
+   BE {"pos": [90, 1, 47], "block": "minecraft:chest", "LootTable": "minecraft:chests/deep_citadel_loot_hight"}
+   BE {"pos": [92, 1, 18], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [92, 1, 19], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [92, 1, 51], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [92, 1, 76], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [92, 1, 77], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [92, 1, 109], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [94, 1, 22], "block": "minecraft:chest", "Items": [["callfromthedepth_:soulbell", 1]]}
+   BE {"pos": [94, 1, 53], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [94, 1, 111], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [95, 1, 59], "block": "minecraft:trapped_chest"}
+   BE {"pos": [97, 1, 34], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [97, 1, 92], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [98, 1, 34], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [98, 1, 47], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [98, 1, 61], "block": "minecraft:chest", "LootTable": "minecraft:chests/ancient_tower_lootmid"}
+   BE {"pos": [98, 1, 92], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [98, 1, 105], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [100, 1, 13], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [100, 1, 71], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [103, 1, 42], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [103, 1, 100], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [105, 1, 2], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [105, 1, 3], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [105, 1, 18], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [105, 1, 60], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [105, 1, 61], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [105, 1, 76], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [109, 1, 24], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [109, 1, 28], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [109, 1, 82], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [109, 1, 86], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [111, 1, 22], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [111, 1, 80], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [111, 1, 107], "block": "minecraft:chest"}
+   BE {"pos": [111, 1, 108], "block": "minecraft:chest", "LootTable": "minecraft:chests/deep_citadel_loot_hight"}
+   BE {"pos": [113, 1, 47], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [113, 1, 105], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [114, 1, 47], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [114, 1, 105], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [115, 1, 107], "block": "minecraft:chest", "LootTable": "minecraft:chests/ancient_tower_lootmid"}
+   BE {"pos": [115, 1, 108], "block": "minecraft:chest"}
+   BE {"pos": [7, 2, 66], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [7, 2, 67], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [7, 2, 68], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [12, 2, 37], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [12, 2, 38], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [12, 2, 39], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [19, 2, 36], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [20, 2, 36], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [21, 2, 36], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [59, 2, 7], "block": "minecraft:furnace"}
+   BE {"pos": [6, 9, 17], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [6, 9, 75], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [17, 9, 52], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [17, 9, 110], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [41, 9, 6], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [41, 9, 64], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [52, 9, 41], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [52, 9, 99], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [64, 9, 17], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [64, 9, 75], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [75, 9, 52], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [75, 9, 110], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [99, 9, 6], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [99, 9, 64], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [110, 9, 41], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [110, 9, 99], "block": "minecraft:sculk_sensor"}
+== callfromthedepth/data/callfromthedepth_/structures/citadel_center.nbt size=[47, 80, 47] blocks=176720 entities={'callfromthedepth_:citadelguardian': 3}
+   palette: {'minecraft:reinforced_deepslate': 40, 'minecraft:jigsaw': 3, 'minecraft:chest': 1}
+   BE {"pos": [6, 69, 40], "block": "minecraft:chest", "Items": [["minecraft:enchanted_golden_apple", 3]]}
+   BE {"pos": [6, 70, 6], "block": "minecraft:soul_campfire"}
+   BE {"pos": [40, 70, 6], "block": "minecraft:soul_campfire"}
+   BE {"pos": [40, 70, 40], "block": "minecraft:soul_campfire"}
+== callfromthedepth/data/callfromthedepth_/structures/column.nbt size=[17, 110, 17] blocks=31790 entities={}
+   palette: {}
+== callfromthedepth/data/callfromthedepth_/structures/deep_darkest_altar.nbt size=[70, 90, 150] blocks=945000 entities={}
+   palette: {'callfromthedepth_:souldepthstonebricks': 5916, 'callfromthedepth_:lostsoulssand': 735, 'callfromthedepth_:chiseleddepthstonebricks': 4, 'callfromthedepth_:darkstone': 1, 'callfromthedepth_:deep_energylight_stone': 1}
+== callfromthedepth/data/callfromthedepth_/structures/deepvillage.nbt size=[85, 15, 74] blocks=94350 entities={'callfromthedepth_:deepcitizen': 7, 'callfromthedepth_:screamercreature': 4, 'minecraft:painting': 7}
+   palette: {'callfromthedepth_:marble_block': 5358, 'callfromthedepth_:marble_bricks': 2839, 'callfromthedepth_:deepgrass': 707, 'callfromthedepth_:smoothmarbleblock': 476, 'callfromthedepth_:marble_slap': 411, 'callfromthedepth_:smooth_marble_stair': 341, 'callfromthedepth_:deepgrib': 296, 'callfromthedepth_:carved_marble_block': 121, 'minecraft:reinforced_deepslate': 75, 'callfromthedepth_:deeptree': 39, 'callfromthedepth_:marble_stairs': 26, 'callfromthedepth_:stalkertable': 7, 'callfromthedepth_:jawsapple': 6, 'minecraft:barrel': 6, 'minecraft:chest': 4, 'callfromthedepth_:orangemushroom': 2}
+   BE {"pos": [7, 1, 36], "block": "minecraft:barrel"}
+   BE {"pos": [7, 1, 37], "block": "minecraft:barrel", "Items": [["minecraft:mushroom_stew", 1], ["minecraft:dried_kelp", 1], ["minecraft:dried_kelp", 1], ["minecraft:mushroom_stew", 1], ["minecraft:dried_kelp", 1]]}
+   BE {"pos": [7, 1, 42], "block": "minecraft:barrel", "Items": [["callfromthedepth_:jawsappleeat", 2], ["callfromthedepth_:rottencameli", 1], ["callfromthedepth_:jawsappleeat", 1]]}
+   BE {"pos": [7, 1, 55], "block": "minecraft:jukebox"}
+   BE {"pos": [8, 1, 36], "block": "minecraft:barrel", "Items": [["callfromthedepth_:jawsappleeat", 1], ["minecraft:golden_apple", 1], ["callfromthedepth_:jawsappleeat", 1], ["minecraft:mushroom_stew", 1], ["callfromthedepth_:jawsappleeat", 1]]}
+   BE {"pos": [9, 1, 48], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [10, 1, 48], "block": "minecraft:chest", "LootTable": "minecraft:chests/rare"}
+   BE {"pos": [11, 1, 48], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [13, 1, 42], "block": "minecraft:barrel", "Items": [["callfromthedepth_:deepmagmamushroom", 1], ["callfromthedepth_:deepmagmamushroom", 1], ["callfromthedepth_:jawsappleeat", 1], ["callfromthedepth_:deepmagmamushroom", 2], ["callfromthedepth_:deepmagmamushroom", 1], ["callfromthedepth_:jawsappleeat", 1]]}
+   BE {"pos": [13, 1, 55], "block": "minecraft:jukebox"}
+   BE {"pos": [15, 1, 8], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [15, 1, 9], "block": "minecraft:lectern"}
+   BE {"pos": [15, 1, 10], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [16, 1, 5], "block": "callfromthedepth_:stalkertable"}
+   BE {"pos": [17, 1, 4], "block": "callfromthedepth_:stalkertable"}
+   BE {"pos": [20, 1, 3], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [21, 1, 3], "block": "minecraft:lectern"}
+   BE {"pos": [22, 1, 3], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [27, 1, 9], "block": "minecraft:chest", "LootTable": "minecraft:chests/rare"}
+   BE {"pos": [29, 1, 32], "block": "callfromthedepth_:stalkertable"}
+   BE {"pos": [33, 1, 28], "block": "callfromthedepth_:stalkertable"}
+   BE {"pos": [33, 1, 36], "block": "callfromthedepth_:stalkertable"}
+   BE {"pos": [37, 1, 32], "block": "callfromthedepth_:stalkertable"}
+   BE {"pos": [64, 1, 67], "block": "minecraft:furnace"}
+   BE {"pos": [64, 1, 69], "block": "callfromthedepth_:stalkertable"}
+   BE {"pos": [70, 1, 34], "block": "minecraft:decorated_pot"}
+   BE {"pos": [70, 1, 36], "block": "minecraft:decorated_pot"}
+   BE {"pos": [70, 1, 38], "block": "minecraft:decorated_pot"}
+   BE {"pos": [70, 1, 40], "block": "minecraft:decorated_pot"}
+   BE {"pos": [70, 1, 52], "block": "minecraft:chest", "LootTable": "minecraft:chests/library_1"}
+   BE {"pos": [70, 1, 54], "block": "minecraft:chest", "LootTable": "minecraft:chests/library_1"}
+   BE {"pos": [71, 1, 32], "block": "minecraft:furnace"}
+   BE {"pos": [73, 1, 32], "block": "minecraft:furnace"}
+   BE {"pos": [74, 1, 58], "block": "minecraft:lectern"}
+   BE {"pos": [75, 1, 32], "block": "minecraft:furnace"}
+   BE {"pos": [79, 1, 34], "block": "minecraft:jukebox"}
+   BE {"pos": [7, 2, 36], "block": "minecraft:barrel", "Items": [["minecraft:dried_kelp", 1], ["callfromthedepth_:deepmagmamushroom", 1], ["callfromthedepth_:deepmagmamushroom", 1], ["minecraft:dried_kelp", 1], ["minecraft:dried_kelp", 1], ["callfromthedepth_:jawsappleeat", 1]]}
+   BE {"pos": [9, 2, 48], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [11, 2, 48], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [15, 2, 8], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [15, 2, 10], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [20, 2, 3], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [22, 2, 3], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [64, 2, 67], "block": "minecraft:furnace"}
+   BE {"pos": [70, 2, 40], "block": "minecraft:decorated_pot"}
+   BE {"pos": [71, 2, 32], "block": "minecraft:furnace"}
+   BE {"pos": [73, 2, 32], "block": "minecraft:furnace"}
+   BE {"pos": [75, 2, 32], "block": "minecraft:furnace"}
+== callfromthedepth/data/callfromthedepth_/structures/depth_temple_altar.nbt size=[63, 71, 63] blocks=281799 entities={}
+   palette: {'minecraft:reinforced_deepslate': 2644, 'callfromthedepth_:bluecrystall': 587, 'callfromthedepth_:soultree': 144, 'callfromthedepth_:chiseleddepthstonebricks': 36, 'callfromthedepth_:darkstone': 1, 'minecraft:jigsaw': 1}
+== callfromthedepth/data/callfromthedepth_/structures/forge.nbt size=[130, 50, 150] blocks=975000 entities={'callfromthedepth_:marbleextruder': 14}
+   palette: {'callfromthedepth_:marble_block': 36386, 'callfromthedepth_:carved_marble_block': 4717, 'callfromthedepth_:immemorialmarbleblock': 2776, 'callfromthedepth_:marble_bricks': 1414, 'callfromthedepth_:marble_stairs': 555, 'callfromthedepth_:lostsoulssand': 249, 'callfromthedepth_:marble_slap': 56, 'callfromthedepth_:chiseleddepthstonebricks': 16, 'callfromthedepth_:deep_energylight_stone': 16, 'callfromthedepth_:depthsstonetiles': 12, 'minecraft:chest': 4, 'minecraft:spawner': 2, 'callfromthedepth_:corruptedstone': 1}
+   BE {"pos": [24, 17, 45], "block": "minecraft:blast_furnace"}
+   BE {"pos": [24, 17, 50], "block": "minecraft:blast_furnace"}
+   BE {"pos": [30, 17, 51], "block": "minecraft:chest"}
+   BE {"pos": [111, 17, 44], "block": "minecraft:chest"}
+   BE {"pos": [24, 22, 51], "block": "minecraft:calibrated_sculk_sensor"}
+   BE {"pos": [108, 35, 48], "block": "minecraft:spawner", "SpawnData": "callfromthedepth_:marbleextruder"}
+   BE {"pos": [111, 35, 51], "block": "minecraft:chest"}
+   BE {"pos": [28, 37, 49], "block": "minecraft:spawner", "SpawnData": "callfromthedepth_:marbleextruder"}
+   BE {"pos": [31, 37, 51], "block": "minecraft:chest"}
+== callfromthedepth/data/callfromthedepth_/structures/forge2.nbt size=[130, 50, 150] blocks=975000 entities={'callfromthedepth_:marbleextruder': 14}
+   palette: {'callfromthedepth_:marble_block': 36386, 'callfromthedepth_:carved_marble_block': 4717, 'callfromthedepth_:immemorialmarbleblock': 2776, 'callfromthedepth_:marble_bricks': 1414, 'callfromthedepth_:marble_stairs': 555, 'callfromthedepth_:lostsoulssand': 249, 'callfromthedepth_:marble_slap': 56, 'callfromthedepth_:chiseleddepthstonebricks': 16, 'callfromthedepth_:deep_energylight_stone': 16, 'callfromthedepth_:depthsstonetiles': 12, 'minecraft:chest': 4, 'minecraft:spawner': 2, 'callfromthedepth_:corruptedstone': 1}
+   BE {"pos": [24, 17, 45], "block": "minecraft:blast_furnace"}
+   BE {"pos": [24, 17, 50], "block": "minecraft:blast_furnace"}
+   BE {"pos": [30, 17, 51], "block": "minecraft:chest", "LootTable": "minecraft:chests/marbleloot"}
+   BE {"pos": [111, 17, 44], "block": "minecraft:chest", "LootTable": "minecraft:chests/marbleloot"}
+   BE {"pos": [24, 22, 51], "block": "minecraft:calibrated_sculk_sensor"}
+   BE {"pos": [108, 35, 48], "block": "minecraft:spawner", "SpawnData": "callfromthedepth_:marbleextruder"}
+   BE {"pos": [111, 35, 51], "block": "minecraft:chest", "LootTable": "minecraft:chests/marbleloot"}
+   BE {"pos": [28, 37, 49], "block": "minecraft:spawner", "SpawnData": "callfromthedepth_:marbleextruder"}
+   BE {"pos": [31, 37, 51], "block": "minecraft:chest", "LootTable": "minecraft:chests/marbleloot"}
+== callfromthedepth/data/callfromthedepth_/structures/gate2.nbt size=[9, 49, 37] blocks=16317 entities={}
+   palette: {}
+== callfromthedepth/data/callfromthedepth_/structures/gates1.nbt size=[9, 49, 37] blocks=16317 entities={}
+   palette: {}
+== callfromthedepth/data/callfromthedepth_/structures/gates2.nbt size=[9, 49, 37] blocks=16317 entities={}
+   palette: {}
+== callfromthedepth/data/callfromthedepth_/structures/geizer1.nbt size=[10, 10, 10] blocks=1000 entities={}
+   palette: {'callfromthedepth_:depth_sculk_magma': 153}
+== callfromthedepth/data/callfromthedepth_/structures/geizer2.nbt size=[10, 20, 10] blocks=2000 entities={}
+   palette: {'callfromthedepth_:depth_sculk_magma': 214}
+== callfromthedepth/data/callfromthedepth_/structures/geo1.nbt size=[15, 30, 15] blocks=6750 entities={}
+   palette: {'callfromthedepth_:depth_sculk_magma': 667}
+== callfromthedepth/data/callfromthedepth_/structures/geo2.nbt size=[15, 45, 15] blocks=10125 entities={}
+   palette: {'callfromthedepth_:depth_sculk_magma': 584}
+== callfromthedepth/data/callfromthedepth_/structures/geo3.nbt size=[10, 35, 10] blocks=3500 entities={}
+   palette: {'callfromthedepth_:depth_sculk_magma': 687}
+== callfromthedepth/data/callfromthedepth_/structures/geo4.nbt size=[10, 35, 10] blocks=3500 entities={}
+   palette: {'callfromthedepth_:depth_sculk_magma': 682, 'callfromthedepth_:smokymagmasculk': 5}
+== callfromthedepth/data/callfromthedepth_/structures/highrock.nbt size=[17, 110, 17] blocks=31790 entities={}
+   palette: {}
+== callfromthedepth/data/callfromthedepth_/structures/hightrock.nbt size=[17, 110, 17] blocks=31790 entities={}
+   palette: {}
+== callfromthedepth/data/callfromthedepth_/structures/horizontal_wall.nbt size=[29, 54, 9] blocks=14094 entities={}
+   palette: {'callfromthedepth_:chiseleddepthstonebricks': 7, 'minecraft:jigsaw': 2}
+== callfromthedepth/data/callfromthedepth_/structures/horizontal_way.nbt size=[29, 54, 17] blocks=26622 entities={}
+   palette: {'callfromthedepth_:chiseleddepthstonebricks': 7, 'callfromthedepth_:chiseleddepthstonetiles': 4, 'minecraft:jigsaw': 4}
+   BE {"pos": [14, 53, 8], "block": "minecraft:soul_campfire"}
+== callfromthedepth/data/callfromthedepth_/structures/magma_mushroom_1.nbt size=[5, 10, 5] blocks=250 entities={}
+   palette: {'callfromthedepth_:orangemushroom': 31, 'callfromthedepth_:deeplegorange': 7, 'callfromthedepth_:jawsapple': 2}
+== callfromthedepth/data/callfromthedepth_/structures/magma_mushroom_2.nbt size=[5, 10, 5] blocks=250 entities={}
+   palette: {'callfromthedepth_:orangemushroom': 38, 'callfromthedepth_:deeplegorange': 7, 'callfromthedepth_:jawsapple': 1}
+== callfromthedepth/data/callfromthedepth_/structures/magmastonegrowth.nbt size=[11, 37, 11] blocks=4477 entities={}
+   palette: {'minecraft:reinforced_deepslate': 406, 'callfromthedepth_:orangemushroom': 15, 'callfromthedepth_:jumpblock': 8, 'callfromthedepth_:deeplamplight': 1}
+== callfromthedepth/data/callfromthedepth_/structures/marble_forge.nbt size=[61, 90, 61] blocks=334890 entities={'callfromthedepth_:marbleextruder': 20}
+   palette: {'callfromthedepth_:marble_bricks': 28414, 'callfromthedepth_:immemorialmarbleblock': 1741, 'callfromthedepth_:carved_marble_block': 572, 'callfromthedepth_:bluecrystall': 439, 'callfromthedepth_:marble_block': 214, 'callfromthedepth_:chiseleddepthstonebricks': 132, 'minecraft:reinforced_deepslate': 84, 'callfromthedepth_:marble_stairs': 83, 'callfromthedepth_:soultree': 22, 'callfromthedepth_:deep_energylight_stone': 18, 'minecraft:spawner': 7, 'minecraft:chest': 3, 'callfromthedepth_:corruptedstone': 1}
+   BE {"pos": [16, 10, 30], "block": "minecraft:blast_furnace"}
+   BE {"pos": [21, 10, 23], "block": "minecraft:blast_furnace"}
+   BE {"pos": [21, 10, 37], "block": "minecraft:blast_furnace"}
+   BE {"pos": [23, 10, 21], "block": "minecraft:blast_furnace"}
+   BE {"pos": [23, 10, 25], "block": "minecraft:blast_furnace"}
+   BE {"pos": [23, 10, 35], "block": "minecraft:blast_furnace"}
+   BE {"pos": [23, 10, 39], "block": "minecraft:blast_furnace"}
+   BE {"pos": [25, 10, 23], "block": "minecraft:blast_furnace"}
+   BE {"pos": [25, 10, 37], "block": "minecraft:blast_furnace"}
+   BE {"pos": [30, 10, 22], "block": "minecraft:chest", "LootTable": "minecraft:chests/ancient_tower_lootmid"}
+   BE {"pos": [35, 10, 23], "block": "minecraft:blast_furnace"}
+   BE {"pos": [35, 10, 37], "block": "minecraft:blast_furnace"}
+   BE {"pos": [37, 10, 21], "block": "minecraft:blast_furnace"}
+   BE {"pos": [37, 10, 25], "block": "minecraft:blast_furnace"}
+   BE {"pos": [37, 10, 35], "block": "minecraft:blast_furnace"}
+   BE {"pos": [37, 10, 39], "block": "minecraft:blast_furnace"}
+   BE {"pos": [39, 10, 23], "block": "minecraft:blast_furnace"}
+   BE {"pos": [39, 10, 37], "block": "minecraft:blast_furnace"}
+   BE {"pos": [16, 11, 29], "block": "minecraft:blast_furnace"}
+   BE {"pos": [16, 11, 31], "block": "minecraft:blast_furnace"}
+   BE {"pos": [18, 11, 28], "block": "minecraft:blast_furnace"}
+   BE {"pos": [18, 11, 32], "block": "minecraft:blast_furnace"}
+   BE {"pos": [20, 11, 28], "block": "minecraft:blast_furnace"}
+   BE {"pos": [20, 11, 32], "block": "minecraft:blast_furnace"}
+   BE {"pos": [16, 12, 30], "block": "minecraft:blast_furnace"}
+   BE {"pos": [30, 27, 19], "block": "minecraft:spawner", "SpawnData": "callfromthedepth_:marbleextruder"}
+   BE {"pos": [30, 27, 41], "block": "minecraft:spawner", "SpawnData": "callfromthedepth_:marbleextruder"}
+   BE {"pos": [41, 27, 30], "block": "minecraft:spawner", "SpawnData": "callfromthedepth_:marbleextruder"}
+   BE {"pos": [19, 49, 30], "block": "minecraft:spawner", "SpawnData": "callfromthedepth_:marbleextruder"}
+   BE {"pos": [30, 49, 19], "block": "minecraft:spawner", "SpawnData": "callfromthedepth_:marbleextruder"}
+   BE {"pos": [30, 49, 41], "block": "minecraft:spawner", "SpawnData": "callfromthedepth_:marbleextruder"}
+   BE {"pos": [41, 49, 30], "block": "minecraft:spawner", "SpawnData": "callfromthedepth_:marbleextruder"}
+   BE {"pos": [44, 52, 24], "block": "minecraft:chest", "LootTable": "minecraft:chests/ancient_tower_lootmid"}
+   BE {"pos": [43, 53, 25], "block": "minecraft:blast_furnace"}
+   BE {"pos": [45, 53, 25], "block": "minecraft:blast_furnace"}
+   BE {"pos": [44, 54, 25], "block": "minecraft:blast_furnace"}
+   BE {"pos": [36, 68, 40], "block": "minecraft:chest", "Items": [["minecraft:golden_apple", 1], ["minecraft:golden_apple", 1], ["callfromthedepth_:sorrowkey", 1], ["minecraft:golden_apple", 1], ["minecraft:golden_apple", 1], ["callfromthedepth_:marbleguardnote", 1]]}
+== callfromthedepth/data/callfromthedepth_/structures/portal.nbt size=[17, 22, 11] blocks=4114 entities={}
+   palette: {'minecraft:reinforced_deepslate': 28, 'callfromthedepth_:deepgrib': 5}
+== callfromthedepth/data/callfromthedepth_/structures/rotwat.nbt size=[6, 12, 6] blocks=432 entities={}
+   palette: {'callfromthedepth_:bloodgore': 136, 'callfromthedepth_:rotunderwaterveins': 31}
+== callfromthedepth/data/callfromthedepth_/structures/rotwat1.nbt size=[6, 12, 6] blocks=432 entities={}
+   palette: {'callfromthedepth_:rotunderwaterveins': 31}
+== callfromthedepth/data/callfromthedepth_/structures/ruins2.nbt size=[6, 6, 5] blocks=180 entities={}
+   palette: {}
+== callfromthedepth/data/callfromthedepth_/structures/s.nbt size=[48, 48, 48] blocks=110592 entities={}
+   palette: {}
+== callfromthedepth/data/callfromthedepth_/structures/silent_tree_1.nbt size=[5, 15, 5] blocks=375 entities={}
+   palette: {'callfromthedepth_:silentleaves': 61, 'callfromthedepth_:silent_tree': 17, 'callfromthedepth_:depthcone': 2}
+== callfromthedepth/data/callfromthedepth_/structures/silent_tree_2.nbt size=[5, 15, 5] blocks=375 entities={}
+   palette: {'callfromthedepth_:silentleaves': 38, 'callfromthedepth_:silent_tree': 15, 'callfromthedepth_:depthcone': 1}
+== callfromthedepth/data/callfromthedepth_/structures/smallruins1.nbt size=[10, 5, 10] blocks=500 entities={}
+   palette: {}
+== callfromthedepth/data/callfromthedepth_/structures/smallruins3.nbt size=[8, 9, 9] blocks=648 entities={}
+   palette: {}
+== callfromthedepth/data/callfromthedepth_/structures/soul_tree.nbt size=[5, 14, 5] blocks=350 entities={}
+   palette: {'callfromthedepth_:soultree': 38}
+== callfromthedepth/data/callfromthedepth_/structures/st.nbt size=[8, 30, 15] blocks=3600 entities={}
+   palette: {'minecraft:reinforced_deepslate': 17, 'callfromthedepth_:deepgrib': 2, 'callfromthedepth_:immemorial_debris': 1, 'callfromthedepth_:stalkertable': 1}
+   BE {"pos": [1, 0, 7], "block": "callfromthedepth_:stalkertable"}
+== callfromthedepth/data/callfromthedepth_/structures/sto.nbt size=[17, 99, 17] blocks=28611 entities={}
+   palette: {}
+== callfromthedepth/data/callfromthedepth_/structures/stonegrowth.nbt size=[11, 37, 11] blocks=4477 entities={}
+   palette: {'minecraft:reinforced_deepslate': 454, 'callfromthedepth_:deeplamplight': 16, 'callfromthedepth_:poisonwater': 13, 'minecraft:sculk_shrieker': 8}
+   BE {"pos": [1, 7, 3], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [1, 7, 7], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [3, 7, 1], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [3, 7, 9], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [7, 7, 1], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [7, 7, 9], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [9, 7, 3], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [9, 7, 7], "block": "minecraft:sculk_shrieker"}
+== callfromthedepth/data/callfromthedepth_/structures/structure_altar.nbt size=[31, 64, 31] blocks=61504 entities={'callfromthedepth_:citadelguardian': 2}
+   palette: {'minecraft:chest': 4, 'callfromthedepth_:silenttreetrapdoor': 2, 'callfromthedepth_:poisonwater': 1}
+   BE {"pos": [2, 54, 10], "block": "minecraft:chest"}
+   BE {"pos": [2, 54, 11], "block": "minecraft:chest", "LootTable": "minecraft:chests/rare"}
+   BE {"pos": [19, 54, 28], "block": "minecraft:chest", "LootTable": "minecraft:chests/deep_citadel_loot_hight"}
+   BE {"pos": [20, 54, 28], "block": "minecraft:chest"}
+   BE {"pos": [3, 62, 15], "block": "minecraft:soul_campfire"}
+   BE {"pos": [15, 62, 3], "block": "minecraft:soul_campfire"}
+   BE {"pos": [15, 62, 27], "block": "minecraft:soul_campfire"}
+   BE {"pos": [27, 62, 15], "block": "minecraft:soul_campfire"}
+== callfromthedepth/data/callfromthedepth_/structures/structure_tall_altar.nbt size=[21, 74, 21] blocks=32634 entities={'callfromthedepth_:citadelguardian': 3}
+   palette: {'callfromthedepth_:chiseleddepthstonetiles': 28, 'callfromthedepth_:chiseleddepthstonebricks': 19, 'minecraft:chest': 5, 'minecraft:jigsaw': 4}
+   BE {"pos": [12, 59, 12], "block": "minecraft:chest", "Items": [["minecraft:amethyst_shard", 1], ["minecraft:iron_nugget", 1], ["minecraft:iron_nugget", 1], ["minecraft:amethyst_shard", 4], ["minecraft:iron_nugget", 2], ["minecraft:iron_nugget", 2], ["minecraft:amethyst_shard", 1], ["minecraft:amethyst_shard", 1], ["minecraft:iron_nugget", 1]]}
+   BE {"pos": [12, 61, 9], "block": "minecraft:chest", "Items": [["minecraft:amethyst_shard", 1], ["minecraft:amethyst_shard", 1], ["minecraft:amethyst_shard", 1], ["minecraft:iron_nugget", 1], ["minecraft:iron_nugget", 1], ["minecraft:iron_nugget", 2], ["minecraft:iron_nugget", 1], ["minecraft:amethyst_shard", 1], ["minecraft:iron_nugget", 1], ["minecraft:iron_nugget", 1], ["minecraft:iron_nugget", 1],
+   BE {"pos": [9, 64, 8], "block": "minecraft:chest", "Items": [["minecraft:iron_nugget", 1], ["minecraft:amethyst_shard", 1], ["minecraft:amethyst_shard", 2], ["minecraft:iron_nugget", 1], ["minecraft:amethyst_shard", 1], ["minecraft:amethyst_shard", 1], ["minecraft:iron_nugget", 1]]}
+   BE {"pos": [1, 68, 10], "block": "minecraft:chest", "LootTable": "minecraft:chests/deep_citadel_loot_hight"}
+   BE {"pos": [10, 68, 19], "block": "minecraft:chest", "LootTable": "minecraft:chests/deep_citadel_loot_hight"}
+   BE {"pos": [10, 69, 10], "block": "minecraft:calibrated_sculk_sensor"}
+== callfromthedepth/data/callfromthedepth_/structures/structure_tall_altar_2.nbt size=[21, 74, 21] blocks=32634 entities={'callfromthedepth_:citadelguardian': 2, 'minecraft:item': 1}
+   palette: {'minecraft:reinforced_deepslate': 33, 'callfromthedepth_:chiseleddepthstonebricks': 10, 'minecraft:jigsaw': 4, 'minecraft:chest': 3, 'minecraft:sculk_shrieker': 1}
+   BE {"pos": [12, 59, 12], "block": "minecraft:chest", "Items": [["minecraft:sculk", 1], ["minecraft:sculk", 1], ["minecraft:sculk", 1], ["minecraft:sculk", 5], ["minecraft:sculk", 1], ["minecraft:sculk", 1], ["minecraft:sculk", 2], ["minecraft:sculk", 3], ["minecraft:sculk", 1], ["minecraft:sculk", 1], ["minecraft:sculk", 1]]}
+   BE {"pos": [10, 68, 1], "block": "minecraft:chest"}
+   BE {"pos": [11, 68, 1], "block": "minecraft:chest", "LootTable": "minecraft:chests/deep_citadel_loot_hight"}
+   BE {"pos": [10, 69, 10], "block": "minecraft:sculk_shrieker"}
+== callfromthedepth/data/callfromthedepth_/structures/temple_corridor.nbt size=[11, 30, 21] blocks=6930 entities={}
+   palette: {'minecraft:reinforced_deepslate': 231, 'callfromthedepth_:depthsstonetiles': 151, 'minecraft:jigsaw': 2, 'minecraft:chest': 1}
+   BE {"pos": [1, 10, 3], "block": "minecraft:chest", "Items": [["minecraft:enchanted_golden_apple", 1], ["minecraft:enchanted_golden_apple", 1], ["callfromthedepth_:abysskey", 1], ["minecraft:enchanted_golden_apple", 1], ["callfromthedepth_:darkestspawnnote", 1], ["minecraft:enchanted_golden_apple", 1]]}
+== callfromthedepth/data/callfromthedepth_/structures/temple_doors.nbt size=[13, 30, 5] blocks=1950 entities={}
+   palette: {'minecraft:reinforced_deepslate': 55, 'callfromthedepth_:depthsstonetiles': 42, 'minecraft:jigsaw': 1}
+== callfromthedepth/data/callfromthedepth_/structures/temple_hall.nbt size=[31, 43, 63] blocks=83979 entities={}
+   palette: {'minecraft:reinforced_deepslate': 3922, 'callfromthedepth_:depthsstonetiles': 1344, 'callfromthedepth_:soultree': 151, 'minecraft:jigsaw': 3}
+   BE {"pos": [6, 10, 13], "block": "minecraft:lectern"}
+   BE {"pos": [6, 10, 45], "block": "minecraft:lectern"}
+   BE {"pos": [24, 10, 13], "block": "minecraft:lectern"}
+   BE {"pos": [24, 10, 45], "block": "minecraft:lectern"}
+== callfromthedepth/data/callfromthedepth_/structures/temple_tower_left.nbt size=[17, 50, 17] blocks=14450 entities={}
+   palette: {'minecraft:reinforced_deepslate': 393, 'callfromthedepth_:depthsstonetiles': 177, 'minecraft:chest': 2, 'minecraft:jigsaw': 1}
+   BE {"pos": [1, 10, 7], "block": "minecraft:chest"}
+   BE {"pos": [1, 10, 8], "block": "minecraft:chest", "LootTable": "minecraft:chests/ancient_tower_lootmid"}
+   BE {"pos": [7, 10, 1], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [7, 10, 15], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [9, 10, 1], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [7, 11, 1], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [7, 11, 15], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [9, 11, 1], "block": "minecraft:chiseled_bookshelf"}
+== callfromthedepth/data/callfromthedepth_/structures/temple_tower_right.nbt size=[17, 50, 17] blocks=14450 entities={}
+   palette: {'minecraft:reinforced_deepslate': 393, 'callfromthedepth_:depthsstonetiles': 171, 'callfromthedepth_:silenttreefence': 2, 'callfromthedepth_:silenttreeplate': 2, 'minecraft:chest': 2, 'minecraft:jigsaw': 1}
+   BE {"pos": [9, 10, 5], "block": "minecraft:jukebox"}
+   BE {"pos": [15, 10, 7], "block": "minecraft:chest", "LootTable": "minecraft:chests/ancient_tower_lootmid"}
+   BE {"pos": [15, 10, 8], "block": "minecraft:chest"}
+== callfromthedepth/data/callfromthedepth_/structures/ter.nbt size=[10, 120, 10] blocks=12000 entities={}
+   palette: {'callfromthedepth_:swampblock': 3796}
+== callfromthedepth/data/callfromthedepth_/structures/tower.nbt size=[15, 74, 15] blocks=16650 entities={'callfromthedepth_:citadelguardian': 2}
+   palette: {'minecraft:jigsaw': 2, 'minecraft:chest': 1}
+   BE {"pos": [1, 68, 6], "block": "minecraft:chest", "LootTable": "minecraft:chests/tample"}
+== callfromthedepth/data/callfromthedepth_/structures/tower_bell.nbt size=[15, 81, 15] blocks=18225 entities={'callfromthedepth_:citadelguardian': 2}
+   palette: {'minecraft:jigsaw': 2, 'minecraft:chest': 1}
+   BE {"pos": [13, 68, 7], "block": "minecraft:chest", "LootTable": "minecraft:chests/tample"}
+== callfromthedepth/data/callfromthedepth_/structures/ty.nbt size=[5, 10, 5] blocks=250 entities={}
+   palette: {'callfromthedepth_:depthslightveins': 57}
+== callfromthedepth/data/callfromthedepth_/structures/vertical_wall.nbt size=[9, 54, 29] blocks=14094 entities={}
+   palette: {'callfromthedepth_:chiseleddepthstonebricks': 7, 'minecraft:jigsaw': 2}
+== callfromthedepth/data/callfromthedepth_/structures/vertical_wall_end.nbt size=[9, 54, 29] blocks=14094 entities={}
+   palette: {'callfromthedepth_:chiseleddepthstonebricks': 7, 'minecraft:jigsaw': 1}
+== callfromthedepth/data/callfromthedepth_/structures/vertical_way.nbt size=[17, 54, 29] blocks=26622 entities={}
+   palette: {'callfromthedepth_:chiseleddepthstonebricks': 7, 'callfromthedepth_:chiseleddepthstonetiles': 4, 'minecraft:jigsaw': 4}
+   BE {"pos": [8, 53, 14], "block": "minecraft:soul_campfire"}
+== callfromthedepth/data/callfromthedepth_/structures/village.nbt size=[85, 30, 74] blocks=188700 entities={'callfromthedepth_:deepcitizen': 7, 'minecraft:painting': 7}
+   palette: {'callfromthedepth_:depthstonebricks': 7189, 'callfromthedepth_:marble_block': 5887, 'callfromthedepth_:marble_bricks': 2178, 'callfromthedepth_:marble_slap': 406, 'callfromthedepth_:smooth_marble_stair': 341, 'callfromthedepth_:smoothmarbleblock': 339, 'callfromthedepth_:deepgrass': 236, 'callfromthedepth_:carved_marble_block': 232, 'callfromthedepth_:deepgrib': 140, 'callfromthedepth_:marble_stairs': 136, 'callfromthedepth_:silenttreetrapdoor': 98, 'minecraft:reinforced_deepslate': 82, 'callfromthedepth_:silent_tree': 28, 'callfromthedepth_:silenttreefence': 16, 'callfromthedepth_:strippedsilenttreelog': 12, 'callfromthedepth_:silenttreedoor': 10, 'callfromthedepth_:stalkertable': 7, 'minecraft:chest': 6, 'callfromthedepth_:jawsapple': 4, 'callfromthedepth_:smooth_marble_slab': 4, 'callfromthedepth_:orangemushroom': 2}
+   BE {"pos": [7, 1, 24], "block": "minecraft:chest", "LootTable": "minecraft:chests/rare"}
+   BE {"pos": [7, 1, 26], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [7, 1, 33], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [7, 1, 35], "block": "minecraft:chest", "LootTable": "minecraft:chests/rare"}
+   BE {"pos": [7, 1, 45], "block": "minecraft:chest", "Items": [["callfromthedepth_:jawsappleeat", 1], ["callfromthedepth_:jawsappleeat", 1], ["callfromthedepth_:jawsappleeat", 1], ["callfromthedepth_:jawsappleeat", 1], ["callfromthedepth_:jawsappleeat", 1]]}
+   BE {"pos": [15, 1, 8], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [15, 1, 9], "block": "minecraft:lectern"}
+   BE {"pos": [15, 1, 10], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [16, 1, 5], "block": "callfromthedepth_:stalkertable"}
+   BE {"pos": [17, 1, 4], "block": "callfromthedepth_:stalkertable"}
+   BE {"pos": [20, 1, 3], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [21, 1, 3], "block": "minecraft:lectern"}
+   BE {"pos": [22, 1, 3], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [27, 1, 9], "block": "minecraft:chest", "LootTable": "minecraft:chests/rare"}
+   BE {"pos": [29, 1, 32], "block": "callfromthedepth_:stalkertable"}
+   BE {"pos": [33, 1, 28], "block": "callfromthedepth_:stalkertable"}
+   BE {"pos": [33, 1, 36], "block": "callfromthedepth_:stalkertable"}
+   BE {"pos": [37, 1, 32], "block": "callfromthedepth_:stalkertable"}
+   BE {"pos": [64, 1, 67], "block": "minecraft:furnace"}
+   BE {"pos": [64, 1, 69], "block": "callfromthedepth_:stalkertable"}
+   BE {"pos": [70, 1, 34], "block": "minecraft:decorated_pot"}
+   BE {"pos": [70, 1, 36], "block": "minecraft:decorated_pot"}
+   BE {"pos": [70, 1, 38], "block": "minecraft:decorated_pot"}
+   BE {"pos": [70, 1, 40], "block": "minecraft:decorated_pot"}
+   BE {"pos": [70, 1, 52], "block": "minecraft:chest", "LootTable": "minecraft:chests/library_1"}
+   BE {"pos": [70, 1, 54], "block": "minecraft:chest", "LootTable": "minecraft:chests/library_1"}
+   BE {"pos": [71, 1, 32], "block": "minecraft:furnace"}
+   BE {"pos": [73, 1, 32], "block": "minecraft:furnace"}
+   BE {"pos": [74, 1, 58], "block": "minecraft:lectern"}
+   BE {"pos": [75, 1, 32], "block": "minecraft:furnace"}
+   BE {"pos": [79, 1, 34], "block": "minecraft:jukebox"}
+   BE {"pos": [7, 2, 26], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [7, 2, 33], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [15, 2, 8], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [15, 2, 10], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [20, 2, 3], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [22, 2, 3], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [64, 2, 67], "block": "minecraft:furnace"}
+   BE {"pos": [70, 2, 40], "block": "minecraft:decorated_pot"}
+   BE {"pos": [71, 2, 32], "block": "minecraft:furnace"}
+   BE {"pos": [73, 2, 32], "block": "minecraft:furnace"}
+   BE {"pos": [75, 2, 32], "block": "minecraft:furnace"}
+   BE {"pos": [7, 3, 26], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [7, 3, 33], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [7, 4, 26], "block": "minecraft:chiseled_bookshelf"}
+== callfromthedepth/data/callfromthedepth_/structures/village2.nbt size=[85, 30, 74] blocks=188700 entities={'callfromthedepth_:deepcitizen': 9}
+   palette: {'callfromthedepth_:depthstonebricks': 7189, 'callfromthedepth_:marble_block': 5887, 'callfromthedepth_:marble_bricks': 2178, 'callfromthedepth_:marble_slap': 406, 'callfromthedepth_:smooth_marble_stair': 341, 'callfromthedepth_:smoothmarbleblock': 339, 'callfromthedepth_:deepgrass': 236, 'callfromthedepth_:carved_marble_block': 232, 'callfromthedepth_:marble_stairs': 136, 'callfromthedepth_:silenttreetrapdoor': 98, 'minecraft:reinforced_deepslate': 82, 'callfromthedepth_:deep_energylight_stone': 56, 'callfromthedepth_:silent_tree': 28, 'callfromthedepth_:silenttreefence': 16, 'callfromthedepth_:strippedsilenttreelog': 12, 'callfromthedepth_:silenttreedoor': 10, 'callfromthedepth_:stalkertable': 7, 'minecraft:chest': 6, 'callfromthedepth_:jawsapple': 4, 'callfromthedepth_:smooth_marble_slab': 4, 'callfromthedepth_:orangemushroom': 2}
+   BE {"pos": [7, 1, 24], "block": "minecraft:chest", "LootTable": "minecraft:chests/rare"}
+   BE {"pos": [7, 1, 26], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [7, 1, 33], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [7, 1, 35], "block": "minecraft:chest", "LootTable": "minecraft:chests/rare"}
+   BE {"pos": [7, 1, 45], "block": "minecraft:chest", "Items": [["callfromthedepth_:jawsappleeat", 1], ["callfromthedepth_:jawsappleeat", 1], ["callfromthedepth_:jawsappleeat", 1], ["callfromthedepth_:jawsappleeat", 1], ["callfromthedepth_:jawsappleeat", 1]]}
+   BE {"pos": [15, 1, 8], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [15, 1, 9], "block": "minecraft:lectern"}
+   BE {"pos": [15, 1, 10], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [16, 1, 5], "block": "callfromthedepth_:stalkertable"}
+   BE {"pos": [17, 1, 4], "block": "callfromthedepth_:stalkertable"}
+   BE {"pos": [20, 1, 3], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [21, 1, 3], "block": "minecraft:lectern"}
+   BE {"pos": [22, 1, 3], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [27, 1, 9], "block": "minecraft:chest", "LootTable": "minecraft:chests/rare"}
+   BE {"pos": [29, 1, 32], "block": "callfromthedepth_:stalkertable"}
+   BE {"pos": [33, 1, 28], "block": "callfromthedepth_:stalkertable"}
+   BE {"pos": [33, 1, 36], "block": "callfromthedepth_:stalkertable"}
+   BE {"pos": [37, 1, 32], "block": "callfromthedepth_:stalkertable"}
+   BE {"pos": [64, 1, 67], "block": "minecraft:furnace"}
+   BE {"pos": [64, 1, 69], "block": "callfromthedepth_:stalkertable"}
+   BE {"pos": [70, 1, 34], "block": "minecraft:decorated_pot"}
+   BE {"pos": [70, 1, 36], "block": "minecraft:decorated_pot"}
+   BE {"pos": [70, 1, 38], "block": "minecraft:decorated_pot"}
+   BE {"pos": [70, 1, 40], "block": "minecraft:decorated_pot"}
+   BE {"pos": [70, 1, 52], "block": "minecraft:chest", "LootTable": "minecraft:chests/library_1"}
+   BE {"pos": [70, 1, 54], "block": "minecraft:chest", "LootTable": "minecraft:chests/library_1"}
+   BE {"pos": [71, 1, 32], "block": "minecraft:furnace"}
+   BE {"pos": [73, 1, 32], "block": "minecraft:furnace"}
+   BE {"pos": [74, 1, 58], "block": "minecraft:lectern"}
+   BE {"pos": [75, 1, 32], "block": "minecraft:furnace"}
+   BE {"pos": [79, 1, 34], "block": "minecraft:jukebox"}
+   BE {"pos": [7, 2, 26], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [7, 2, 33], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [15, 2, 8], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [15, 2, 10], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [20, 2, 3], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [22, 2, 3], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [64, 2, 67], "block": "minecraft:furnace"}
+   BE {"pos": [70, 2, 40], "block": "minecraft:decorated_pot"}
+   BE {"pos": [71, 2, 32], "block": "minecraft:furnace"}
+   BE {"pos": [73, 2, 32], "block": "minecraft:furnace"}
+   BE {"pos": [75, 2, 32], "block": "minecraft:furnace"}
+   BE {"pos": [7, 3, 26], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [7, 3, 33], "block": "minecraft:chiseled_bookshelf"}
+   BE {"pos": [7, 4, 26], "block": "minecraft:chiseled_bookshelf"}
+== callfromthedepth/data/callfromthedepth_/structures/water.nbt size=[4, 7, 4] blocks=112 entities={}
+   palette: {'callfromthedepth_:underwaterveins': 31, 'callfromthedepth_:deepstone': 12}
+== callfromthedepth/data/callfromthedepth_/structures/waters.nbt size=[6, 12, 6] blocks=432 entities={}
+   palette: {'callfromthedepth_:deepstone': 136, 'callfromthedepth_:underwaterveins': 31}
+== callfromthedepth/data/callfromthedepth_/structures/waters1.nbt size=[6, 12, 6] blocks=432 entities={}
+   palette: {'callfromthedepth_:underwaterveins': 31}
+== deeperdarker/data/deeperdarker/structures/ancient_temple/basement/aisles/aisle_0.nbt size=[8, 12, 4] blocks=384 entities={}
+   palette: {'deeperdarker:sculk_stone_tile_stairs': 8, 'deeperdarker:sculk_stone_tiles': 6, 'minecraft:jigsaw': 3}
+== deeperdarker/data/deeperdarker/structures/ancient_temple/basement/aisles/aisle_1.nbt size=[8, 12, 4] blocks=384 entities={}
+   palette: {'deeperdarker:sculk_stone_tile_stairs': 8, 'deeperdarker:sculk_stone_tiles': 5, 'deeperdarker:sculk_vines_plant': 3, 'minecraft:jigsaw': 3, 'deeperdarker:sculk_vines': 2, 'deeperdarker:sculk_tendrils': 1}
+== deeperdarker/data/deeperdarker/structures/ancient_temple/basement/aisles/aisle_2.nbt size=[8, 12, 4] blocks=384 entities={}
+   palette: {'deeperdarker:sculk_stone_tile_stairs': 8, 'deeperdarker:sculk_stone_tiles': 5, 'deeperdarker:sculk_tendrils': 3, 'minecraft:jigsaw': 3, 'deeperdarker:sculk_vines': 2, 'deeperdarker:sculk_vines_plant': 1}
+== deeperdarker/data/deeperdarker/structures/ancient_temple/basement/aisles/aisle_3.nbt size=[8, 12, 4] blocks=384 entities={}
+   palette: {'deeperdarker:sculk_stone_tile_stairs': 8, 'deeperdarker:sculk_stone_tiles': 5, 'deeperdarker:sculk_vines': 4, 'deeperdarker:sculk_tendrils': 3, 'deeperdarker:sculk_tendrils_plant': 3, 'deeperdarker:sculk_vines_plant': 3, 'minecraft:jigsaw': 3}
+== deeperdarker/data/deeperdarker/structures/ancient_temple/basement/aisles/aisle_4.nbt size=[8, 12, 4] blocks=384 entities={}
+   palette: {'deeperdarker:sculk_stone_tile_stairs': 8, 'deeperdarker:sculk_stone_tiles': 5, 'minecraft:jigsaw': 4, 'deeperdarker:sculk_vines_plant': 3, 'deeperdarker:sculk_vines': 2, 'deeperdarker:sculk_tendrils': 1}
+== deeperdarker/data/deeperdarker/structures/ancient_temple/basement/aisles/aisle_5.nbt size=[8, 12, 4] blocks=384 entities={}
+   palette: {'deeperdarker:sculk_stone_tile_stairs': 7, 'deeperdarker:sculk_stone_tiles': 5, 'deeperdarker:sculk_tendrils': 3, 'minecraft:jigsaw': 3, 'deeperdarker:sculk_vines': 2, 'deeperdarker:sculk_vines_plant': 1, 'deeperdarker:sculk_stone_tile_slab': 1}
+== deeperdarker/data/deeperdarker/structures/ancient_temple/basement/aisles/aisle_6.nbt size=[8, 12, 4] blocks=384 entities={}
+   palette: {'deeperdarker:sculk_stone_tile_stairs': 7, 'deeperdarker:sculk_stone_tiles': 6, 'deeperdarker:sculk_vines': 4, 'deeperdarker:sculk_tendrils': 3, 'deeperdarker:sculk_tendrils_plant': 3, 'deeperdarker:sculk_vines_plant': 3, 'minecraft:jigsaw': 3, 'deeperdarker:sculk_stone_tile_slab': 1}
+== deeperdarker/data/deeperdarker/structures/ancient_temple/basement/aisles/secret_aisle.nbt size=[8, 12, 4] blocks=384 entities={}
+   palette: {'deeperdarker:sculk_stone_tiles': 8, 'deeperdarker:sculk_stone_tile_stairs': 8, 'minecraft:jigsaw': 3, 'minecraft:sculk_shrieker': 1, 'minecraft:chest': 1}
+   BE {"pos": [2, 1, 1], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [3, 1, 3], "block": "minecraft:chest", "LootTable": "deeperdarker:chests/ancient_temple_secret"}
+== deeperdarker/data/deeperdarker/structures/ancient_temple/basement/center_0.nbt size=[8, 12, 8] blocks=768 entities={}
+   palette: {'deeperdarker:sculk_stone_tiles': 10, 'deeperdarker:sculk_gleam': 8, 'minecraft:jigsaw': 5, 'deeperdarker:sculk_vines': 2, 'deeperdarker:sculk_vines_plant': 2, 'minecraft:sculk_catalyst': 1}
+   BE {"pos": [3, 1, 4], "block": "minecraft:sculk_catalyst"}
+== deeperdarker/data/deeperdarker/structures/ancient_temple/basement/center_1.nbt size=[8, 12, 8] blocks=768 entities={}
+   palette: {'deeperdarker:sculk_gleam': 8, 'minecraft:jigsaw': 5, 'deeperdarker:sculk_vines': 4, 'deeperdarker:sculk_stone_tiles': 3, 'deeperdarker:sculk_vines_plant': 2}
+   BE {"pos": [4, 1, 4], "block": "minecraft:sculk_sensor"}
+== deeperdarker/data/deeperdarker/structures/ancient_temple/basement/center_2.nbt size=[8, 12, 8] blocks=768 entities={}
+   palette: {'deeperdarker:sculk_gleam': 8, 'minecraft:jigsaw': 5, 'deeperdarker:sculk_tendrils': 4, 'deeperdarker:sculk_vines': 4, 'deeperdarker:sculk_tendrils_plant': 3, 'deeperdarker:sculk_vines_plant': 3}
+   BE {"pos": [1, 1, 0], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [3, 1, 7], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [5, 1, 3], "block": "minecraft:sculk_sensor"}
+== deeperdarker/data/deeperdarker/structures/ancient_temple/basement/center_3.nbt size=[8, 12, 8] blocks=768 entities={}
+   palette: {'deeperdarker:sculk_tendrils_plant': 7, 'minecraft:jigsaw': 6, 'deeperdarker:sculk_gleam': 5, 'deeperdarker:sculk_tendrils': 4, 'deeperdarker:sculk_vines': 2, 'deeperdarker:sculk_vines_plant': 1}
+   BE {"pos": [1, 1, 6], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [6, 1, 2], "block": "minecraft:sculk_sensor"}
+== deeperdarker/data/deeperdarker/structures/ancient_temple/basement/corners/corner_0.nbt size=[13, 12, 13] blocks=2028 entities={}
+   palette: {'deeperdarker:cut_sculk_stone': 44, 'deeperdarker:cut_sculk_stone_wall': 20, 'deeperdarker:sculk_stone_tiles': 12, 'minecraft:jigsaw': 2, 'deeperdarker:sculk_stone_bricks': 1}
+== deeperdarker/data/deeperdarker/structures/ancient_temple/basement/corners/corner_1.nbt size=[13, 12, 13] blocks=2028 entities={}
+   palette: {'deeperdarker:cut_sculk_stone': 44, 'deeperdarker:sculk_stone_diamond_ore': 30, 'deeperdarker:cut_sculk_stone_wall': 20, 'deeperdarker:sculk_stone_tiles': 12, 'deeperdarker:sculk_stone_bricks': 1, 'minecraft:jigsaw': 1}
+== deeperdarker/data/deeperdarker/structures/ancient_temple/basement/rooms/portal_0.nbt size=[8, 12, 8] blocks=768 entities={}
+   palette: {'minecraft:reinforced_deepslate': 42, 'deeperdarker:ancient_vase': 12, 'deeperdarker:sculk_stone_tiles': 9, 'deeperdarker:sculk_vines': 4, 'deeperdarker:sculk_vines_plant': 3, 'minecraft:jigsaw': 3, 'deeperdarker:sculk_stone_tile_stairs': 2}
+   BE {"pos": [0, 1, 3], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [5, 1, 4], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [7, 1, 7], "block": "minecraft:sculk_sensor"}
+== deeperdarker/data/deeperdarker/structures/ancient_temple/basement/rooms/portal_1.nbt size=[8, 12, 8] blocks=768 entities={}
+   palette: {'minecraft:reinforced_deepslate': 37, 'deeperdarker:sculk_stone_tiles': 10, 'deeperdarker:ancient_vase': 7, 'deeperdarker:sculk_vines': 4, 'deeperdarker:sculk_vines_plant': 3, 'deeperdarker:sculk_stone_tile_stairs': 2, 'minecraft:jigsaw': 2}
+   BE {"pos": [3, 1, 6], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [6, 1, 2], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [2, 3, 3], "block": "minecraft:sculk_sensor"}
+== deeperdarker/data/deeperdarker/structures/ancient_temple/basement/rooms/room_0.nbt size=[8, 12, 8] blocks=768 entities={}
+   palette: {'deeperdarker:ancient_vase': 8, 'deeperdarker:sculk_stone_tiles': 4, 'deeperdarker:sculk_stone_tile_stairs': 2, 'minecraft:jigsaw': 2}
+== deeperdarker/data/deeperdarker/structures/ancient_temple/basement/rooms/room_1.nbt size=[8, 12, 8] blocks=768 entities={}
+   palette: {'deeperdarker:sculk_stone_tiles': 16, 'deeperdarker:sculk_stone': 6, 'deeperdarker:ancient_vase': 4, 'minecraft:chest': 4, 'minecraft:jigsaw': 3, 'deeperdarker:sculk_stone_tile_stairs': 2, 'deeperdarker:crystallized_amber': 1}
+   BE {"pos": [1, 1, 4], "block": "minecraft:chest", "LootTable": "deeperdarker:chests/ancient_temple_storage"}
+   BE {"pos": [3, 1, 2], "block": "minecraft:chest", "LootTable": "deeperdarker:chests/ancient_temple_storage"}
+   BE {"pos": [5, 1, 3], "block": "minecraft:chest", "LootTable": "deeperdarker:chests/ancient_temple_storage"}
+   BE {"pos": [4, 2, 4], "block": "minecraft:chest", "LootTable": "deeperdarker:chests/ancient_temple_storage"}
+== deeperdarker/data/deeperdarker/structures/ancient_temple/basement/rooms/room_2.nbt size=[8, 12, 8] blocks=768 entities={}
+   palette: {'deeperdarker:sculk_stone_tiles': 10, 'deeperdarker:ancient_vase': 3, 'minecraft:chest': 3, 'deeperdarker:sculk_stone_tile_stairs': 2, 'minecraft:jigsaw': 2}
+   BE {"pos": [3, 1, 3], "block": "minecraft:chest", "LootTable": "deeperdarker:chests/ancient_temple_storage"}
+   BE {"pos": [4, 1, 5], "block": "minecraft:chest", "LootTable": "deeperdarker:chests/ancient_temple_storage"}
+   BE {"pos": [4, 4, 4], "block": "minecraft:chest", "LootTable": "deeperdarker:chests/ancient_temple_storage"}
+== deeperdarker/data/deeperdarker/structures/ancient_temple/basement/rooms/room_3.nbt size=[8, 12, 8] blocks=768 entities={}
+   palette: {'deeperdarker:sculk_stone_tiles': 20, 'deeperdarker:sculk_stone': 11, 'deeperdarker:ancient_vase': 9, 'deeperdarker:sculk_stone_diamond_ore': 3, 'deeperdarker:sculk_stone_tile_stairs': 2, 'minecraft:jigsaw': 2, 'minecraft:chest': 2}
+   BE {"pos": [4, 1, 2], "block": "minecraft:chest", "LootTable": "deeperdarker:chests/ancient_temple_storage"}
+   BE {"pos": [5, 1, 5], "block": "minecraft:chest", "LootTable": "deeperdarker:chests/ancient_temple_storage"}
+== deeperdarker/data/deeperdarker/structures/ancient_temple/basement/rooms/room_4.nbt size=[8, 12, 8] blocks=768 entities={}
+   palette: {'deeperdarker:sculk_stone_tiles': 20, 'deeperdarker:sculk_stone': 7, 'deeperdarker:ancient_vase': 6, 'minecraft:jigsaw': 3, 'deeperdarker:sculk_stone_tile_stairs': 2, 'minecraft:chest': 2, 'deeperdarker:sculk_stone_diamond_ore': 1}
+   BE {"pos": [1, 1, 4], "block": "minecraft:chest", "LootTable": "deeperdarker:chests/ancient_temple_storage"}
+   BE {"pos": [4, 2, 4], "block": "minecraft:chest", "LootTable": "deeperdarker:chests/ancient_temple_storage"}
+== deeperdarker/data/deeperdarker/structures/ancient_temple/basement/rooms/throne.nbt size=[8, 12, 8] blocks=768 entities={}
+   palette: {'deeperdarker:sculk_stone_tiles': 26, 'deeperdarker:ancient_vase': 8, 'deeperdarker:sculk_stone_tile_stairs': 2, 'minecraft:jigsaw': 2}
+== deeperdarker/data/deeperdarker/structures/ancient_temple/basement/stairs/staircase_0.nbt size=[8, 16, 8] blocks=800 entities={}
+   palette: {'deeperdarker:sculk_stone_tile_stairs': 14, 'deeperdarker:ancient_vase': 7, 'deeperdarker:sculk_stone_tiles': 4, 'minecraft:jigsaw': 1}
+== deeperdarker/data/deeperdarker/structures/ancient_temple/basement/stairs/staircase_1.nbt size=[8, 16, 8] blocks=800 entities={}
+   palette: {'deeperdarker:sculk_stone_tile_stairs': 14, 'deeperdarker:sculk_stone_tiles': 4, 'deeperdarker:ancient_vase': 2, 'minecraft:jigsaw': 1}
+== deeperdarker/data/deeperdarker/structures/ancient_temple/basement/stairs/staircase_2.nbt size=[8, 16, 8] blocks=800 entities={}
+   palette: {'deeperdarker:sculk_stone_tile_stairs': 14, 'deeperdarker:sculk_stone_tiles': 4, 'deeperdarker:ancient_vase': 2, 'minecraft:jigsaw': 1}
+   BE {"pos": [4, 1, 2], "block": "minecraft:enchanting_table"}
+== deeperdarker/data/deeperdarker/structures/ancient_temple/basement/stairs/staircase_3.nbt size=[8, 16, 8] blocks=800 entities={}
+   palette: {'deeperdarker:sculk_stone_tile_stairs': 14, 'deeperdarker:sculk_stone_tiles': 4, 'deeperdarker:ancient_vase': 4, 'minecraft:chest': 4, 'minecraft:jigsaw': 1}
+   BE {"pos": [1, 1, 2], "block": "minecraft:chest", "LootTable": "deeperdarker:chests/ancient_temple_basement"}
+   BE {"pos": [6, 1, 2], "block": "minecraft:chest", "LootTable": "deeperdarker:chests/ancient_temple_basement"}
+   BE {"pos": [1, 2, 1], "block": "minecraft:chest", "LootTable": "deeperdarker:chests/ancient_temple_basement"}
+   BE {"pos": [6, 2, 1], "block": "minecraft:chest", "LootTable": "deeperdarker:chests/ancient_temple_basement"}
+== deeperdarker/data/deeperdarker/structures/ancient_temple/basement/stairs/staircase_4.nbt size=[8, 16, 8] blocks=800 entities={}
+   palette: {'deeperdarker:sculk_stone_tile_stairs': 14, 'deeperdarker:ancient_vase': 5, 'deeperdarker:sculk_stone_tiles': 4, 'minecraft:chest': 3, 'minecraft:jigsaw': 1}
+   BE {"pos": [6, 2, 1], "block": "minecraft:chest", "LootTable": "deeperdarker:chests/ancient_temple_basement"}
+   BE {"pos": [1, 3, 2], "block": "minecraft:chest", "LootTable": "deeperdarker:chests/ancient_temple_basement"}
+   BE {"pos": [6, 3, 2], "block": "minecraft:chest", "LootTable": "deeperdarker:chests/ancient_temple_basement"}
+== deeperdarker/data/deeperdarker/structures/ancient_temple/basement/stairs/staircase_5.nbt size=[8, 16, 8] blocks=800 entities={}
+   palette: {'deeperdarker:sculk_stone_tile_stairs': 14, 'deeperdarker:ancient_vase': 6, 'deeperdarker:sculk_stone_tiles': 4, 'minecraft:chest': 3, 'minecraft:jigsaw': 1}
+   BE {"pos": [1, 1, 2], "block": "minecraft:chest", "LootTable": "deeperdarker:chests/ancient_temple_basement"}
+   BE {"pos": [1, 2, 1], "block": "minecraft:chest", "LootTable": "deeperdarker:chests/ancient_temple_basement"}
+   BE {"pos": [1, 3, 2], "block": "minecraft:chest", "LootTable": "deeperdarker:chests/ancient_temple_basement"}
+== deeperdarker/data/deeperdarker/structures/ancient_temple/mobs/shattered.nbt size=[1, 4, 1] blocks=4 entities={'deeperdarker:shattered': 1}
+   palette: {'minecraft:jigsaw': 1}
+== deeperdarker/data/deeperdarker/structures/ancient_temple/mobs/snapper.nbt size=[1, 4, 1] blocks=4 entities={'deeperdarker:sculk_snapper': 1}
+   palette: {'minecraft:jigsaw': 1}
+== deeperdarker/data/deeperdarker/structures/ancient_temple/upper/apex_0.nbt size=[20, 15, 20] blocks=5480 entities={}
+   palette: {'deeperdarker:smooth_sculk_stone': 103, 'deeperdarker:smooth_sculk_stone_stairs': 48, 'deeperdarker:sculk_stone_tiles': 32, 'deeperdarker:ancient_vase': 30, 'deeperdarker:smooth_sculk_stone_wall': 20, 'deeperdarker:smooth_sculk_stone_slab': 16, 'deeperdarker:chiseled_sculk_stone': 8, 'deeperdarker:sculk_tendrils': 7, 'deeperdarker:sculk_vines': 3, 'deeperdarker:sculk_vines_plant': 3, 'minecraft:chest': 2, 'minecraft:jigsaw': 1, 'minecraft:sculk_catalyst': 1, 'minecraft:sculk_shrieker': 1}
+   BE {"pos": [4, 1, 9], "block": "minecraft:ender_chest"}
+   BE {"pos": [4, 1, 10], "block": "minecraft:chest", "LootTable": "deeperdarker:chests/ancient_temple_apex"}
+   BE {"pos": [8, 1, 5], "block": "minecraft:sculk_catalyst"}
+   BE {"pos": [12, 1, 14], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [15, 1, 9], "block": "minecraft:ender_chest"}
+   BE {"pos": [15, 1, 10], "block": "minecraft:chest", "LootTable": "deeperdarker:chests/ancient_temple_apex"}
+   BE {"pos": [11, 7, 12], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [12, 7, 7], "block": "minecraft:sculk_sensor"}
+== deeperdarker/data/deeperdarker/structures/ancient_temple/upper/apex_1.nbt size=[20, 15, 20] blocks=5480 entities={}
+   palette: {'deeperdarker:smooth_sculk_stone': 103, 'deeperdarker:smooth_sculk_stone_stairs': 48, 'deeperdarker:ancient_vase': 29, 'deeperdarker:sculk_stone_tiles': 28, 'deeperdarker:smooth_sculk_stone_wall': 20, 'deeperdarker:smooth_sculk_stone_slab': 16, 'deeperdarker:chiseled_sculk_stone': 8, 'deeperdarker:sculk_tendrils': 4, 'deeperdarker:sculk_vines': 4, 'deeperdarker:sculk_vines_plant': 3, 'minecraft:chest': 2, 'minecraft:jigsaw': 1, 'minecraft:sculk_shrieker': 1}
+   BE {"pos": [4, 1, 9], "block": "minecraft:ender_chest"}
+   BE {"pos": [4, 1, 10], "block": "minecraft:chest", "LootTable": "deeperdarker:chests/ancient_temple_apex"}
+   BE {"pos": [9, 1, 13], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [12, 1, 5], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [14, 1, 8], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [15, 1, 9], "block": "minecraft:ender_chest"}
+   BE {"pos": [15, 1, 10], "block": "minecraft:chest", "LootTable": "deeperdarker:chests/ancient_temple_apex"}
+   BE {"pos": [7, 7, 8], "block": "minecraft:sculk_sensor"}
+== deeperdarker/data/deeperdarker/structures/ancient_temple/upper/corners/corner_0.nbt size=[9, 8, 9] blocks=648 entities={}
+   palette: {'deeperdarker:smooth_sculk_stone': 13, 'deeperdarker:ancient_vase': 7, 'deeperdarker:cut_sculk_stone_wall': 4, 'deeperdarker:smooth_sculk_stone_stairs': 4, 'deeperdarker:sculk_tendrils': 3, 'deeperdarker:chiseled_sculk_stone': 2, 'deeperdarker:sculk_vines': 2, 'deeperdarker:sculk_tendrils_plant': 1, 'deeperdarker:smooth_sculk_stone_slab': 1, 'minecraft:chest': 1, 'minecraft:jigsaw': 1}
+   BE {"pos": [7, 1, 3], "block": "minecraft:chest", "LootTable": "deeperdarker:chests/ancient_temple_fountain"}
+== deeperdarker/data/deeperdarker/structures/ancient_temple/upper/corners/corner_1.nbt size=[9, 8, 9] blocks=648 entities={}
+   palette: {'deeperdarker:smooth_sculk_stone': 13, 'deeperdarker:ancient_vase': 6, 'deeperdarker:smooth_sculk_stone_stairs': 4, 'deeperdarker:cut_sculk_stone_wall': 3, 'deeperdarker:chiseled_sculk_stone': 2, 'deeperdarker:sculk_tendrils': 2, 'deeperdarker:sculk_vines': 2, 'deeperdarker:sculk_tendrils_plant': 1, 'deeperdarker:smooth_sculk_stone_slab': 1, 'minecraft:sculk_shrieker': 1, 'minecraft:chest': 1, 'minecraft:jigsaw': 1}
+   BE {"pos": [5, 1, 0], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [6, 1, 3], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [7, 1, 3], "block": "minecraft:chest", "LootTable": "deeperdarker:chests/ancient_temple_fountain"}
+== deeperdarker/data/deeperdarker/structures/ancient_temple/upper/corners/corner_2.nbt size=[9, 8, 9] blocks=648 entities={}
+   palette: {'deeperdarker:smooth_sculk_stone': 13, 'deeperdarker:ancient_vase': 6, 'deeperdarker:cut_sculk_stone_wall': 4, 'deeperdarker:smooth_sculk_stone_stairs': 4, 'deeperdarker:sculk_tendrils': 3, 'deeperdarker:sculk_vines': 3, 'deeperdarker:chiseled_sculk_stone': 2, 'deeperdarker:sculk_tendrils_plant': 2, 'deeperdarker:smooth_sculk_stone_slab': 1, 'deeperdarker:sculk_vines_plant': 1, 'minecraft:chest': 1, 'minecraft:jigsaw': 1, 'minecraft:sculk_catalyst': 1}
+   BE {"pos": [5, 1, 2], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [7, 1, 3], "block": "minecraft:chest", "LootTable": "deeperdarker:chests/ancient_temple_fountain"}
+   BE {"pos": [8, 1, 2], "block": "minecraft:sculk_catalyst"}
+== deeperdarker/data/deeperdarker/structures/ancient_temple/upper/corners/corner_3.nbt size=[9, 8, 9] blocks=648 entities={}
+   palette: {'deeperdarker:smooth_sculk_stone': 13, 'deeperdarker:ancient_vase': 13, 'deeperdarker:sculk_tendrils': 5, 'deeperdarker:smooth_sculk_stone_stairs': 4, 'deeperdarker:sculk_tendrils_plant': 3, 'deeperdarker:cut_sculk_stone_wall': 3, 'deeperdarker:chiseled_sculk_stone': 2, 'deeperdarker:smooth_sculk_stone_slab': 1, 'deeperdarker:sculk_vines': 1, 'minecraft:sculk_shrieker': 1, 'minecraft:jigsaw': 1}
+   BE {"pos": [6, 1, 2], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [8, 1, 0], "block": "minecraft:sculk_sensor"}
+== deeperdarker/data/deeperdarker/structures/ancient_temple/upper/corners/corner_4.nbt size=[9, 8, 9] blocks=648 entities={}
+   palette: {'deeperdarker:smooth_sculk_stone': 13, 'deeperdarker:ancient_vase': 13, 'deeperdarker:cut_sculk_stone_wall': 4, 'deeperdarker:smooth_sculk_stone_stairs': 4, 'deeperdarker:chiseled_sculk_stone': 2, 'deeperdarker:sculk_tendrils': 2, 'deeperdarker:sculk_vines': 2, 'deeperdarker:smooth_sculk_stone_slab': 1, 'deeperdarker:sculk_vines_plant': 1, 'minecraft:jigsaw': 1}
+   BE {"pos": [5, 1, 1], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [8, 1, 3], "block": "minecraft:sculk_sensor"}
+== deeperdarker/data/deeperdarker/structures/ancient_temple/upper/corners/corner_5.nbt size=[9, 8, 9] blocks=648 entities={}
+   palette: {'deeperdarker:smooth_sculk_stone': 13, 'deeperdarker:ancient_vase': 6, 'deeperdarker:sculk_tendrils': 5, 'deeperdarker:cut_sculk_stone_wall': 4, 'deeperdarker:smooth_sculk_stone_stairs': 4, 'deeperdarker:chiseled_sculk_stone': 2, 'deeperdarker:sculk_tendrils_plant': 1, 'deeperdarker:smooth_sculk_stone_slab': 1, 'deeperdarker:sculk_vines': 1, 'minecraft:chest': 1, 'minecraft:sculk_shrieker': 1, 'minecraft:jigsaw': 1}
+   BE {"pos": [5, 1, 1], "block": "minecraft:chest", "LootTable": "deeperdarker:chests/ancient_temple_fountain"}
+   BE {"pos": [7, 1, 3], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [8, 1, 0], "block": "minecraft:sculk_sensor"}
+== deeperdarker/data/deeperdarker/structures/ancient_temple/upper/corners/corner_6.nbt size=[9, 8, 9] blocks=648 entities={}
+   palette: {'deeperdarker:smooth_sculk_stone': 13, 'deeperdarker:sculk_tendrils': 7, 'deeperdarker:ancient_vase': 7, 'deeperdarker:cut_sculk_stone_wall': 4, 'deeperdarker:smooth_sculk_stone_stairs': 4, 'deeperdarker:chiseled_sculk_stone': 2, 'deeperdarker:sculk_tendrils_plant': 2, 'deeperdarker:smooth_sculk_stone_slab': 1, 'minecraft:chest': 1, 'minecraft:sculk_catalyst': 1, 'minecraft:jigsaw': 1}
+   BE {"pos": [5, 1, 1], "block": "minecraft:chest", "LootTable": "deeperdarker:chests/ancient_temple_fountain"}
+   BE {"pos": [7, 1, 2], "block": "minecraft:sculk_catalyst"}
+== deeperdarker/data/deeperdarker/structures/ancient_temple/upper/fountain_0.nbt size=[8, 8, 8] blocks=512 entities={}
+   palette: {'minecraft:jigsaw': 6, 'deeperdarker:ancient_vase': 2, 'deeperdarker:sculk_tendrils': 1}
+== deeperdarker/data/deeperdarker/structures/ancient_temple/upper/fountain_1.nbt size=[8, 8, 8] blocks=512 entities={}
+   palette: {'minecraft:jigsaw': 7, 'deeperdarker:ancient_vase': 3}
+   BE {"pos": [1, 1, 2], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [3, 1, 1], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [6, 1, 6], "block": "minecraft:sculk_sensor"}
+== deeperdarker/data/deeperdarker/structures/ancient_temple/upper/fountain_2.nbt size=[8, 8, 8] blocks=512 entities={}
+   palette: {'minecraft:jigsaw': 6, 'deeperdarker:ancient_vase': 5, 'deeperdarker:sculk_stone_diamond_ore': 2, 'deeperdarker:sculk_tendrils': 1, 'minecraft:chest': 1}
+   BE {"pos": [1, 1, 6], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [3, 1, 4], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [6, 1, 5], "block": "minecraft:chest", "LootTable": "deeperdarker:chests/ancient_temple_fountain"}
+== deeperdarker/data/deeperdarker/structures/ancient_temple/upper/rooms/room_0.nbt size=[8, 8, 12] blocks=720 entities={}
+   palette: {'deeperdarker:sculk_stone_tiles': 12, 'deeperdarker:sculk_stone_tile_stairs': 2, 'deeperdarker:ancient_vase': 2, 'deeperdarker:sculk_vines_plant': 2, 'minecraft:jigsaw': 2, 'deeperdarker:sculk_tendrils': 1, 'deeperdarker:sculk_vines': 1, 'minecraft:sculk_catalyst': 1, 'minecraft:chest': 1}
+   BE {"pos": [1, 1, 3], "block": "minecraft:sculk_catalyst"}
+   BE {"pos": [6, 1, 5], "block": "minecraft:chest", "LootTable": "deeperdarker:chests/ancient_temple_fountain"}
+== deeperdarker/data/deeperdarker/structures/ancient_temple/upper/rooms/room_1.nbt size=[8, 8, 12] blocks=720 entities={}
+   palette: {'deeperdarker:sculk_stone_tiles': 13, 'deeperdarker:ancient_vase': 6, 'deeperdarker:sculk_tendrils_plant': 3, 'deeperdarker:sculk_stone_tile_stairs': 2, 'deeperdarker:sculk_tendrils': 2, 'minecraft:jigsaw': 2, 'minecraft:chest': 1}
+   BE {"pos": [2, 1, 4], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [6, 1, 4], "block": "minecraft:chest", "LootTable": "deeperdarker:chests/ancient_temple_fountain"}
+== deeperdarker/data/deeperdarker/structures/ancient_temple/upper/rooms/room_2.nbt size=[8, 8, 12] blocks=720 entities={}
+   palette: {'deeperdarker:sculk_stone_tiles': 13, 'deeperdarker:ancient_vase': 5, 'deeperdarker:sculk_stone_tile_stairs': 2, 'deeperdarker:sculk_tendrils': 2, 'minecraft:jigsaw': 2, 'minecraft:chest': 1, 'minecraft:sculk_shrieker': 1}
+   BE {"pos": [0, 1, 3], "block": "minecraft:chest", "LootTable": "deeperdarker:chests/ancient_temple_fountain"}
+   BE {"pos": [1, 1, 1], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [5, 1, 3], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [6, 1, 2], "block": "minecraft:sculk_shrieker"}
+== deeperdarker/data/deeperdarker/structures/ancient_temple/upper/rooms/room_3.nbt size=[8, 8, 12] blocks=720 entities={}
+   palette: {'deeperdarker:sculk_stone_tiles': 14, 'deeperdarker:ancient_vase': 5, 'deeperdarker:sculk_stone_tile_stairs': 2, 'deeperdarker:sculk_tendrils': 2, 'minecraft:jigsaw': 2, 'deeperdarker:sculk_tendrils_plant': 1, 'deeperdarker:sculk_vines': 1, 'deeperdarker:sculk_vines_plant': 1, 'minecraft:chest': 1, 'minecraft:sculk_catalyst': 1}
+   BE {"pos": [1, 1, 5], "block": "minecraft:chest", "LootTable": "deeperdarker:chests/ancient_temple_fountain"}
+   BE {"pos": [2, 1, 5], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [5, 1, 2], "block": "minecraft:sculk_catalyst"}
+   BE {"pos": [7, 1, 0], "block": "minecraft:sculk_sensor"}
+== deeperdarker/data/minecraft/structures/ancient_city/walls/intact_corner_wall_1.nbt size=[21, 15, 21] blocks=1050 entities={}
+   palette: {'deeperdarker:ancient_vase': 20, 'minecraft:jigsaw': 4}
+== deeperdarker/data/minecraft/structures/ancient_city/walls/intact_horizontal_wall_1.nbt size=[18, 15, 21] blocks=544 entities={}
+   palette: {'deeperdarker:ancient_vase': 15, 'minecraft:jigsaw': 4}
+== deeperdarker/data/minecraft/structures/ancient_city/walls/intact_horizontal_wall_2.nbt size=[18, 15, 21] blocks=536 entities={}
+   palette: {'deeperdarker:ancient_vase': 13, 'minecraft:jigsaw': 4}
+== deeperdarker/data/minecraft/structures/ancient_city/walls/intact_horizontal_wall_bridge.nbt size=[18, 15, 21] blocks=727 entities={}
+   palette: {'deeperdarker:ancient_vase': 24, 'minecraft:jigsaw': 3}
+== deeperdarker/data/minecraft/structures/ancient_city/walls/intact_horizontal_wall_passage_1.nbt size=[18, 15, 21] blocks=371 entities={}
+   palette: {'deeperdarker:ancient_vase': 11, 'minecraft:jigsaw': 4}
+== deeperdarker/data/minecraft/structures/ancient_city/walls/intact_horizontal_wall_stairs_1.nbt size=[18, 15, 21] blocks=548 entities={}
+   palette: {'deeperdarker:ancient_vase': 15, 'minecraft:jigsaw': 4}
+== deeperdarker/data/minecraft/structures/ancient_city/walls/intact_horizontal_wall_stairs_2.nbt size=[18, 15, 21] blocks=557 entities={}
+   palette: {'deeperdarker:ancient_vase': 16, 'minecraft:jigsaw': 4}
+== deeperdarker/data/minecraft/structures/ancient_city/walls/intact_horizontal_wall_stairs_3.nbt size=[18, 15, 21] blocks=559 entities={}
+   palette: {'deeperdarker:ancient_vase': 21, 'minecraft:jigsaw': 5}
+== deeperdarker/data/minecraft/structures/ancient_city/walls/intact_horizontal_wall_stairs_4.nbt size=[18, 15, 21] blocks=483 entities={}
+   palette: {'deeperdarker:ancient_vase': 17, 'minecraft:jigsaw': 4}
+== deeperdarker/data/minecraft/structures/ancient_city/walls/intact_intersection_wall_1.nbt size=[21, 15, 21] blocks=850 entities={}
+   palette: {'deeperdarker:ancient_vase': 16, 'minecraft:jigsaw': 3}
+== deeperdarker/data/minecraft/structures/ancient_city/walls/intact_lshape_wall_1.nbt size=[21, 15, 21] blocks=618 entities={}
+   palette: {'deeperdarker:ancient_vase': 12, 'minecraft:jigsaw': 2}
+== deeperdarker/data/minecraft/structures/ancient_city/walls/ruined_corner_wall_1.nbt size=[21, 15, 21] blocks=1112 entities={}
+   palette: {'deeperdarker:ancient_vase': 22, 'minecraft:jigsaw': 4}
+== deeperdarker/data/minecraft/structures/ancient_city/walls/ruined_corner_wall_2.nbt size=[21, 15, 21] blocks=905 entities={}
+   palette: {'deeperdarker:ancient_vase': 17, 'minecraft:jigsaw': 4}
+== deeperdarker/data/minecraft/structures/ancient_city/walls/ruined_horizontal_wall_stairs_1.nbt size=[18, 15, 21] blocks=328 entities={}
+   palette: {'deeperdarker:ancient_vase': 9, 'minecraft:jigsaw': 4}
+== deeperdarker/data/minecraft/structures/ancient_city/walls/ruined_horizontal_wall_stairs_2.nbt size=[18, 15, 21] blocks=458 entities={}
+   palette: {'deeperdarker:ancient_vase': 10, 'minecraft:jigsaw': 4}
+== deeperdarker/data/minecraft/structures/ancient_city/walls/ruined_horizontal_wall_stairs_3.nbt size=[18, 15, 21] blocks=269 entities={}
+   palette: {'deeperdarker:ancient_vase': 6, 'minecraft:jigsaw': 5}
+== deeperdarker/data/minecraft/structures/ancient_city/walls/ruined_horizontal_wall_stairs_4.nbt size=[18, 15, 21] blocks=266 entities={}
+   palette: {'deeperdarker:ancient_vase': 5, 'minecraft:jigsaw': 4}
+== sculks_of_arda/data/sculks_of_arda/structures/ancient_sculk_temple.nbt size=[15, 15, 12] blocks=2700 entities={}
+   palette: {'sculks_of_arda:mossy_deepslate_bricks': 392, 'sculks_of_arda:deepslate_bookshelf': 16, 'sculks_of_arda:trapped_deepslate_bricks': 4, 'sculks_of_arda:deepslate_bulb': 2, 'sculks_of_arda:carved_vertical_column_deepslate_stone': 2, 'sculks_of_arda:sculk_chest': 2, 'sculks_of_arda:thorny_deepslate_bricks': 1}
+   BE {"pos": [4, 1, 9], "block": "sculks_of_arda:sculk_chest", "Items": [["sculks_of_arda:sculked_emerald", 1], ["sculks_of_arda:sculked_emerald", 1], ["sculks_of_arda:sculk_resin_clump", 1], ["sculks_of_arda:sweet_pale_cake", 1], ["sculks_of_arda:sculk_resin_clump", 1], ["sculks_of_arda:sculk_resin_clump", 1], ["sculks_of_arda:sculked_emerald", 1], ["sculks_of_arda:sculked_emerald", 1], ["sculks_of_ar
+   BE {"pos": [11, 1, 8], "block": "sculks_of_arda:sculk_chest", "Items": [["sculks_of_arda:sculked_emerald", 1], ["sculks_of_arda:sacred_obsidian_shard", 1], ["sculks_of_arda:sculk_resin_clump", 1], ["sculks_of_arda:sacred_obsidian_shard", 1], ["sculks_of_arda:sculked_emerald", 1], ["sculks_of_arda:sculked_emerald", 1], ["sculks_of_arda:sculked_emerald", 1], ["sculks_of_arda:sacred_obsidian_shard", 1],
+   BE {"pos": [11, 2, 9], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 12], ["minecraft:tipped_arrow", 16], ["minecraft:tipped_arrow", 12], ["minecraft:tipped_arrow", 12], ["minecraft:tipped_arrow", 32], ["minecraft:tipped_arrow", 44]]}
+   BE {"pos": [13, 2, 3], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 42], ["minecraft:tipped_arrow", 9], ["minecraft:tipped_arrow", 10], ["minecraft:tipped_arrow", 26], ["minecraft:tipped_arrow", 14], ["minecraft:tipped_arrow", 10], ["minecraft:tipped_arrow", 8], ["minecraft:tipped_arrow", 4]]}
+== sculks_of_arda/data/sculks_of_arda/structures/golembosslagfix.nbt size=[124, 43, 110] blocks=586520 entities={}
+   palette: {'sculks_of_arda:mossy_deepslate_bricks': 12014, 'sculks_of_arda:black_birch_stairs': 710, 'minecraft:reinforced_deepslate': 622, 'sculks_of_arda:black_birch_planks': 426, 'sculks_of_arda:trapped_deepslate_bricks': 279, 'sculks_of_arda:thorny_deepslate_bricks': 269, 'sculks_of_arda:sacred_obsidian_stone': 136, 'sculks_of_arda:crying_sacred_obsidian_stone': 104, 'sculks_of_arda:sculk_roots': 97, 'sculks_of_arda:tall_sculk_grass': 72, 'sculks_of_arda:replace_sculk_air': 45, 'sculks_of_arda:powered_sculk_air': 26, 'sculks_of_arda:sculk_mob_spawner': 25, 'sculks_of_arda:sculk_chest': 17, 'minecraft:barrel': 4, 'sculks_of_arda:sculk_golem_spawner': 1, 'minecraft:sculk_shrieker': 1}
+   BE {"pos": [15, 1, 43], "block": "minecraft:ender_chest"}
+   BE {"pos": [15, 1, 57], "block": "minecraft:ender_chest"}
+   BE {"pos": [17, 1, 56], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [20, 1, 35], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [20, 1, 60], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [21, 1, 69], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [22, 1, 58], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [23, 1, 42], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [23, 1, 62], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [24, 1, 24], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [25, 1, 57], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [25, 1, 74], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [25, 1, 80], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [26, 1, 66], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [29, 1, 21], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [29, 1, 77], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [30, 1, 41], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [30, 1, 63], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [34, 1, 15], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [34, 1, 85], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [36, 1, 67], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [37, 1, 37], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [37, 1, 57], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [38, 1, 65], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [39, 1, 44], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [43, 1, 86], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [45, 1, 91], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [46, 1, 11], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [46, 1, 44], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [46, 1, 57], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [48, 1, 23], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [48, 1, 75], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [49, 1, 20], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [49, 1, 85], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [51, 1, 6], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [52, 1, 16], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [52, 1, 94], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [55, 1, 32], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [55, 1, 79], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [56, 1, 18], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [56, 1, 22], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [56, 1, 87], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [58, 1, 33], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [58, 1, 65], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [58, 1, 71], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [69, 1, 66], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [70, 1, 23], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [70, 1, 79], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [70, 1, 91], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [71, 1, 6], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [72, 1, 12], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [72, 1, 72], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [75, 1, 28], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [76, 1, 12], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [76, 1, 82], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [77, 1, 55], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [77, 1, 91], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [78, 1, 21], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [79, 1, 13], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [80, 1, 19], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [82, 1, 86], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [83, 1, 59], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [84, 1, 40], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [85, 1, 13], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [85, 1, 44], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [86, 1, 36], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [87, 1, 16], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [88, 1, 63], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [90, 1, 36], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [91, 1, 13], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [91, 1, 41], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [91, 1, 85], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [94, 1, 33], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [94, 1, 57], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [95, 1, 40], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [96, 1, 58], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [97, 1, 38], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [98, 1, 22], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [98, 1, 67], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [99, 1, 42], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [99, 1, 63], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [99, 1, 79], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [101, 1, 21], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [101, 1, 24], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [103, 1, 60], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [104, 1, 34], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [105, 1, 37], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [105, 1, 68], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [108, 1, 39], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [118, 1, 50], "block": "sculks_of_arda:sculk_chest", "Items": [["minecraft:gold_block", 1], ["sculks_of_arda:sweet_pale_cake", 1], ["minecraft:diamond", 7], ["minecraft:diamond", 5], ["minecraft:golden_apple", 1], ["minecraft:diamond", 1], ["minecraft:diamond", 1], ["sculks_of_arda:sculkerite_upgrade_smithing_template", 1], ["sculks_of_arda:sculk_world", 1], ["sculks_of_arda:sweet_pale_cak
+   BE {"pos": [32, 2, 21], "block": "minecraft:wither_skeleton_skull"}
+   BE {"pos": [32, 2, 79], "block": "minecraft:wither_skeleton_skull"}
+   BE {"pos": [34, 2, 19], "block": "minecraft:wither_skeleton_skull"}
+   BE {"pos": [34, 2, 81], "block": "minecraft:wither_skeleton_skull"}
+   BE {"pos": [92, 2, 19], "block": "minecraft:wither_skeleton_skull"}
+   BE {"pos": [92, 2, 81], "block": "minecraft:wither_skeleton_skull"}
+   BE {"pos": [94, 2, 21], "block": "minecraft:wither_skeleton_skull"}
+   BE {"pos": [94, 2, 79], "block": "minecraft:wither_skeleton_skull"}
+   BE {"pos": [111, 2, 45], "block": "minecraft:sculk_shrieker"}
+   BE {"pos": [111, 2, 46], "block": "minecraft:wither_skeleton_skull"}
+   BE {"pos": [111, 2, 55], "block": "minecraft:black_banner"}
+   BE {"pos": [33, 5, 23], "block": "minecraft:wither_skeleton_skull"}
+   BE {"pos": [36, 5, 80], "block": "minecraft:wither_skeleton_skull"}
+   BE {"pos": [63, 5, 50], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [90, 5, 20], "block": "minecraft:wither_skeleton_skull"}
+   BE {"pos": [93, 5, 77], "block": "minecraft:wither_skeleton_skull"}
+   BE {"pos": [34, 6, 21], "block": "minecraft:barrel"}
+   BE {"pos": [34, 6, 79], "block": "minecraft:barrel"}
+   BE {"pos": [92, 6, 21], "block": "minecraft:barrel"}
+   BE {"pos": [92, 6, 79], "block": "minecraft:barrel"}
+   BE {"pos": [24, 32, 42], "block": "sculks_of_arda:sculk_chest", "Items": [["sculks_of_arda:agile_slime_ball", 16], ["sculks_of_arda:sculk_sensor_part", 6], ["minecraft:golden_apple", 1], ["sculks_of_arda:sculk_piece", 6], ["sculks_of_arda:warden_claws", 5], ["sculks_of_arda:ancientnautilusshell", 2], ["sculks_of_arda:sculked_emerald", 4], ["sculks_of_arda:sculk_sensor_part", 4], ["minecraft:emerald",
+   BE {"pos": [35, 32, 11], "block": "sculks_of_arda:sculk_chest", "Items": [["sculks_of_arda:sacred_obsidian_shard", 1], ["minecraft:echo_shard", 1], ["minecraft:emerald", 2], ["minecraft:golden_apple", 1], ["sculks_of_arda:sculk_piece", 1], ["sculks_of_arda:sculk_piece", 1], ["sculks_of_arda:sculk_arrow_item", 1], ["minecraft:diamond", 2], ["sculks_of_arda:rotten_creaking_shell", 1], ["sculks_of_arda:
+   BE {"pos": [39, 32, 43], "block": "sculks_of_arda:sculk_chest", "Items": [["minecraft:echo_shard", 1], ["sculks_of_arda:sculk_resin_clump", 2], ["minecraft:emerald", 2], ["minecraft:emerald", 1], ["sculks_of_arda:sculked_emerald", 4], ["sculks_of_arda:agile_slime_ball", 1], ["sculks_of_arda:agile_slime_ball", 1], ["sculks_of_arda:sacred_obsidian_shard", 1], ["minecraft:echo_shard", 5], ["sculks_of_ar
+   BE {"pos": [58, 32, 53], "block": "sculks_of_arda:sculk_chest", "Items": [["minecraft:echo_shard", 1], ["sculks_of_arda:ancientnautilusshell", 1], ["minecraft:emerald", 1], ["sculks_of_arda:ancientnautilusshell", 1], ["sculks_of_arda:warden_claws", 1], ["sculks_of_arda:sculked_emerald", 1], ["sculks_of_arda:sculk_sensor_part", 2], ["sculks_of_arda:warden_claws", 1], ["minecraft:echo_shard", 2], ["scu
+   BE {"pos": [31, 33, 40], "block": "sculks_of_arda:sculk_chest", "Items": [["sculks_of_arda:sculked_emerald", 2], ["sculks_of_arda:agile_slime_ball", 2], ["sculks_of_arda:warden_claws", 1], ["sculks_of_arda:sculk_sensor_part", 1], ["minecraft:echo_shard", 5], ["sculks_of_arda:sculk_resin_clump", 4], ["minecraft:emerald", 1], ["sculks_of_arda:sculked_emerald", 2], ["minecraft:echo_shard", 6], ["sculks_
+   BE {"pos": [48, 33, 30], "block": "sculks_of_arda:sculk_chest", "Items": [["sculks_of_arda:warden_claws", 1], ["sculks_of_arda:sacred_obsidian_shard", 4], ["sculks_of_arda:sculk_arrow_item", 13], ["minecraft:silence_armor_trim_smithing_template", 1], ["sculks_of_arda:sculk_piece", 2], ["sculks_of_arda:sweet_pale_cake", 1], ["sculks_of_arda:sculk_piece", 2], ["sculks_of_arda:sculk_arrow_item", 1], ["s
+   BE {"pos": [54, 33, 80], "block": "sculks_of_arda:sculk_chest", "Items": [["minecraft:iron_ingot", 6], ["sculks_of_arda:warden_claws", 1], ["minecraft:disc_fragment_5", 1], ["sculks_of_arda:ancientnautilusshell", 1], ["minecraft:iron_ingot", 4], ["minecraft:iron_ingot", 3], ["sculks_of_arda:sacred_obsidian_shard", 2], ["minecraft:disc_fragment_5", 1], ["minecraft:iron_ingot", 1], ["minecraft:disc_fra
+   BE {"pos": [71, 33, 20], "block": "sculks_of_arda:sculk_chest", "Items": [["sculks_of_arda:sculk_arrow_item", 4], ["minecraft:echo_shard", 3], ["sculks_of_arda:sweet_pale_cake", 1], ["sculks_of_arda:ancientnautilusshell", 1], ["minecraft:echo_shard", 5], ["sculks_of_arda:sculk_sensor_part", 1], ["sculks_of_arda:sculked_emerald", 2], ["sculks_of_arda:sculk_resin_clump", 1], ["sculks_of_arda:sculk_arro
+   BE {"pos": [72, 33, 90], "block": "sculks_of_arda:sculk_chest", "Items": [["minecraft:golden_apple", 2], ["sculks_of_arda:sculk_resin_clump", 1], ["minecraft:disc_fragment_5", 1], ["minecraft:iron_ingot", 1], ["minecraft:disc_fragment_5", 1], ["minecraft:diamond", 1], ["sculks_of_arda:sculk_piece", 1], ["sculks_of_arda:sculk_piece", 1], ["sculks_of_arda:sacred_obsidian_shard", 1], ["minecraft:disc_fr
+   BE {"pos": [75, 33, 70], "block": "sculks_of_arda:sculk_chest", "Items": [["sculks_of_arda:ancientnautilusshell", 1], ["minecraft:disc_fragment_5", 1], ["minecraft:iron_ingot", 2], ["minecraft:iron_ingot", 1], ["sculks_of_arda:agile_slime_ball", 2], ["sculks_of_arda:sculk_piece", 1], ["minecraft:disc_fragment_5", 1], ["minecraft:iron_ingot", 9], ["sculks_of_arda:sculk_piece", 1], ["minecraft:disc_fra
+   BE {"pos": [89, 33, 22], "block": "sculks_of_arda:sculk_chest", "Items": [["minecraft:echo_shard", 1], ["sculks_of_arda:sculk_arrow_item", 1], ["minecraft:emerald", 10], ["sculks_of_arda:sculked_emerald", 5], ["minecraft:echo_shard", 2], ["sculks_of_arda:sculk_arrow_item", 1], ["minecraft:echo_shard", 1], ["sculks_of_arda:ancientnautilusshell", 3], ["minecraft:golden_apple", 1], ["sculks_of_arda:scul
+   BE {"pos": [90, 33, 32], "block": "sculks_of_arda:sculk_chest", "Items": [["sculks_of_arda:rotten_creaking_shell", 1], ["minecraft:echo_shard", 1], ["minecraft:echo_shard", 2], ["sculks_of_arda:sculk_sensor_part", 1], ["sculks_of_arda:rotten_creaking_shell", 1], ["minecraft:emerald", 1], ["sculks_of_arda:sacred_obsidian_shard", 1], ["minecraft:echo_shard", 8], ["sculks_of_arda:sculked_emerald", 1], [
+   BE {"pos": [93, 33, 50], "block": "sculks_of_arda:sculk_chest", "Items": [["minecraft:echo_shard", 3], ["sculks_of_arda:sculk_piece", 1], ["sculks_of_arda:sweet_pale_cake", 1], ["minecraft:emerald", 4], ["sculks_of_arda:sculk_sensor_part", 2], ["sculks_of_arda:sculked_emerald", 2], ["sculks_of_arda:warden_claws", 2], ["sculks_of_arda:ancientnautilusshell", 1], ["sculks_of_arda:rotten_creaking_shell",
+   BE {"pos": [108, 33, 10], "block": "sculks_of_arda:sculk_chest", "Items": [["sculks_of_arda:warden_claws", 3], ["minecraft:echo_shard", 2], ["sculks_of_arda:sacred_obsidian_shard", 1], ["sculks_of_arda:rotten_creaking_shell", 1], ["sculks_of_arda:sculk_arrow_item", 5], ["minecraft:echo_shard", 4], ["sculks_of_arda:sculked_emerald", 3], ["minecraft:echo_shard", 7], ["sculks_of_arda:sculked_emerald", 4
+   BE {"pos": [111, 33, 59], "block": "sculks_of_arda:sculk_chest", "Items": [["sculks_of_arda:warden_claws", 1], ["sculks_of_arda:sculked_emerald", 2], ["sculks_of_arda:rotten_creaking_shell", 1], ["minecraft:echo_shard", 1], ["sculks_of_arda:sculked_emerald", 2], ["sculks_of_arda:sculk_resin_clump", 2], ["sculks_of_arda:sculk_piece", 1], ["sculks_of_arda:rotten_creaking_shell", 2], ["sculks_of_arda:sc
+   BE {"pos": [111, 33, 87], "block": "sculks_of_arda:sculk_chest", "Items": [["minecraft:disc_fragment_5", 3], ["minecraft:iron_ingot", 2], ["sculks_of_arda:ancientnautilusshell", 1], ["sculks_of_arda:agile_slime_ball", 1], ["sculks_of_arda:ancientnautilusshell", 2], ["sculks_of_arda:sculk_resin_clump", 1], ["minecraft:iron_ingot", 3], ["sculks_of_arda:rotten_creaking_shell", 1], ["minecraft:iron_ingot
+   BE {"pos": [20, 34, 31], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [38, 34, 15], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [41, 34, 86], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [43, 34, 56], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [44, 34, 66], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [44, 34, 76], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [45, 34, 46], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [47, 34, 26], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [51, 34, 36], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [59, 34, 86], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [66, 34, 15], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [66, 34, 66], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [67, 34, 46], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [71, 34, 26], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [74, 34, 56], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [75, 34, 76], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [76, 34, 36], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [89, 34, 86], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [90, 34, 66], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [93, 34, 15], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [94, 34, 46], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [94, 34, 76], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [97, 34, 56], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [99, 34, 36], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [100, 34, 26], "block": "minecraft:sculk_sensor"}
+== sculks_of_arda/data/sculks_of_arda/structures/radioactivewardenstructure.nbt size=[60, 37, 60] blocks=133200 entities={}
+   palette: {'sculks_of_arda:deep_granulite_stone_bricks': 11922, 'sculks_of_arda:mossy_deep_granulite_stone_bricks': 4613, 'sculks_of_arda:radioactive_sculk_grass_block': 3328, 'sculks_of_arda:radioactive_sculk': 2845, 'sculks_of_arda:radioactive_balsa_slab': 740, 'sculks_of_arda:polished_deep_granulite': 646, 'sculks_of_arda:deep_granulite_bricks_slab': 460, 'sculks_of_arda:deep_granulite_bricks_wall': 367, 'sculks_of_arda:radioactive_balsa_wood': 304, 'sculks_of_arda:radioactive_grass': 292, 'sculks_of_arda:deep_granulite_stone_bricks_stairs': 212, 'sculks_of_arda:radioactive_mushroom': 151, 'sculks_of_arda:radioactive_bush': 133, 'sculks_of_arda:radioactive_balsa_stairs': 79, 'sculks_of_arda:radioactive_balsa_planks': 47, 'sculks_of_arda:radioactive_balsa_fence': 30, 'sculks_of_arda:radioactive_balsa_log': 27, 'sculks_of_arda:radioactive_deep_granulite_stone_bricks': 25, 'sculks_of_arda:sculk_chest': 17, 'sculks_of_arda:chiseled_deep_granulite_bricks': 7, 'sculks_of_arda:radioactive_balsa_crafting_table': 3, 'sculks_of_arda:radioactive_balsa_fence_gate': 2, 'sculks_of_arda:radioactive_warden_spawner': 1, 'sculks_of_arda:powered_sculk_air': 1, 'sculks_of_arda:advanced_furnace': 1}
+   BE {"pos": [6, 2, 12], "block": "sculks_of_arda:sculk_chest", "Items": [["sculks_of_arda:sculk_piece", 1], ["sculks_of_arda:sculked_emerald", 1], ["sculks_of_arda:sculk_sensor_part", 6], ["minecraft:emerald", 1], ["minecraft:sculk_catalyst", 1], ["sculks_of_arda:sculk_piece", 3], ["minecraft:gold_ingot", 2], ["minecraft:sculk", 1], ["sculks_of_arda:warden_claws", 2], ["sculks_of_arda:sculk_crystal", 
+   BE {"pos": [12, 2, 6], "block": "sculks_of_arda:sculk_chest", "Items": [["minecraft:sculk", 1], ["sculks_of_arda:sculk_sensor_part", 2], ["minecraft:diamond", 1], ["minecraft:gold_ingot", 1], ["minecraft:diamond", 1], ["sculks_of_arda:sculkresinbrick", 1], ["sculks_of_arda:sculk_piece", 4], ["minecraft:netherite_scrap", 1], ["minecraft:diamond", 1], ["sculks_of_arda:warden_claws", 1], ["minecraft:scu
+   BE {"pos": [15, 2, 20], "block": "sculks_of_arda:sculk_chest", "Items": [["sculks_of_arda:sculkerite_nugget", 1], ["minecraft:sculk_sensor", 1], ["minecraft:sculk_sensor", 1], ["sculks_of_arda:sculkerite_nugget", 2], ["sculks_of_arda:sculk_arms", 1], ["minecraft:sculk_sensor", 2], ["sculks_of_arda:sculkerite_nugget", 1], ["sculks_of_arda:sculkerite_nugget", 2], ["minecraft:sculk_sensor", 1]]}
+   BE {"pos": [20, 2, 15], "block": "sculks_of_arda:sculk_chest", "Items": [["minecraft:gold_ingot", 1], ["sculks_of_arda:sculk_piece", 2], ["minecraft:diamond", 6], ["sculks_of_arda:sculk_sensor_part", 2], ["minecraft:netherite_scrap", 1], ["minecraft:diamond", 7], ["sculks_of_arda:warden_claws", 1], ["minecraft:gold_ingot", 1], ["minecraft:sculk", 1], ["sculks_of_arda:sculk_sensor_part", 2], ["sculks_
+   BE {"pos": [39, 2, 44], "block": "sculks_of_arda:sculk_chest", "Items": [["sculks_of_arda:sculkerite_nugget", 1], ["sculks_of_arda:sculk_arrow_item", 4], ["sculks_of_arda:sculk_arrow_item", 4], ["minecraft:sculk_sensor", 1], ["sculks_of_arda:sculk_arrow_item", 4], ["sculks_of_arda:sculk_bow", 1], ["sculks_of_arda:sculkerite_nugget", 1], ["sculks_of_arda:sculk_arrow_item", 9], ["sculks_of_arda:sculk_a
+   BE {"pos": [44, 2, 39], "block": "sculks_of_arda:sculk_chest", "Items": [["minecraft:gold_ingot", 1], ["sculks_of_arda:sculkresinbrick", 1], ["minecraft:gold_ingot", 5], ["minecraft:diamond", 1], ["sculks_of_arda:sculked_emerald", 1], ["minecraft:netherite_scrap", 3], ["minecraft:diamond", 2], ["minecraft:diamond", 4], ["sculks_of_arda:sculkresinbrick", 8], ["sculks_of_arda:sculked_emerald", 4], ["sc
+   BE {"pos": [47, 2, 53], "block": "sculks_of_arda:sculk_chest", "Items": [["minecraft:diamond", 4], ["minecraft:netherite_scrap", 1], ["minecraft:diamond", 1], ["minecraft:diamond", 4], ["minecraft:gold_ingot", 1], ["sculks_of_arda:sculk_crystal", 3], ["minecraft:emerald", 5], ["minecraft:gold_ingot", 4], ["sculks_of_arda:sculk_crystal", 1], ["minecraft:emerald", 9], ["minecraft:diamond", 6], ["minecr
+   BE {"pos": [53, 2, 47], "block": "sculks_of_arda:sculk_chest"}
+   BE {"pos": [13, 6, 45], "block": "sculks_of_arda:sculk_chest", "Items": [["sculks_of_arda:sculk_sensor_part", 1], ["sculks_of_arda:sculk_piece", 2], ["minecraft:gold_ingot", 3], ["sculks_of_arda:sculkresinbrick", 2], ["sculks_of_arda:sculk_piece", 1], ["minecraft:gold_ingot", 1], ["sculks_of_arda:sculked_emerald", 4], ["sculks_of_arda:sculk_piece", 4], ["sculks_of_arda:sculk_crystal", 4], ["minecraft
+   BE {"pos": [46, 6, 14], "block": "sculks_of_arda:sculk_chest", "Items": [["sculks_of_arda:sculked_emerald", 1], ["sculks_of_arda:sculk_sensor_part", 1], ["minecraft:netherite_scrap", 2], ["minecraft:gold_ingot", 4], ["sculks_of_arda:warden_claws", 1], ["minecraft:gold_ingot", 2], ["sculks_of_arda:warden_claws", 3], ["minecraft:diamond", 4], ["sculks_of_arda:sculk_piece", 3], ["sculks_of_arda:sculked_
+   BE {"pos": [9, 22, 15], "block": "sculks_of_arda:sculk_chest", "Items": [["minecraft:emerald", 1], ["minecraft:gold_ingot", 1], ["minecraft:diamond", 1], ["minecraft:gold_ingot", 1], ["minecraft:emerald", 2], ["minecraft:diamond", 1], ["minecraft:emerald", 1], ["sculks_of_arda:sculkerite_nugget", 1], ["minecraft:emerald", 3], ["minecraft:gold_ingot", 1], ["minecraft:emerald", 1], ["minecraft:diamond"
+   BE {"pos": [46, 22, 52], "block": "sculks_of_arda:advanced_furnace"}
+   BE {"pos": [47, 22, 52], "block": "sculks_of_arda:sculk_chest", "Items": [["sculks_of_arda:radioactive_balsa_planks", 2], ["sculks_of_arda:radioactive_balsa_fence", 3], ["minecraft:netherite_scrap", 1], ["sculks_of_arda:radioactive_balsa_stairs", 1], ["sculks_of_arda:radioactive_balsa_planks", 11], ["sculks_of_arda:radioactive_balsa_planks", 3], ["sculks_of_arda:radioactive_balsa_planks", 1], ["sculk
+   BE {"pos": [53, 22, 40], "block": "sculks_of_arda:sculk_chest", "Items": [["sculks_of_arda:sculked_emerald", 1], ["sculks_of_arda:sculked_emerald", 1], ["sculks_of_arda:sculkerite_nugget", 1], ["sculks_of_arda:sculked_emerald", 2], ["sculks_of_arda:sculked_emerald", 1], ["sculks_of_arda:sculkerite_nugget", 1], ["sculks_of_arda:sculked_emerald", 2], ["sculks_of_arda:sculked_emerald", 1], ["sculks_of_a
+   BE {"pos": [22, 23, 26], "block": "minecraft:skeleton_skull"}
+   BE {"pos": [22, 23, 29], "block": "minecraft:wither_skeleton_skull"}
+   BE {"pos": [22, 23, 30], "block": "minecraft:chiseled_bookshelf", "Items": [["minecraft:enchanted_book", 1], ["minecraft:enchanted_book", 1]]}
+   BE {"pos": [26, 23, 36], "block": "minecraft:wither_skeleton_skull"}
+   BE {"pos": [27, 23, 33], "block": "sculks_of_arda:sculk_chest", "Items": [["sculks_of_arda:golden_sculk_piece", 1], ["sculks_of_arda:golden_warden_claws", 1], ["sculks_of_arda:golden_sculk_sensor_part", 1], ["sculks_of_arda:sculkerite_nugget", 1], ["sculks_of_arda:sculkerite_nugget", 2], ["sculks_of_arda:sculkerite_upgrade_smithing_template", 1], ["sculks_of_arda:golden_sculk_sensor_part", 1], ["scul
+   BE {"pos": [30, 23, 23], "block": "minecraft:skeleton_skull"}
+   BE {"pos": [31, 23, 36], "block": "minecraft:chiseled_bookshelf", "Items": [["minecraft:enchanted_book", 1], ["minecraft:enchanted_book", 1]]}
+   BE {"pos": [32, 23, 36], "block": "minecraft:skeleton_skull"}
+   BE {"pos": [34, 23, 23], "block": "minecraft:brewing_stand", "Items": [["minecraft:potion", 1], ["minecraft:potion", 1]]}
+   BE {"pos": [34, 23, 32], "block": "sculks_of_arda:sculk_chest", "Items": [["sculks_of_arda:sculked_emerald", 2], ["minecraft:sculk_sensor", 1], ["sculks_of_arda:sculkerite_nugget", 1], ["sculks_of_arda:sacred_obsidian_shard", 1], ["sculks_of_arda:golden_sculk_piece", 1], ["sculks_of_arda:sculkerite_nugget", 2], ["sculks_of_arda:sacred_obsidian_shard", 1], ["sculks_of_arda:golden_sculk_piece", 2], ["s
+   BE {"pos": [34, 23, 36], "block": "minecraft:brewing_stand", "Items": [["minecraft:potion", 1], ["minecraft:potion", 1]]}
+   BE {"pos": [34, 24, 33], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 12], ["minecraft:tipped_arrow", 16], ["minecraft:tipped_arrow", 12], ["minecraft:tipped_arrow", 12], ["minecraft:tipped_arrow", 32], ["minecraft:tipped_arrow", 44]]}
+   BE {"pos": [36, 24, 27], "block": "minecraft:dispenser", "Items": [["minecraft:tipped_arrow", 64], ["minecraft:tipped_arrow", 10], ["minecraft:tipped_arrow", 11], ["minecraft:tipped_arrow", 10], ["minecraft:tipped_arrow", 63], ["minecraft:tipped_arrow", 10], ["minecraft:tipped_arrow", 10], ["minecraft:tipped_arrow", 10], ["minecraft:tipped_arrow", 4]]}
+   BE {"pos": [26, 27, 29], "block": "sculks_of_arda:sculk_chest", "Items": [["sculks_of_arda:sculkerite_nugget", 1], ["sculks_of_arda:golden_warden_claws", 1], ["sculks_of_arda:golden_warden_claws", 1], ["sculks_of_arda:sculkerite_nugget", 1], ["sculks_of_arda:golden_sculk_sensor_part", 3], ["sculks_of_arda:golden_sculk_piece", 1], ["sculks_of_arda:sculk_crystal", 1], ["sculks_of_arda:golden_sculk_piec
+   BE {"pos": [33, 30, 30], "block": "sculks_of_arda:sculk_chest", "Items": [["sculks_of_arda:sculk_resin_clump", 1], ["minecraft:sculk_sensor", 1], ["sculks_of_arda:sculk_crystal", 1], ["sculks_of_arda:sculk_resin_clump", 3], ["sculks_of_arda:sculk_resin_clump", 2], ["sculks_of_arda:sculk_crystal", 2], ["sculks_of_arda:sculk_resin_clump", 4], ["sculks_of_arda:sculkerite_nugget", 1], ["sculks_of_arda:sc
+== sculks_of_arda/data/sculks_of_arda/structures/ruinedsculkportal1.nbt size=[6, 10, 6] blocks=360 entities={}
+   palette: {'sculks_of_arda:sculk_grass_block': 12, 'minecraft:reinforced_deepslate': 12, 'sculks_of_arda:sculked_emerald_block': 2, 'sculks_of_arda:sculk_chest': 1}
+   BE {"pos": [2, 2, 0], "block": "sculks_of_arda:sculk_chest", "Items": [["sculks_of_arda:warden_claws", 1], ["sculks_of_arda:sculked_emerald_block", 1], ["sculks_of_arda:sculk_sensor_part", 1], ["sculks_of_arda:sculk_sensor_part", 1], ["minecraft:reinforced_deepslate", 1], ["sculks_of_arda:warden_claws", 1], ["sculks_of_arda:sculk_piece", 1], ["sculks_of_arda:sculk_piece", 1], ["sculks_of_arda:sculk_s
+== sculks_of_arda/data/sculks_of_arda/structures/sas1.nbt size=[5, 15, 5] blocks=375 entities={}
+   palette: {'sculks_of_arda:sacred_obsidian_stone': 82, 'sculks_of_arda:crying_sacred_obsidian_stone': 14}
+== sculks_of_arda/data/sculks_of_arda/structures/sculk_outpost.nbt size=[15, 22, 15] blocks=4950 entities={}
+   palette: {'sculks_of_arda:sculk_log_planks': 347, 'sculks_of_arda:black_birch_planks': 284, 'sculks_of_arda:sculk_brick': 212, 'sculks_of_arda:sculk_log_log': 144, 'sculks_of_arda:sculk_log_fence': 48, 'sculks_of_arda:sculk_log_slab': 45, 'sculks_of_arda:sculk_log_stairs': 16, 'sculks_of_arda:sculk_smoolight': 10, 'sculks_of_arda:black_birch_crafting_table': 3, 'sculks_of_arda:black_birch_button': 2, 'sculks_of_arda:sculk_chest': 2, 'minecraft:structure_block': 1, 'sculks_of_arda:advanced_furnace': 1}
+   BE {"pos": [0, 0, 0], "block": "minecraft:structure_block", "metadata": ""}
+   BE {"pos": [10, 2, 11], "block": "minecraft:blast_furnace"}
+   BE {"pos": [11, 2, 9], "block": "minecraft:furnace"}
+   BE {"pos": [11, 2, 10], "block": "minecraft:furnace"}
+   BE {"pos": [10, 3, 11], "block": "minecraft:blast_furnace"}
+   BE {"pos": [11, 3, 10], "block": "minecraft:furnace"}
+   BE {"pos": [9, 7, 4], "block": "minecraft:brewing_stand"}
+   BE {"pos": [10, 11, 9], "block": "sculks_of_arda:sculk_chest", "Items": [["sculks_of_arda:sculkresinbrick", 1], ["sculks_of_arda:sculk_sensor_part", 2], ["sculks_of_arda:sculk_bricks", 2], ["sculks_of_arda:sculk_resin_clump", 1], ["sculks_of_arda:sweet_pale_cake", 1], ["sculks_of_arda:sacred_obsidian_shard", 2], ["sculks_of_arda:warden_claws", 1], ["sculks_of_arda:sculked_emerald", 1], ["sculks_of_ar
+   BE {"pos": [10, 11, 10], "block": "sculks_of_arda:advanced_furnace"}
+   BE {"pos": [0, 14, 4], "block": "minecraft:white_wall_banner"}
+   BE {"pos": [0, 14, 10], "block": "minecraft:white_wall_banner"}
+   BE {"pos": [4, 14, 0], "block": "minecraft:white_wall_banner"}
+   BE {"pos": [4, 14, 14], "block": "minecraft:white_wall_banner"}
+   BE {"pos": [10, 14, 0], "block": "minecraft:white_wall_banner"}
+   BE {"pos": [10, 14, 14], "block": "minecraft:white_wall_banner"}
+   BE {"pos": [14, 14, 4], "block": "minecraft:white_wall_banner"}
+   BE {"pos": [14, 14, 10], "block": "minecraft:white_wall_banner"}
+   BE {"pos": [9, 15, 10], "block": "sculks_of_arda:sculk_chest", "Items": [["sculks_of_arda:sculk_smoolight", 1], ["sculks_of_arda:sculk_sensor_part", 1], ["sculks_of_arda:sculk_piece", 2], ["minecraft:iron_ingot", 1], ["sculks_of_arda:sculk_piece", 1], ["sculks_of_arda:sculk_bricks", 1], ["minecraft:reinforced_deepslate", 1], ["sculks_of_arda:sculk_piece", 1], ["minecraft:cracked_deepslate_bricks", 2]
+== sculks_of_arda/data/sculks_of_arda/structures/shadowhunterstructure.nbt size=[96, 32, 96] blocks=294912 entities={}
+   palette: {'sculks_of_arda:sculk_grass_block_no_tree_spawning': 5845, 'sculks_of_arda:cracked_sculk_bone_bricks': 3464, 'sculks_of_arda:sculk_bone_bricks': 3409, 'sculks_of_arda:deep_granulite_stone_bricks': 1356, 'sculks_of_arda:sacred_obsidian_stone': 549, 'sculks_of_arda:crying_sacred_obsidian_stone': 544, 'sculks_of_arda:sculk_crystal_tiles_stairs': 468, 'sculks_of_arda:sculk_crystal_tiles': 402, 'sculks_of_arda:flowering_sculk_grass_block': 385, 'sculks_of_arda:sculked_bone_bricks': 375, 'sculks_of_arda:sculk_grass_block': 357, 'sculks_of_arda:deep_granulite_stone_bricks_stairs': 352, 'sculks_of_arda:sculk_grass': 300, 'sculks_of_arda:sculk_roots': 214, 'sculks_of_arda:sculk_bone_bricks_wall': 180, 'sculks_of_arda:sculk_crystal_bars': 76, 'sculks_of_arda:tall_sculk_plant': 74, 'sculks_of_arda:sculk_crystal_glass': 61, 'sculks_of_arda:sacred_obsidian_stone_wall': 60, 'sculks_of_arda:sculk_crystal_bricks': 56, 'sculks_of_arda:sculk_flower': 50, 'sculks_of_arda:sculk_crystal_cluster': 45, 'sculks_of_arda:diamond_sculk_ore': 36, 'sculks_of_arda:sculk_grass_path_block': 34, 'sculks_of_arda:sculk_eye_block': 28, 'sculks_of_arda:sculk_light': 24, 'sculks_of_arda:cut_sculk_block': 24, 'sculks_of_arda:sculk_brick_wall': 24, 'sculks_of_arda:carved_vertical_column_deepslate_stone': 22, 'sculks_of_arda:sculk_crystal_tiles_wall': 20, 'sculks_of_arda:sculk_crystal_bricks_slab': 16, 'sculks_of_arda:sculk_bone_tiles': 12, 'sculks_of_arda:sculk_crystal_bricks_stairs': 12, 'sculks_of_arda:sacred_obsidian_stone_slab': 12, 'sculks_of_arda:deepslate_bulb': 1, 'sculks_of_arda:shadow_hunter_spawner': 1, 'sculks_of_arda:powered_sculk_air': 1}
+   BE {"pos": [4, 1, 12], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [4, 1, 64], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [5, 1, 28], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [13, 1, 79], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [20, 1, 6], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [23, 1, 82], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [26, 1, 11], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [29, 1, 68], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [33, 1, 28], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [34, 1, 60], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [36, 1, 38], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [37, 1, 4], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [37, 1, 84], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [56, 1, 33], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [58, 1, 82], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [60, 1, 58], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [61, 1, 4], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [67, 1, 84], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [68, 1, 28], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [73, 1, 56], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [75, 1, 17], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [77, 1, 35], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [77, 1, 63], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [80, 1, 5], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [83, 1, 28], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [83, 1, 81], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [86, 1, 67], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [88, 1, 58], "block": "minecraft:sculk_sensor"}
+   BE {"pos": [47, 4, 47], "block": "minecraft:sculk_sensor"}
+== sculks_of_arda/data/sculks_of_arda/structures/wisa1.nbt size=[16, 22, 16] blocks=5632 entities={}
+   palette: {'sculks_of_arda:wisterya_leaves': 301, 'sculks_of_arda:wisterya_log': 100, 'sculks_of_arda:wisterya_wood': 81, 'sculks_of_arda:mossy_wistery_log': 30, 'sculks_of_arda:sculk_grass': 10}
+== sculks_of_arda/data/sculks_of_arda/structures/wisteryarock1.nbt size=[7, 5, 6] blocks=210 entities={}
+   palette: {'sculks_of_arda:wisterya_rock': 24, 'sculks_of_arda:wisterya_tiny_rock': 8, 'sculks_of_arda:wisterya_sculk_grass': 5, 'sculks_of_arda:wisterya_rock_slab': 5, 'sculks_of_arda:wisterya_roots': 1, 'sculks_of_arda:wisterya_bush': 1, 'sculks_of_arda:wisterya_flower': 1}
+== sculks_of_arda/data/sculks_of_arda/structures/wisteryarock2.nbt size=[8, 6, 8] blocks=384 entities={}
+   palette: {'sculks_of_arda:wisterya_rock': 205, 'sculks_of_arda:wisterya_bush': 5, 'sculks_of_arda:wisterya_flower': 3, 'sculks_of_arda:wisterya_roots': 2}
+== sculks_of_arda/data/sculks_of_arda/structures/yev1.nbt size=[8, 5, 6] blocks=240 entities={}
+   palette: {'sculks_of_arda:sculk_brick': 28, 'sculks_of_arda:sculkresinbricks': 9, 'sculks_of_arda:sculk_grass_path_block': 8, 'sculks_of_arda:sculk_light': 1, 'sculks_of_arda:sculk_planks_crafting_table': 1, 'sculks_of_arda:sculk_chest': 1}
+   BE {"pos": [1, 1, 3], "block": "sculks_of_arda:sculk_chest", "Items": [["sculks_of_arda:sculk_piece", 1], ["sculks_of_arda:warden_claws", 1], ["sculks_of_arda:sculk_resin_clump", 1], ["sculks_of_arda:warden_claws", 1], ["sculks_of_arda:sculk_sensor_part", 1], ["sculks_of_arda:sculk_piece", 1], ["sculks_of_arda:sculk_piece", 1], ["sculks_of_arda:rotten_creaking_shell", 1], ["sculks_of_arda:rotten_crea

@@ -1,0 +1,6 @@
+{
+  "pack": {
+    "pack_format": 15,
+    "description": "All the Sculk sample overrides (biome prevalence, spacing, exemption, disabled bonus, key inputs)"
+  }
+}

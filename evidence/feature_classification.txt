@@ -1,0 +1,184 @@
+C:am delta_feature | COEL
+C:amethistground block_column | COEL
+C:amethistsculk block_column | COEL
+C:amethistsculk_2 block_column | COEL
+C:ametyststone HM JAVA structure_feature | rarity_filter in_square heightmap:MOTION_BLOCKING height_range environment_scan
+C:amythist_tree tree | COEL
+C:bloodgore ORE[mc:andesite,mc:diorite,mc:granite,mc:stone=>bloodgore] | count in_square height_range
+C:bones block_column | COEL
+C:cio ORE[callfromthedepth_:deepstone=>deepcoalore] | count in_square height_range
+C:darkroots random_patch | count rarity_filter in_square height_range
+C:ddo ORE[callfromthedepth_:deepstone=>deepdiamondore] | count in_square height_range
+C:deep random_selector | COEL environment_scan
+C:deepcoalore ORE[#stone_ore_replaceables,callfromthedepth_:deepstone=>deepcoalore] | count in_square height_range
+C:deepdiamondore ORE[#stone_ore_replaceables,callfromthedepth_:deepstone=>deepdiamondore] | count in_square height_range
+C:deepflower random_patch | count in_square height_range
+C:deepgribspawn random_selector | COEL environment_scan
+C:deepironore ORE[#stone_ore_replaceables,callfromthedepth_:deepstone=>deepironore] | count in_square height_range
+C:deepmagmamushroom random_patch | count in_square height_range
+C:deltas delta_feature | COEL
+C:depthsforestgrass random_patch | count in_square height_range
+C:depthstoneemeraldore ORE[#stone_ore_replaceables,callfromthedepth_:deepstone=>depthstoneemeraldore] | count in_square height_range
+C:depthstonegoldore ORE[#stone_ore_replaceables,callfromthedepth_:deepstone=>depthstonegoldore] | count in_square height_range
+C:depthstonelapisore ORE[#stone_ore_replaceables,callfromthedepth_:deepstone=>depthstonelapisore] | count in_square height_range
+C:dio ORE[callfromthedepth_:deepstone=>deepironore] | count in_square height_range
+C:fvines block_column | COEL
+C:g_1 netherrack_replace_blobs | rarity_filter in_square height_range environment_scan
+C:geizer HM random_selector | rarity_filter in_square heightmap:MOTION_BLOCKING height_range environment_scan
+C:geo_1 HM JAVA structure_feature | rarity_filter in_square heightmap:MOTION_BLOCKING block_predicate_filter height_range
+C:geo_2 HM JAVA structure_feature | rarity_filter in_square heightmap:MOTION_BLOCKING height_range
+C:heatedsculkspawn netherrack_replace_blobs | count in_square height_range
+C:heatedsculkspawn_2 netherrack_replace_blobs | count in_square height_range
+C:heatedshrooms random_patch | count in_square height_range
+C:heatedstonecoalore ORE[#stone_ore_replaceables,callfromthedepth_:deepstone,callfromthedepth_:heatedstone=>heatedstonecoalore] | count in_square height_range
+C:heatedstonegoldore ORE[#stone_ore_replaceables,callfromthedepth_:deepstone,callfromthedepth_:heatedstone=>heatedstonegoldore] | count in_square height_range
+C:heatedstoneironore ORE[#stone_ore_replaceables,callfromthedepth_:deepstone,callfromthedepth_:heatedstone=>heatedstoneironore] | count in_square height_range
+C:immemorial_debris ORE[callfromthedepth_:bloodgore,callfromthedepth_:deepstone,callfromthedepth_:depth_sculk_magma,callfromthedepth_:heatedstone,callfromthedepth_:rotteddepthstone,callfromthedepth_:swampblock,mc:sculk=>immemorial_debris] | count in_square height_range
+C:j_umpblockup block_column | COEL
+C:jawsapple ORE[callfromthedepth_:orangemushroom,mc:andesite,mc:diorite,mc:granite,mc:stone=>jawsapple] | count in_square height_range
+C:lightflower random_patch | count in_square height_range
+C:lostsoulsandgeode ORE[callfromthedepth_:deepstone=>lostsoulssand] | count in_square height_range
+C:lostsoulssand ORE[mc:sculk=>lostsoulssand] | count in_square height_range
+C:lssdg ORE[callfromthedepth_:deepgrass=>lostsoulssand] | count in_square height_range
+C:lushsilentvines random_patch | count rarity_filter in_square height_range
+C:magmastone HM JAVA structure_feature | rarity_filter in_square heightmap:MOTION_BLOCKING height_range environment_scan
+C:marblespawn ORE[callfromthedepth_:deepstone=>marble_ore] | count in_square height_range
+C:mss simple_block | in_square count height_range environment_scan
+C:nest block_column | COEL random_offset
+C:poisonswamp delta_feature | COEL
+C:retrr HM block_column | COEL heightmap:MOTION_BLOCKING
+C:rotblockjump block_column | COEL
+C:rotjaws ORE[=>] | count in_square height_range
+C:rottenbones block_column | COEL
+C:rottencameli random_patch | count in_square height_range
+C:rottensculkspawn netherrack_replace_blobs | count in_square height_range
+C:rottenstonespawn netherrack_replace_blobs | count in_square height_range
+C:rottentacles random_patch | count in_square height_range
+C:rotwat HM JAVA structure_feature | rarity_filter in_square heightmap:MOTION_BLOCKING height_range
+C:rty random_patch | count in_square height_range
+C:ruins_1 HM JAVA structure_feature | rarity_filter in_square heightmap:MOTION_BLOCKING height_range environment_scan environment_scan environment_scan
+C:sculkgeode netherrack_replace_blobs | count in_square height_range
+C:soulrose random_patch | count in_square height_range
+C:soulsandspawn netherrack_replace_blobs | count in_square height_range
+C:soultree ORE[callfromthedepth_:lostsoulssand=>soultree] | count in_square height_range
+C:soultreegen JAVA structure_feature | COEL environment_scan
+C:strongsculkswamp_1 lake | rarity_filter in_square height_range environment_scan
+C:swamp lake | rarity_filter in_square height_range environment_scan
+C:swampblock ORE[mc:sculk=>swampblock] | count in_square height_range
+C:swampgrass random_patch | count in_square height_range
+C:swampsculkspawn netherrack_replace_blobs | count in_square height_range
+C:swampstrong HM lake | rarity_filter in_square heightmap:OCEAN_FLOOR
+C:sws delta_feature | COEL
+C:swsw HM block_column | COEL in_square heightmap:MOTION_BLOCKING
+C:ter HM JAVA structure_feature | rarity_filter in_square heightmap:MOTION_BLOCKING block_predicate_filter height_range
+C:water HM JAVA structure_feature | rarity_filter in_square heightmap:MOTION_BLOCKING height_range
+D:blooming_moss ORE[deeperdarker:blooming_sculk_stone,deeperdarker:sculk_grime=>blooming_moss_block] | count in_square height_range
+D:blooming_plant JAVA blooming_stem | COEL block_predicate_filter
+D:blooming_pool JAVA pool | COEL block_predicate_filter
+D:blooming_sculk_vegetation vegetation_patch | count in_square height_range
+D:blooming_water_edge waterlogged_vegetation_patch | count in_square height_range environment_scan random_offset
+D:echo_soil ORE[deeperdarker:sculk_grime=>echo_soil] | count in_square height_range
+D:echo_tree tree | COEL block_predicate_filter
+D:gloomslate_coal ORE[#deeperdarker:sculk_stone_replaceables,deeperdarker:gloomslate=>gloomslate_coal_ore,sculk_stone_coal_ore] | count in_square height_range
+D:gloomslate_column JAVA gloomslate_column | count in_square height_range
+D:gloomslate_copper ORE[#deeperdarker:sculk_stone_replaceables,deeperdarker:gloomslate=>gloomslate_copper_ore,sculk_stone_copper_ore] | count in_square height_range
+D:gloomslate_diamond ORE[#deeperdarker:sculk_stone_replaceables,deeperdarker:gloomslate=>gloomslate_diamond_ore,sculk_stone_diamond_ore] | count in_square height_range
+D:gloomslate_emerald ORE[#deeperdarker:sculk_stone_replaceables,deeperdarker:gloomslate=>gloomslate_emerald_ore,sculk_stone_emerald_ore] | count in_square height_range
+D:gloomslate_gold ORE[#deeperdarker:sculk_stone_replaceables,deeperdarker:gloomslate=>gloomslate_gold_ore,sculk_stone_gold_ore] | count in_square height_range
+D:gloomslate_iron ORE[#deeperdarker:sculk_stone_replaceables,deeperdarker:gloomslate=>gloomslate_iron_ore,sculk_stone_iron_ore] | count in_square height_range
+D:gloomslate_lapis ORE[#deeperdarker:sculk_stone_replaceables,deeperdarker:gloomslate=>gloomslate_lapis_ore,sculk_stone_lapis_ore] | count in_square height_range
+D:gloomslate_redstone ORE[#deeperdarker:sculk_stone_replaceables,deeperdarker:gloomslate=>gloomslate_redstone_ore,sculk_stone_redstone_ore] | count in_square height_range
+D:gloomy_sculk ORE[deeperdarker:sculk_grime=>gloomy_sculk] | count in_square height_range
+D:gloomy_sculk_vegetation vegetation_patch | count in_square height_range
+D:glowing_roots JAVA glowing_roots | count in_square height_range
+D:glowing_vines JAVA vine | count in_square height_range
+D:glowing_vines_short JAVA vine | count in_square height_range
+D:ice_lily random_patch | count in_square height_range
+D:infested_sculk ORE[#deeperdarker:sculk_stone_replaceables=>infested_sculk] | count in_square height_range
+D:magma ORE[deeperdarker:sculk_grime=>magma_block] | count in_square height_range
+D:sculk_coal ORE[#deeperdarker:sculk_stone_replaceables,deeperdarker:gloomslate=>gloomslate_coal_ore,sculk_stone_coal_ore] | count in_square height_range
+D:sculk_copper ORE[#deeperdarker:sculk_stone_replaceables,deeperdarker:gloomslate=>gloomslate_copper_ore,sculk_stone_copper_ore] | count in_square height_range
+D:sculk_decoration vegetation_patch | count in_square height_range
+D:sculk_diamond ORE[#deeperdarker:sculk_stone_replaceables,deeperdarker:gloomslate=>gloomslate_diamond_ore,sculk_stone_diamond_ore] | count in_square height_range
+D:sculk_emerald ORE[#deeperdarker:sculk_stone_replaceables,deeperdarker:gloomslate=>gloomslate_emerald_ore,sculk_stone_emerald_ore] | count in_square height_range
+D:sculk_gleam JAVA sculk_gleam_blob | count in_square height_range
+D:sculk_gleam_forest JAVA sculk_gleam_blob | count in_square height_range
+D:sculk_gold ORE[#deeperdarker:sculk_stone_replaceables,deeperdarker:gloomslate=>gloomslate_gold_ore,sculk_stone_gold_ore] | count in_square height_range
+D:sculk_iron ORE[#deeperdarker:sculk_stone_replaceables,deeperdarker:gloomslate=>gloomslate_iron_ore,sculk_stone_iron_ore] | count in_square height_range
+D:sculk_jaw ORE[#deeperdarker:sculk_stone_replaceables=>sculk_jaw] | count in_square height_range
+D:sculk_lapis ORE[#deeperdarker:sculk_stone_replaceables,deeperdarker:gloomslate=>gloomslate_lapis_ore,sculk_stone_lapis_ore] | count in_square height_range
+D:sculk_redstone ORE[#deeperdarker:sculk_stone_replaceables,deeperdarker:gloomslate=>gloomslate_redstone_ore,sculk_stone_redstone_ore] | count in_square height_range
+D:sculk_stone_column JAVA sculk_stone_column | count in_square height_range
+D:sculk_tendrils JAVA sculk_tendrils | count in_square height_range
+D:sculk_vines JAVA vine | count in_square height_range
+D:sculk_vines_caverns JAVA vine | count in_square height_range
+D:soul_sand ORE[deeperdarker:sculk_grime=>soul_sand] | count in_square height_range
+D:soul_soil ORE[deeperdarker:sculk_grime=>soul_soil] | count in_square height_range
+D:surface_gloomslate vegetation_patch | count in_square height_range
+D:surface_sculk_stone vegetation_patch | count in_square height_range
+A:ancient_creaking_flower random_patch | count in_square height_range
+A:ancient_creaking_grass random_patch | count in_square height_range
+A:ancient_flower random_patch | count in_square height_range
+A:ancient_granite ORE[mc:deepslate=>ancient_granite] | count in_square height_range
+A:ancient_granite_wall ORE[=>] | count in_square height_range
+A:ancient_magma ORE[sculks_of_arda:deep_granulite_stone=>ancient_magma] | count in_square height_range
+A:ancient_stone ORE[mc:deepslate=>ancient_stone] | count in_square height_range
+A:ancient_world_fire random_patch | count in_square height_range
+A:black_birch_forest_tree HM tree | count in_square surface_water_depth_filter heightmap:OCEAN_FLOOR block_predicate_filter
+A:black_birch_tall_grass HM random_patch | count rarity_filter in_square heightmap:WORLD_SURFACE_WG
+A:deep_flower random_patch | count in_square height_range
+A:deep_granulite_amethys_ore ORE[sculks_of_arda:deep_granulite_stone=>deep_granulite_amethys_ore] | count in_square height_range
+A:deep_granulite_ancient_debris_ore ORE[sculks_of_arda:deep_granulite_stone=>deep_granulite_ancient_debris_ore] | count in_square height_range
+A:deep_granulite_diamond_ore ORE[sculks_of_arda:deep_granulite_stone=>deep_granulite_diamond_ore] | count in_square height_range
+A:deep_granulite_emerald_ore ORE[sculks_of_arda:deep_granulite_stone=>deep_granulite_emerald_ore] | count in_square height_range
+A:deep_granulite_gold_ore ORE[sculks_of_arda:deep_granulite_stone=>deep_granulite_gold_ore] | count in_square height_range
+A:deep_granulite_sculkerite_ore ORE[sculks_of_arda:deep_granulite_stone=>deep_granulite_sculkerite_ore] | count in_square height_range
+A:deep_granulite_stone ORE[mc:deepslate,mc:deepslate_coal_ore,mc:deepslate_copper_ore,mc:deepslate_diamond_ore,mc:deepslate_emerald_ore,mc:deepslate_gold_ore,mc:deepslate_iron_ore,mc:deepslate_lapis_ore,mc:deepslate_redstone_ore,sculks_of_arda:ancient_granite,sculks_of_arda:ancient_stone,sculks_of_arda:resin_ancient_granite,sculks_of_arda:sacred_obsidian_ore,sculks_of_arda:wisterya_rock=>deep_granulite_stone] | count in_square height_range
+A:deep_grass random_patch | count in_square height_range
+A:deep_mushroom random_patch | count in_square height_range
+A:deep_roots random_patch | count in_square height_range
+A:diamond_geode_deepgranulite geode | rarity_filter in_square height_range
+A:faded_antique_grass random_patch | count in_square height_range
+A:faded_antique_short_grass random_patch | count in_square height_range
+A:flowering_sculk_grass_block ORE[sculks_of_arda:sculk_grass_block=>flowering_sculk_grass_block] | count in_square height_range
+A:mushroom_sculk_forest_tree HM tree | count in_square surface_water_depth_filter heightmap:OCEAN_FLOOR block_predicate_filter
+A:obsidian_thorn random_patch | count in_square height_range
+A:radioactive_balsa_forest_tree HM tree | count in_square surface_water_depth_filter heightmap:OCEAN_FLOOR block_predicate_filter
+A:radioactive_bush random_patch | count in_square height_range
+A:radioactive_grass random_patch | count in_square height_range
+A:radioactive_mushroom random_patch | count in_square height_range
+A:radioactive_sculk_spawn_p HM random_patch | in_square heightmap:MOTION_BLOCKING
+A:resin_ancient_granite ORE[sculks_of_arda:ancient_granite=>resin_ancient_granite] | count in_square height_range
+A:sacred_obsidian_ore ORE[mc:deepslate=>sacred_obsidian_ore] | count in_square height_range
+A:sculk_crystal_cluster random_patch | count in_square height_range
+A:sculk_deserts_tree HM tree | count in_square surface_water_depth_filter heightmap:OCEAN_FLOOR block_predicate_filter
+A:sculk_eye_block ORE[mc:sculk=>sculk_eye_block] | count in_square height_range
+A:sculk_flower random_patch | count in_square height_range
+A:sculk_fungus random_patch | count in_square height_range
+A:sculk_grass random_patch | count in_square height_range
+A:sculk_light ORE[mc:deepslate=>sculk_light] | count in_square height_range
+A:sculk_plains_tree HM tree | count in_square surface_water_depth_filter heightmap:OCEAN_FLOOR block_predicate_filter
+A:sculk_resin_black_birch_log ORE[sculks_of_arda:black_birch_log=>sculk_resin_black_birch_log] | count in_square height_range
+A:sculk_roots random_patch | count in_square height_range
+A:sculk_spawn_p HM random_patch | count in_square heightmap:MOTION_BLOCKING
+A:sculk_sprouts random_patch | count in_square height_range
+A:sculk_vines HM random_patch | count rarity_filter in_square heightmap:WORLD_SURFACE_WG
+A:sculk_woods_tree HM tree | count in_square surface_water_depth_filter heightmap:OCEAN_FLOOR block_predicate_filter
+A:sculk_world_feature_1 HM random_patch | rarity_filter in_square heightmap:MOTION_BLOCKING
+A:soul_flower random_patch | count in_square height_range
+A:soul_grass random_patch | count in_square height_range
+A:soul_sculk_plains_tree HM tree | count in_square surface_water_depth_filter heightmap:OCEAN_FLOOR block_predicate_filter
+A:soul_sculk_spawn_p HM random_patch | in_square heightmap:MOTION_BLOCKING
+A:tall_sculk_grass HM random_patch | count rarity_filter in_square heightmap:WORLD_SURFACE_WG
+A:tall_sculk_mushroom HM random_patch | count rarity_filter in_square heightmap:WORLD_SURFACE_WG
+A:tall_sculk_plant random_patch | in_square height_range
+A:wilted_ancient_tree_plant random_patch | count in_square height_range
+A:wisterya_bush random_patch | count in_square height_range
+A:wisterya_flower random_patch | count in_square height_range
+A:wisterya_forest_tree HM tree | count in_square surface_water_depth_filter heightmap:OCEAN_FLOOR block_predicate_filter
+A:wisterya_rock ORE[mc:deepslate=>wisterya_rock] | count in_square height_range
+A:wisterya_roots random_patch | count in_square height_range
+A:wisterya_rose random_patch | count in_square height_range
+A:wisterya_tall_grass HM random_patch | count rarity_filter in_square heightmap:WORLD_SURFACE_WG
+A:wisterya_wart random_patch | count in_square height_range
+A:withered_ancient_shrub random_patch | count in_square height_range

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "allthesculk:item/unforged_sorrow_key"
+  }
+}

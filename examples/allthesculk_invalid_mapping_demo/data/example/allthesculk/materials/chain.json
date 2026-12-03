@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "family": "chain",
+  "canonical": "callfromthedepth_:deepdiamondore",
+  "sources": [
+    "deeperdarker:sculk_stone_diamond_ore"
+  ],
+  "treatment": "maps a canonical output again"
+}

@@ -1,0 +1,115 @@
+deeperdarker:ambient.otherside.additions	cat=-	dur=7.4	deeperdarker:ambience/otherside/otherside1=7.4; deeperdarker:ambience/otherside/otherside2=7.4; deeperdarker:ambience/otherside/otherside3=7.4
+deeperdarker:ambient.portal.groan	cat=-	dur=5.3	deeperdarker:ambience/portal/groan1=5.3; deeperdarker:ambience/portal/groan2=1.7; deeperdarker:ambience/portal/groan3=1.8; deeperdarker:ambience/portal/groan4=1.8
+deeperdarker:block.sculk_stone.break	cat=-	dur=1.9	deeperdarker:block/sculk_stone/break1=1.9; deeperdarker:block/sculk_stone/break2=1.3; deeperdarker:block/sculk_stone/break3=1.2; deeperdarker:block/sculk_stone/break4=1.5; deeperdarker:block/sculk_stone/break5=1.3; deeperdarker:block/sculk_stone/break6=1.7; deeperdarker:block/sculk_stone/break7=1.7
+deeperdarker:block.sculk_stone.fall	cat=-	dur=1.4	deeperdarker:block/sculk_stone/step1=1.4; deeperdarker:block/sculk_stone/step2=1.1; deeperdarker:block/sculk_stone/step3=0.9; deeperdarker:block/sculk_stone/step4=1.2; deeperdarker:block/sculk_stone/step5=1.3; deeperdarker:block/sculk_stone/step6=0.9
+deeperdarker:block.sculk_stone.hit	cat=-	dur=1.4	deeperdarker:block/sculk_stone/step1=1.4; deeperdarker:block/sculk_stone/step2=1.1; deeperdarker:block/sculk_stone/step3=0.9; deeperdarker:block/sculk_stone/step4=1.2; deeperdarker:block/sculk_stone/step5=1.3; deeperdarker:block/sculk_stone/step6=0.9
+deeperdarker:block.sculk_stone.place	cat=-	dur=1.5	deeperdarker:block/sculk_stone/place1=1.3; deeperdarker:block/sculk_stone/place2=1.2; deeperdarker:block/sculk_stone/place3=1.3; deeperdarker:block/sculk_stone/place4=1.2; deeperdarker:block/sculk_stone/place5=1.5
+deeperdarker:block.sculk_stone.step	cat=-	dur=1.4	deeperdarker:block/sculk_stone/step1=1.4; deeperdarker:block/sculk_stone/step2=1.1; deeperdarker:block/sculk_stone/step3=0.9; deeperdarker:block/sculk_stone/step4=1.2; deeperdarker:block/sculk_stone/step5=1.3; deeperdarker:block/sculk_stone/step6=0.9
+deeperdarker:block.vase.break	cat=-	dur=1.4	deeperdarker:block/vase/break1=1.1; deeperdarker:block/vase/break2=0.9; deeperdarker:block/vase/break3=0.8; deeperdarker:block/vase/break4=0.7; deeperdarker:block/vase/break5=1.4
+deeperdarker:block.vase.fall	cat=-	dur=0.6	deeperdarker:block/vase/step1=0.6; deeperdarker:block/vase/step2=0.6; deeperdarker:block/vase/step3=0.5
+deeperdarker:block.vase.hit	cat=-	dur=0.6	deeperdarker:block/vase/step1=0.6; deeperdarker:block/vase/step2=0.6; deeperdarker:block/vase/step3=0.5
+deeperdarker:block.vase.place	cat=-	dur=1.2	deeperdarker:block/vase/place1=0.5; deeperdarker:block/vase/place2=1.2; deeperdarker:block/vase/place3=1.1; deeperdarker:block/vase/place4=0.8
+deeperdarker:block.vase.step	cat=-	dur=0.6	deeperdarker:block/vase/step1=0.6; deeperdarker:block/vase/step2=0.6; deeperdarker:block/vase/step3=0.5
+deeperdarker:entity.angler_fish.death	cat=-	dur=0	entity/fish/hurt1=MISSING; entity/fish/hurt2=MISSING; entity/fish/hurt3=MISSING; entity/fish/hurt4=MISSING
+deeperdarker:entity.angler_fish.flop	cat=-	dur=0	entity/fish/flop1=MISSING; entity/fish/flop2=MISSING; entity/fish/flop3=MISSING; entity/fish/flop4=MISSING
+deeperdarker:entity.angler_fish.hurt	cat=-	dur=0	entity/fish/hurt1=MISSING; entity/fish/hurt2=MISSING; entity/fish/hurt3=MISSING; entity/fish/hurt4=MISSING
+deeperdarker:entity.leech.hurt	cat=-	dur=0.5	deeperdarker:entity/sculk_leech/hurt1=0.5; deeperdarker:entity/sculk_leech/hurt2=0.5; deeperdarker:entity/sculk_leech/hurt3=0.5
+deeperdarker:entity.shattered.ambient	cat=-	dur=1.6	deeperdarker:entity/shattered/ambient1=1.6; deeperdarker:entity/shattered/ambient2=1.6; deeperdarker:entity/shattered/ambient3=1.4
+deeperdarker:entity.shattered.death	cat=-	dur=2.1	deeperdarker:entity/shattered/death=2.1
+deeperdarker:entity.shattered.hurt	cat=-	dur=1.2	deeperdarker:entity/shattered/hurt1=1.2; deeperdarker:entity/shattered/hurt2=0.9; deeperdarker:entity/shattered/hurt3=0.7
+deeperdarker:entity.shattered.notice	cat=-	dur=0	mob/warden/tendril_clicks_1=MISSING; mob/warden/tendril_clicks_2=MISSING; mob/warden/tendril_clicks_3=MISSING; mob/warden/tendril_clicks_4=MISSING; mob/warden/tendril_clicks_5=MISSING; mob/warden/tendril_clicks_6=MISSING
+deeperdarker:entity.shriek_worm.ambient	cat=-	dur=2.3	deeperdarker:entity/shriek_worm/ambient1=2.1; deeperdarker:entity/shriek_worm/ambient2=1.8; deeperdarker:entity/shriek_worm/ambient3=2.3
+deeperdarker:entity.shriek_worm.death	cat=-	dur=2.8	deeperdarker:entity/shriek_worm/death=2.8
+deeperdarker:entity.shriek_worm.hurt	cat=-	dur=1.4	deeperdarker:entity/shriek_worm/hurt1=1.2; deeperdarker:entity/shriek_worm/hurt2=1.2; deeperdarker:entity/shriek_worm/hurt3=1.4
+deeperdarker:entity.snapper.ambient	cat=-	dur=2.0	deeperdarker:entity/sculk_snapper/ambient=2.0
+deeperdarker:entity.snapper.bite	cat=-	dur=0.4	deeperdarker:entity/sculk_snapper/bite=0.4
+deeperdarker:entity.snapper.hurt	cat=-	dur=0.2	deeperdarker:entity/sculk_snapper/hurt=0.2
+deeperdarker:entity.snapper.sniff	cat=-	dur=0.7	deeperdarker:entity/sculk_snapper/sniff=0.7
+deeperdarker:entity.stalker.ambient	cat=-	dur=3.2	deeperdarker:entity/stalker/ambient1=3.2; deeperdarker:entity/stalker/ambient2=3.2; deeperdarker:entity/stalker/ambient3=2.8
+deeperdarker:entity.stalker.death	cat=-	dur=5.5	deeperdarker:entity/stalker/death=5.5
+deeperdarker:entity.stalker.hurt	cat=-	dur=1.4	deeperdarker:entity/stalker/hurt1=1.4; deeperdarker:entity/stalker/hurt2=1.4; deeperdarker:entity/stalker/hurt3=1.4; deeperdarker:entity/stalker/hurt4=1.4
+deeperdarker:entity.stalker.notice	cat=-	dur=0	mob/warden/tendril_clicks_1=MISSING; mob/warden/tendril_clicks_2=MISSING; mob/warden/tendril_clicks_3=MISSING; mob/warden/tendril_clicks_4=MISSING; mob/warden/tendril_clicks_5=MISSING; mob/warden/tendril_clicks_6=MISSING
+deeperdarker:item.transmitter.error	cat=-	dur=0.7	deeperdarker:item/transmitter/error=0.7
+deeperdarker:item.transmitter.link	cat=-	dur=0.7	deeperdarker:item/transmitter/link=0.7
+deeperdarker:item.transmitter.open	cat=-	dur=1.2	deeperdarker:item/transmitter/open=1.2
+deeperdarker:item.transmitter.unlink	cat=-	dur=0.7	deeperdarker:item/transmitter/unlink=0.7
+deeperdarker:music.otherside.deeplands	cat=-	dur=142.2	deeperdarker:ambience/otherside/deeplands=142.2
+deeperdarker:music.otherside.echoing_forest	cat=-	dur=208.7	deeperdarker:ambience/otherside/echoing_forest=208.7
+deeperdarker:music.otherside.overcast_columns	cat=-	dur=272.0	deeperdarker:ambience/otherside/overcast_columns=272.0
+callfromthedepth_:bstestsound	cat=-	dur=0	callfromthedepth_:neizvesten_-_dark_souls_3_soundtrack_-_soul_of_cinder_69847183=MISSING
+callfromthedepth_:stomp_roar	cat=-	dur=32.2	callfromthedepth_:roar2=32.2
+callfromthedepth_:agony_soul_stomp	cat=-	dur=6.2	callfromthedepth_:stomp=6.2
+callfromthedepth_:agony_soul_summon_roar	cat=-	dur=16.0	callfromthedepth_:ryk3=16.0
+callfromthedepth_:agony_soul_attack	cat=-	dur=15.6	callfromthedepth_:punch=15.6
+callfromthedepth_:roar_of_agony	cat=-	dur=18.7	callfromthedepth_:spawnroar=18.7
+callfromthedepth_:screamer_attack	cat=-	dur=9.1	callfromthedepth_:scream=9.1
+callfromthedepth_:rn6_lostharmony	cat=-	dur=102.7	callfromthedepth_:lostsouls_disk(stream)=102.7
+callfromthedepth_:lost_harmony	cat=-	dur=107.9	callfromthedepth_:lost_harmony(stream)=107.9
+callfromthedepth_:cs_stomp1	cat=-	dur=6.2	callfromthedepth_:stomp=6.2
+callfromthedepth_:cs_slash1	cat=-	dur=5.7	callfromthedepth_:vzmakh1=5.7
+callfromthedepth_:cs_slash2	cat=-	dur=5.7	callfromthedepth_:vzmakh2=5.7
+callfromthedepth_:cs_kick1	cat=-	dur=5.7	callfromthedepth_:udar_ob_ziemliu_1=5.7
+callfromthedepth_:cs_kick2	cat=-	dur=6.2	callfromthedepth_:udar_ob_ziemliu_2=6.2
+callfromthedepth_:cs_roar	cat=-	dur=35.7	callfromthedepth_:corrupted_stalker_roar=35.7
+callfromthedepth_:cs_kick	cat=-	dur=5.7	callfromthedepth_:udar_ob_ziemliu_1=5.7
+callfromthedepth_:cs_ambient	cat=-	dur=6.8	callfromthedepth_:life_fx=6.8
+callfromthedepth_:cs_hurt	cat=-	dur=44.3	callfromthedepth_:stalker_hurt=44.3
+callfromthedepth_:c_ambient	cat=-	dur=6.8	callfromthedepth_:life_fx=6.8
+callfromthedepth_:spawnfx_ambient	cat=-	dur=7.5	callfromthedepth_:spawnfx_ambient=7.5
+callfromthedepth_:spawnfx_click	cat=-	dur=7.3	callfromthedepth_:spawnfx_click=7.3
+callfromthedepth_:spawnfx_dig	cat=-	dur=11.0	callfromthedepth_:spawnfx_dig=11.0
+callfromthedepth_:spawnfx_hurt	cat=-	dur=8.2	callfromthedepth_:spawnfx_hurt=8.2
+callfromthedepth_:spawnfx_jaw	cat=-	dur=9.6	callfromthedepth_:spawnfx_jaw=9.6
+callfromthedepth_:spawnfx_kick1	cat=-	dur=10.3	callfromthedepth_:spawnfx_kick1=10.3
+callfromthedepth_:spawnfx_kick2	cat=-	dur=10.1	callfromthedepth_:spawnfx_kick2=10.1
+callfromthedepth_:spawnfx_roar	cat=-	dur=29.2	callfromthedepth_:spawnfx_roar=29.2
+callfromthedepth_:spawnfx_stomp1	cat=-	dur=9.9	callfromthedepth_:spawnfx_stomp1=9.9
+callfromthedepth_:spawnfx_stomp2	cat=-	dur=10.1	callfromthedepth_:spawnfx_stomp2=10.1
+callfromthedepth_:spawnfx_stomp3	cat=-	dur=10.2	callfromthedepth_:spawnfx_stomp3=10.2
+callfromthedepth_:spawnfx_stomp4	cat=-	dur=10.0	callfromthedepth_:spawnfx_stomp4=10.0
+callfromthedepth_:spawnfx_summon	cat=-	dur=10.2	callfromthedepth_:spawnfx_summon=10.2
+callfromthedepth_:spawnfx_kick3	cat=-	dur=9.3	callfromthedepth_:spawnfx_kick3=9.3
+callfromthedepth_:spawnfx_kick4	cat=-	dur=9.5	callfromthedepth_:spawnfx_kick4=9.5
+callfromthedepth_:spawnfx_angry1	cat=-	dur=10.9	callfromthedepth_:spawnfx_angry=10.9
+callfromthedepth_:spawnfx_angry2	cat=-	dur=10.9	callfromthedepth_:spawnfx_angry2=10.9
+callfromthedepth_:spawnfx_charge	cat=-	dur=9.4	callfromthedepth_:spawnfx_charge1=9.4
+callfromthedepth_:spawnfx_angry3	cat=-	dur=8.2	callfromthedepth_:spawnfx_angry3=8.2
+callfromthedepth_:pills	cat=-	dur=1.2	callfromthedepth_:pills=1.2
+callfromthedepth_:depths_portal_on	cat=-	dur=11.3	callfromthedepth_:depths_portal_on=11.3
+callfromthedepth_:marble_death	cat=-	dur=9.6	callfromthedepth_:marble_death=9.6
+callfromthedepth_:marble_ambient	cat=-	dur=9.5	callfromthedepth_:marble_idle=9.5
+callfromthedepth_:marble_hurt	cat=-	dur=7.8	callfromthedepth_:marble_hurt=7.8
+callfromthedepth_:dark_rot_ambient	cat=-	dur=544.0	callfromthedepth_:dark_rot_ambient=544.0
+callfromthedepth_:darkest_silence_ambient	cat=-	dur=544.0	callfromthedepth_:darkest_silence_ambient=544.0
+callfromthedepth_:dark_depth_ambient	cat=-	dur=544.0	callfromthedepth_:dark_depth_ambient=544.0
+callfromthedepth_:darkest_magma_ambient	cat=-	dur=544.0	callfromthedepth_:darkest_magma_ambient=544.0
+callfromthedepth_:dark_spawn_revelations	cat=-	dur=396.0	callfromthedepth_:spawn_revelations(stream)=396.0
+callfromthedepth_:forgotten_chants	cat=-	dur=207.6	callfromthedepth_:forgotten_chants(stream)=207.6
+callfromthedepth_:sbm1	cat=-	dur=417.6	callfromthedepth_:sbm1(stream)=417.6
+callfromthedepth_:sbm2	cat=-	dur=332.4	callfromthedepth_:sbm2(stream)=332.4
+callfromthedepth_:marble_knight_boss_music	cat=-	dur=255.7	callfromthedepth_:mkbm(stream)=255.7
+callfromthedepth_:agony_flames	cat=-	dur=4.8	callfromthedepth_:flames=4.8
+callfromthedepth_:agony_large_roar	cat=-	dur=10.3	callfromthedepth_:agony_large_roar=10.3
+callfromthedepth_:screamer_ambient	cat=-	dur=4.7	callfromthedepth_:screamer_ambient=4.7
+callfromthedepth_:screamer_death	cat=-	dur=6.1	callfromthedepth_:screamer_death=6.1
+callfromthedepth_:screamer_hurt	cat=-	dur=3.3	callfromthedepth_:screamer_hurt=3.3
+callfromthedepth_:screamer_scream	cat=-	dur=7.2	callfromthedepth_:screamer_scream=7.2
+callfromthedepth_:seeker_ambient	cat=-	dur=5.7	callfromthedepth_:seeker_ambient=5.7
+callfromthedepth_:seeker_death	cat=-	dur=3.9	callfromthedepth_:seeker_death=3.9
+callfromthedepth_:seeker_hurt	cat=-	dur=2.6	callfromthedepth_:seeker_hurt=2.6
+callfromthedepth_:seeker_scream	cat=-	dur=4.3	callfromthedepth_:seeker_scream=4.3
+callfromthedepth_:mushroom_idle	cat=-	dur=3.1	callfromthedepth_:mushroom_idle=3.1
+callfromthedepth_:mushroom_hurt	cat=-	dur=3.1	callfromthedepth_:mushroom_hurt=3.1
+callfromthedepth_:mushroom_death	cat=-	dur=3.2	callfromthedepth_:mushroom_death=3.2
+callfromthedepth_:rothunter_ambient	cat=-	dur=3.7	callfromthedepth_:rothunter_ambient=3.7
+callfromthedepth_:rothunter_death	cat=-	dur=3.0	callfromthedepth_:rothunter_death=3.0
+callfromthedepth_:rothunter_hurt	cat=-	dur=2.5	callfromthedepth_:rothunter_hurt=2.5
+callfromthedepth_:devouer_ambient	cat=-	dur=3.6	callfromthedepth_:devouer_ambient=3.6
+callfromthedepth_:devouer_death	cat=-	dur=3.6	callfromthedepth_:devouer_death=3.6
+callfromthedepth_:devouer_hurt	cat=-	dur=2.9	callfromthedepth_:devouer_hurt=2.9
+callfromthedepth_:agony_soul_ambient	cat=-	dur=10.7	callfromthedepth_:agony_soul_ambient=10.7
+callfromthedepth_:agony_soul_hurt	cat=-	dur=3.3	callfromthedepth_:agony_soul_hurt=3.3
+callfromthedepth_:memory	cat=-	dur=100.1	callfromthedepth_:memory(stream)=100.1
+callfromthedepth_:hymn_for_the_lost_souls	cat=-	dur=270.0	callfromthedepth_:hymn_for_the_lost_souls(stream)=270.0
+callfromthedepth_:agony_soul_boss_music_2	cat=-	dur=272.3	callfromthedepth_:agony_soul_music_2(stream)=272.3
+callfromthedepth_:ctf8l2n11s	cat=-	dur=66.5	callfromthedepth_:ctf8l2n11s(stream)=66.5

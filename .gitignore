@@ -1,0 +1,15 @@
+build/
+.gradle/
+run/
+run-*/
+out/
+*.iml
+.idea/
+# Upstream archives and their extracted/decompiled forms are local evidence only; never committed or shipped.
+upstream/
+.extract/
+.decompiled/
+.cache/
+evidence/**/reports/
+__pycache__/
+*.pyc

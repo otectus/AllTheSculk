@@ -1,0 +1,69 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "minecraft:spawner",
+      "required": false
+    },
+    {
+      "id": "minecraft:chest",
+      "required": false
+    },
+    {
+      "id": "minecraft:trapped_chest",
+      "required": false
+    },
+    {
+      "id": "minecraft:barrel",
+      "required": false
+    },
+    {
+      "id": "minecraft:reinforced_deepslate",
+      "required": false
+    },
+    {
+      "id": "sculks_of_arda:sculk_golem_spawner",
+      "required": false
+    },
+    {
+      "id": "sculks_of_arda:shadow_hunter_spawner",
+      "required": false
+    },
+    {
+      "id": "sculks_of_arda:radioactive_warden_spawner",
+      "required": false
+    },
+    {
+      "id": "sculks_of_arda:sculk_mob_spawner",
+      "required": false
+    },
+    {
+      "id": "sculks_of_arda:sculk_chest",
+      "required": false
+    },
+    {
+      "id": "callfromthedepth_:stone_of_sacrificial",
+      "required": false
+    },
+    {
+      "id": "callfromthedepth_:corruptedstone",
+      "required": false
+    },
+    {
+      "id": "callfromthedepth_:darkstone",
+      "required": false
+    },
+    {
+      "id": "allthesculk:dormant_golem_core",
+      "required": false
+    },
+    {
+      "id": "allthesculk:dormant_shadow_core",
+      "required": false
+    },
+    {
+      "id": "allthesculk:dormant_radioactive_core",
+      "required": false
+    }
+  ]
+}

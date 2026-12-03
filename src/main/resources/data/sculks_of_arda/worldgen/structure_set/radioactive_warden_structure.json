@@ -1,0 +1,18 @@
+{
+  "structures": [
+    {
+      "structure": "sculks_of_arda:radioactive_warden_structure",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 36,
+    "separation": 12,
+    "salt": 1948597551,
+    "exclusion_zone": {
+      "other_set": "callfromthedepth_:marbleforge",
+      "chunk_count": 6
+    }
+  }
+}

@@ -1,0 +1,22 @@
+[02Dec2026 19:08:18.184] [Render thread/INFO] [com.otectus.allthesculk.AllTheSculk/]: [allthesculk] music profile allthesculk:otherside: deeperdarker:otherside: 5 pools, 15 tracks, 8 boss themes
+[02Dec2026 19:08:20.307] [Render thread/INFO] [com.otectus.allthesculk.AllTheSculk/]: [allthesculk/dev] confirming screen: Worlds using Experimental Settings are not supported
+[02Dec2026 19:08:26.276] [Render thread/INFO] [com.otectus.allthesculk.AllTheSculk/]: [allthesculk] hid 1 retired item(s) from creative tab sculks_of_arda:ardas_sculks_weapons
+[02Dec2026 19:08:37.742] [Server thread/INFO] [com.otectus.allthesculk.AllTheSculk/]: [allthesculk] dev command: gamemode creative @a
+[02Dec2026 19:08:37.759] [Server thread/INFO] [com.otectus.allthesculk.AllTheSculk/]: [allthesculk] dev command: execute in deeperdarker:otherside run fill -3 60 -3 3 64 3 air
+[02Dec2026 19:08:37.766] [Server thread/INFO] [com.otectus.allthesculk.AllTheSculk/]: [allthesculk] dev command: execute in deeperdarker:otherside run fill -3 59 -3 3 59 3 stone
+[02Dec2026 19:08:37.995] [Server thread/INFO] [com.otectus.allthesculk.AllTheSculk/]: [allthesculk] dev command: execute in deeperdarker:otherside run tp @a 0 60 0
+[02Dec2026 19:08:38.210] [Render thread/INFO] [com.otectus.allthesculk.AllTheSculk/]: [allthesculk/music] t=0 profile deeperdarker:otherside: 5 pools, 15 tracks, 8 boss themes in deeperdarker:otherside
+[02Dec2026 19:08:52.419] [Render thread/INFO] [com.otectus.allthesculk.AllTheSculk/]: [allthesculk/music] t=288 ambient start minecraft:music.overworld.deep_dark gain=0.767 habitat=allthesculk:habitat/open_ground active=true
+[02Dec2026 19:09:02.737] [Server thread/INFO] [com.otectus.allthesculk.AllTheSculk/]: [allthesculk] dev command: execute as @a at @s run summon sculks_of_arda:shadow_hunter ~4 ~ ~
+[02Dec2026 19:09:03.015] [Render thread/INFO] [com.otectus.allthesculk.AllTheSculk/]: [allthesculk/music] t=500 boss near: sculks_of_arda:shadow_hunter -> callfromthedepth_:rn6_lostharmony
+[02Dec2026 19:09:03.015] [Render thread/INFO] [com.otectus.allthesculk.AllTheSculk/]: [allthesculk/music] t=500 boss theme start callfromthedepth_:rn6_lostharmony gain=1.0
+[02Dec2026 19:09:12.732] [Server thread/INFO] [com.otectus.allthesculk.AllTheSculk/]: [allthesculk] dev command: stopsound @a
+[02Dec2026 19:09:12.782] [Render thread/INFO] [com.otectus.allthesculk.AllTheSculk/]: [allthesculk/music] t=695 boss theme callfromthedepth_:rn6_lostharmony was stopped externally: restarting
+[02Dec2026 19:09:12.782] [Render thread/INFO] [com.otectus.allthesculk.AllTheSculk/]: [allthesculk/music] t=695 boss theme start callfromthedepth_:rn6_lostharmony gain=1.0
+[02Dec2026 19:09:22.731] [Server thread/INFO] [com.otectus.allthesculk.AllTheSculk/]: [allthesculk] dev command: kill @e[type=sculks_of_arda:shadow_hunter]
+[02Dec2026 19:09:30.581] [Render thread/INFO] [com.otectus.allthesculk.AllTheSculk/]: [allthesculk/music] t=1051 boss over: callfromthedepth_:rn6_lostharmony fades
+[02Dec2026 19:09:43.414] [Render thread/INFO] [com.otectus.allthesculk.AllTheSculk/]: [allthesculk/music] t=1308 ambient start deeperdarker:music.otherside.deeplands gain=0.785 habitat=allthesculk:habitat/open_ground active=true
+[02Dec2026 19:10:05.233] [Server thread/INFO] [com.otectus.allthesculk.AllTheSculk/]: [allthesculk] dev command: execute as @a at @s run playsound minecraft:music_disc.cat record @s ~ ~ ~
+[02Dec2026 19:10:05.281] [Render thread/INFO] [com.otectus.allthesculk.AllTheSculk/]: [allthesculk/music] t=1745 record playing: ambient ducks
+[02Dec2026 19:10:27.729] [Server thread/INFO] [com.otectus.allthesculk.AllTheSculk/]: [allthesculk] dev command: execute in minecraft:overworld run tp @a 0 120 0
+[02Dec2026 19:10:28.217] [Render thread/INFO] [com.otectus.allthesculk.AllTheSculk/]: [allthesculk/music] t=2194 profile off in minecraft:overworld

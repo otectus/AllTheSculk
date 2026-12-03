@@ -1,0 +1,57 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="${mod_license}"
+issueTrackerURL="https://github.com/otectus/AllTheSculk/issues"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+authors="${mod_authors}"
+credits="Integrates Deeper and Darker (Kyanite Team), Call from the Depths (RN6) and Arda's Sculks (Arda). No upstream assets are redistributed."
+description='''One sculk dimension for ordinary survival: Call from the Depths' Depths key opens Deeper and Darker's Otherside, where the biomes, landmarks, bosses and materials of all three mods share one map.'''
+
+# All three content mods are mandatory on both sides. ordering="AFTER" puts this mod's data pack above theirs,
+# which the integrated dimension, recipe, advancement and biome repairs rely on (docs/PACK_AUTHORS.md).
+[[dependencies.${mod_id}]]
+    modId="forge"
+    mandatory=true
+    versionRange="${forge_version_range}"
+    ordering="NONE"
+    side="BOTH"
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
+[[dependencies.${mod_id}]]
+    modId="deeperdarker"
+    mandatory=true
+    versionRange="${deeperdarker_version_range}"
+    ordering="AFTER"
+    side="BOTH"
+[[dependencies.${mod_id}]]
+    modId="callfromthedepth_"
+    mandatory=true
+    versionRange="${callfromthedepth_version_range}"
+    ordering="AFTER"
+    side="BOTH"
+[[dependencies.${mod_id}]]
+    modId="sculks_of_arda"
+    mandatory=true
+    versionRange="${sculks_of_arda_version_range}"
+    ordering="AFTER"
+    side="BOTH"
+[[dependencies.${mod_id}]]
+    modId="geckolib"
+    mandatory=true
+    versionRange="[4.4,)"
+    ordering="NONE"
+    side="BOTH"
+[[dependencies.${mod_id}]]
+    modId="jei"
+    mandatory=false
+    versionRange="${jei_version_range}"
+    ordering="NONE"
+    side="CLIENT"

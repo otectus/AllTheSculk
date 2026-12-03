@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "callfromthedepth_:deepdepth",
+    "callfromthedepth_:deepforest",
+    "callfromthedepth_:forgottenforest",
+    "callfromthedepth_:deepamethistforest",
+    "callfromthedepth_:skulkswamp",
+    "callfromthedepth_:strongsculkswamp",
+    "callfromthedepth_:deeprot",
+    "callfromthedepth_:lostsoulsbiome",
+    "callfromthedepth_:deepmagma"
+  ]
+}

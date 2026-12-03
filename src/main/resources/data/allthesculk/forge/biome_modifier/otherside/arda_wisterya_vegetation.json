@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_features",
+  "biomes": "sculks_of_arda:wisterya_forest",
+  "step": "vegetal_decoration",
+  "features": [
+    "allthesculk:otherside/arda_wisterya_rock",
+    "allthesculk:otherside/arda_wisterya_rock_2",
+    "allthesculk:otherside/arda_wisterya_tree"
+  ]
+}

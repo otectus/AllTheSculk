@@ -1,0 +1,18 @@
+{
+  "structures": [
+    {
+      "structure": "callfromthedepth_:marbleforge",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 40,
+    "separation": 16,
+    "salt": 231203539,
+    "exclusion_zone": {
+      "other_set": "callfromthedepth_:ancientsacrificialbastion",
+      "chunk_count": 6
+    }
+  }
+}
