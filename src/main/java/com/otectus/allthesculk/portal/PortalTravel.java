@@ -26,6 +26,7 @@ import net.minecraft.world.phys.Vec3;
 import net.minecraftforge.common.util.ITeleporter;
 import net.minecraftforge.event.TickEvent;
 import net.minecraftforge.event.entity.EntityTravelToDimensionEvent;
+import net.minecraftforge.event.server.ServerStoppedEvent;
 import net.minecraftforge.eventbus.api.EventPriority;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 
@@ -123,6 +124,13 @@ public final class PortalTravel {
                 AllTheSculk.LOGGER.error("[allthesculk] portal crossing failed for {}", p.entity(), e);
             }
         }
+    }
+
+    /** Crossings still queued when a world closes must not run in the next one (single player). */
+    @SubscribeEvent
+    public static void onServerStopped(ServerStoppedEvent event) {
+        QUEUE.clear();
+        reentry = false;
     }
 
     private static void cross(MinecraftServer server, Pending p) {

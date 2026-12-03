@@ -70,6 +70,18 @@ disk and come back if a server sets `removeDonorDimensions = false`. See [Existi
 
 **Back up your world** before adding All the Sculk to a world in progress.
 
+## Crashes and warnings
+
+**The game crashed with "Feature order cycle found" when entering the Otherside.** Update to All the Sculk 0.1.1 or
+newer. This happens when another mod or data pack adds world-generation features that make two features run in one
+order in some Otherside biomes and in the opposite order in others; older versions could not resolve that. The world itself is not damaged:
+after updating it loads and the Otherside generates.
+
+**The log says "The Otherside's biomes list … pair(s) of placed features in opposite orders".** This is the same
+conflict, handled: everything still generates. The lines that follow name the two features and the biomes involved;
+`/allthesculk status` shows them too. You only need to act if a pack author wants the warning gone (see
+[Pack authors](PACK_AUTHORS.md#feature-order)).
+
 ## Reporting a problem
 
 Run `/allthesculk status` and include its output, your mod list and `logs/latest.log` in your report.

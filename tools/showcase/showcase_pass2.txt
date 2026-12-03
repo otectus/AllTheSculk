@@ -1,0 +1,165 @@
+cmd gamemode spectator
+cmd effect give @s minecraft:night_vision infinite 0 true
+cmd gamerule sendCommandFeedback false
+cmd execute in deeperdarker:otherside run tp @s 0 70 0
+wait 100
+hud off
+vista_biome deeperdarker:blooming_caverns
+wait 160
+shot biome_blooming_caverns
+vista_biome deeperdarker:overcast_columns
+wait 160
+shot biome_overcast_columns
+vista_biome callfromthedepth_:deepforest
+wait 160
+shot biome_deepforest
+vista_biome callfromthedepth_:forgottenforest
+wait 160
+shot biome_forgottenforest
+vista_biome callfromthedepth_:deepamethistforest
+wait 160
+shot biome_deepamethistforest
+vista_biome callfromthedepth_:deepmagma
+wait 160
+shot biome_deepmagma
+vista_biome callfromthedepth_:deeprot
+wait 160
+shot biome_deeprot
+vista_biome callfromthedepth_:deepdepth
+wait 160
+shot biome_deepdepth
+vista_biome sculks_of_arda:wisterya_forest
+wait 160
+shot biome_wisterya_forest
+vista_biome sculks_of_arda:black_birch_forest
+wait 160
+shot biome_black_birch_forest
+vista_biome sculks_of_arda:radioactive_balsa_forest
+wait 160
+shot biome_radioactive_balsa_forest
+vista_biome sculks_of_arda:mushroom_sculk_forest
+wait 160
+shot biome_mushroom_sculk_forest
+vista_biome sculks_of_arda:soul_sculk_plains
+wait 160
+shot biome_soul_sculk_plains
+vista_biome sculks_of_arda:sculk_plains
+wait 160
+shot biome_sculk_plains
+cmd execute in deeperdarker:otherside run tp @s 370 58 -831
+wait 80
+cmd execute in deeperdarker:otherside run setblock 370 52 -831 minecraft:air
+cmd execute in deeperdarker:otherside run summon sculks_of_arda:sculk_boss_1_t 370 52 -831 {NoAI:1b,PersistenceRequired:1b,Silent:1b}
+wait 40
+face sculks_of_arda:sculk_boss_1_t 7 14
+wait 140
+shot boss_sculk_golem
+cmd execute in deeperdarker:otherside run kill @e[type=sculks_of_arda:sculk_boss_1_t]
+wait 20
+cmd execute in deeperdarker:otherside run tp @s -1009 85 -209
+wait 80
+cmd execute in deeperdarker:otherside run setblock -1009 79 -209 minecraft:air
+cmd execute in deeperdarker:otherside run summon sculks_of_arda:shadow_hunter -1009 79 -209 {NoAI:1b,PersistenceRequired:1b,Silent:1b}
+wait 40
+face sculks_of_arda:shadow_hunter 7 14
+wait 140
+shot boss_shadow_hunter
+cmd execute in deeperdarker:otherside run kill @e[type=sculks_of_arda:shadow_hunter]
+wait 20
+cmd execute in deeperdarker:otherside run tp @s 115 88 -2178
+wait 80
+cmd execute in deeperdarker:otherside run setblock 115 82 -2178 minecraft:air
+cmd execute in deeperdarker:otherside run summon sculks_of_arda:radioactive_warden 115 82 -2178 {NoAI:1b,PersistenceRequired:1b,Silent:1b}
+wait 40
+face sculks_of_arda:radioactive_warden 7 14
+wait 140
+shot boss_radioactive_warden
+cmd execute in deeperdarker:otherside run kill @e[type=sculks_of_arda:radioactive_warden]
+wait 20
+cmd execute in deeperdarker:otherside run tp @s 430 93 -431
+wait 80
+cmd execute in deeperdarker:otherside run setblock 430 87 -431 minecraft:air
+cmd execute in deeperdarker:otherside run summon callfromthedepth_:agonysoul 430 87 -431 {NoAI:1b,PersistenceRequired:1b,Silent:1b}
+wait 40
+face callfromthedepth_:agonysoul 7 14
+wait 140
+shot boss_agony_soul
+cmd execute in deeperdarker:otherside run kill @e[type=callfromthedepth_:agonysoul]
+wait 20
+cmd execute in deeperdarker:otherside run tp @s -654 107 -306
+wait 80
+cmd execute in deeperdarker:otherside run setblock -654 101 -306 minecraft:air
+cmd execute in deeperdarker:otherside run summon callfromthedepth_:injured_ancient_guard -654 101 -306 {NoAI:1b,PersistenceRequired:1b,Silent:1b}
+wait 40
+face callfromthedepth_:injured_ancient_guard 7 14
+wait 140
+shot boss_marble_guardian
+cmd execute in deeperdarker:otherside run kill @e[type=callfromthedepth_:injured_ancient_guard]
+wait 20
+cmd execute in deeperdarker:otherside run tp @s 769 61 -1009
+wait 80
+cmd execute in deeperdarker:otherside run setblock 769 55 -1009 minecraft:air
+cmd execute in deeperdarker:otherside run summon callfromthedepth_:deepdarkestspawn 769 55 -1009 {NoAI:1b,PersistenceRequired:1b,Silent:1b}
+wait 40
+face callfromthedepth_:deepdarkestspawn 7 14
+wait 140
+shot boss_deep_darkest_spawn
+cmd execute in deeperdarker:otherside run kill @e[type=callfromthedepth_:deepdarkestspawn]
+wait 20
+vista_biome callfromthedepth_:lostsoulsbiome
+wait 120
+hud on
+cmd gamemode creative
+cmd advancement grant @s from allthesculk:route/first_ingredient
+wait 60
+toasts_clear
+jei_types allthesculk:boss_encounter
+mouse_park
+wait 30
+toasts_clear
+mouse_park
+wait 5
+shot jei_boss_encounters
+close
+wait 10
+toasts_clear
+jei_types allthesculk:boss_renewal
+mouse_park
+wait 30
+toasts_clear
+mouse_park
+wait 5
+shot jei_boss_renewal
+close
+wait 10
+toasts_clear
+jei_types allthesculk:material_equalization
+mouse_park
+wait 30
+toasts_clear
+mouse_park
+wait 5
+shot jei_materials
+close
+wait 10
+toasts_clear
+jei_types allthesculk:otherside_portal
+mouse_park
+wait 30
+toasts_clear
+mouse_park
+wait 5
+shot jei_portal
+close
+wait 10
+guiscale 4
+toasts_clear
+advancements allthesculk:route/first_ingredient
+mouse_park
+wait 30
+toasts_clear
+shot advancements
+close
+guiscale 3
+wait 20
+quit

@@ -17,6 +17,7 @@ import net.minecraftforge.event.TickEvent;
 import net.minecraftforge.event.entity.EntityJoinLevelEvent;
 import net.minecraftforge.event.entity.EntityLeaveLevelEvent;
 import net.minecraftforge.event.entity.living.LivingExperienceDropEvent;
+import net.minecraftforge.event.server.ServerStoppedEvent;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 
 import java.util.ArrayList;
@@ -68,6 +69,13 @@ public final class ArenaRegrowth {
         List<Pending> batch = new ArrayList<>(QUEUE);
         QUEUE.clear();
         for (Pending p : batch) placeCore(p.level(), p.pos(), p.kind());
+    }
+
+    /** Pending cores hold the closing server's levels, and the golem index its positions; neither may leak into the next world. */
+    @SubscribeEvent
+    public static void onServerStopped(ServerStoppedEvent event) {
+        QUEUE.clear();
+        DormantCoreBlockEntity.GOLEM_CORES.clear();
     }
 
     /** Places a core at the anchor, or up to three blocks above it if the anchor is occupied. */

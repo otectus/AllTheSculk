@@ -5,6 +5,7 @@
   "compatibilityLevel": "JAVA_17",
   "refmap": "allthesculk.refmap.json",
   "mixins": [
+    "ChunkGeneratorMixin",
     "StructureMixin",
     "WorldDimensionsMixin",
     "compat.DepthPortalBlockMixin",

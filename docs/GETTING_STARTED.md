@@ -15,7 +15,7 @@ Install all of these on the client, and on the server if you play multiplayer:
 | Call from the Depths | 1.22.1 |
 | Arda's Sculks | 1.4.3.5_1 |
 | GeckoLib | 4.4 or newer (tested on 4.8.4) |
-| All the Sculk | 0.1.0 |
+| All the Sculk | 0.1.1 |
 | JEI (optional, client) | 15.x (tested on 15.20.0.135) |
 
 Then create a world as usual. Nothing else is needed: no data pack, world preset or commands.

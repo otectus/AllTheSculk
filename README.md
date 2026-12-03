@@ -70,14 +70,14 @@ there are moved to safety. Details: [docs/UPGRADING.md](docs/UPGRADING.md).
 
 ## Status
 
-Version 0.1.0. Built and verified with automated tests (28 GameTests, dedicated and production server boots, a
+Version 0.1.1. Built and verified with automated tests (30 GameTests, dedicated and production server boots, a
 scripted client run with JEI and sound) but not yet play-tested by hand. What has and has not been verified is listed
 in [docs/VERIFICATION.md](docs/VERIFICATION.md).
 
 ## Building from source
 
 ```
-./gradlew build                  # build/libs/allthesculk-1.20.1-0.1.0.jar
+./gradlew build                  # build/libs/allthesculk-1.20.1-0.1.1.jar
 ./gradlew runGameTestServer      # GameTests
 python3 -I tools/gen_data.py     # regenerate the integrated data from tools/gen_data.py and validate every ID
 ```

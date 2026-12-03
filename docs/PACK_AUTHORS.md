@@ -39,6 +39,17 @@ map. To change how common a biome is, give it more or fewer cells, or move the b
 `/allthesculk sample biomes <seed> 8192 64` rather than by counting entries. `/allthesculk sample climate <seed>`
 prints the axis deciles.
 
+## Feature order
+
+Minecraft runs every feature of a dimension in one order per generation step, and that order has to agree with the
+order of each biome's own list. If your biome modifiers make two features run in one order in some Otherside biomes
+and in the opposite order in others (for example by appending a feature that other Otherside biomes already list
+earlier), no such order exists; vanilla stops world generation with "Feature order cycle found". On the Otherside, All
+the Sculk sets the conflicting pair aside instead, keeps every feature, and logs a warning naming the pair and the
+biomes (also in `/allthesculk status`). To remove the warning, keep shared features in the same relative order in
+every Otherside biome, or add a placed feature of your own instead of reusing one the biomes already have. Other
+dimensions keep vanilla's behaviour.
+
 ## Material records
 
 ```json

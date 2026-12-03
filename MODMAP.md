@@ -107,8 +107,10 @@ Run `check_mod.py` for a full consistency check (missing models, lang keys, text
 
 ## Current focus
 
-2026-12-02 second pass done: Heart of the Deep in the key, donor dimensions removed, Arda igniter retired, boss
-renewal for all seven bosses, music director, JEI. 28 GameTests pass; prod server boot clean. Next: in-game play test.
+2026-12-02 0.1.1 fixes: a tester crashed entering the Otherside with "Feature order cycle found" (another mod's
+biome modifier vs. the Otherside's shared features); `FeatureOrder` now relaxes such cycles on the Otherside only.
+Also: Shadow core soft-lock (one kind could fill every trophy place), static queues across worlds, Echoing Lure
+tooltip without server config, JEI text cut off. 30 GameTests pass. Next: in-game play test.
 
 ## Roadmap
 
@@ -123,11 +125,14 @@ renewal for all seven bosses, music director, JEI. 28 GameTests pass; prod serve
 - Donor dimensions are removed by `WorldDimensionsMixin` (user choice); region files kept; `removeDonorDimensions=false`
   restores them. Their portal blocks are guarded by mixins on `entityInside` (names `entityInside`/`m_7892_`, remap off).
 - Retired items (`#allthesculk:retired`) are deleted on sight, not converted (user choice).
+- Dev-only client tools (screenshot showcase) live in `src/devClient`, loaded by `runClient` only, never in the jar.
 - Silent bosses get unused Call tracks (Golem: dark_spawn_revelations, Hunter: rn6_lostharmony, Radioactive:
   ctf8l2n11s); Stalker = silence (user choice). Gains from EBU R128 (evidence/music_loudness.tsv); volume cannot exceed 1.
 - Boss renewal produces only upstream keys/spawner blocks, so fights stay exactly upstream.
 - Call's template feature rotates around the corner: large templates must not use random_rotation (far-chunk writes).
 - Otherside biome layout: 5x5 temperature x humidity grid on measured quintiles.
+- Feature order cycles on the Otherside are relaxed at runtime, not crashed on (packs add features we cannot see);
+  vanilla's order is kept whenever it exists, so worldgen without a cycle is unchanged. Other dimensions untouched.
 
 ## Known issues
 

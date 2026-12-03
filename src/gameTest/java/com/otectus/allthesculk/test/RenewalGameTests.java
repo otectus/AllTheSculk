@@ -94,8 +94,13 @@ public class RenewalGameTests {
         RenewalItem.setCharge(key, ((RenewalItem) key.getItem()).needed() - 1);
         p.getInventory().setItem(0, key);
         h.startSequence()
-                .thenWaitUntil(() -> h.assertTrue(otherside.getBrightness(net.minecraft.world.level.LightLayer.BLOCK, p.blockPosition()) == 0,
-                        "pocket is dark (light " + otherside.getBrightness(net.minecraft.world.level.LightLayer.BLOCK, p.blockPosition()) + ")"))
+                // Feet and eyes, as KeyAttunement checks: the seed is random, so the pocket may replace a light source
+                // at eye level whose removal the light engine has not processed yet.
+                .thenWaitUntil(() -> {
+                    int feet = otherside.getBrightness(net.minecraft.world.level.LightLayer.BLOCK, p.blockPosition());
+                    int eyes = otherside.getBrightness(net.minecraft.world.level.LightLayer.BLOCK, BlockPos.containing(p.getEyePosition()));
+                    h.assertTrue(feet == 0 && eyes == 0, "pocket is dark (feet " + feet + ", eyes " + eyes + ")");
+                })
                 .thenExecute(() -> {
                     p.tickCount = 20;
                     MinecraftForge.EVENT_BUS.post(new TickEvent.PlayerTickEvent(TickEvent.Phase.END, p));
@@ -154,14 +159,32 @@ public class RenewalGameTests {
         DormantCoreBlockEntity c = core(h, C, CoreKind.SHADOW);
         ServerPlayer p = player(h, "Hunter", C.offset(0, 0, 2));
         String[] kinds = {"deeperdarker:sculk_bone", "deeperdarker:soul_dust", "sculks_of_arda:warden_claws", "callfromthedepth_:lostsoulitem"};
-        use(h, p, C, stack(kinds[0], 16));
-        CompoundTag t = c.saveWithoutMetadata();
-        h.assertTrue(t.getCompound("Offerings").getInt(kinds[0]) == 16, "trophies taken");
-        // Sixteen of one kind is not enough: four kinds are required. Reset and offer four of each.
+        int total = ATSConfig.HUNTER_TROPHIES.get(), distinct = ATSConfig.HUNTER_DISTINCT_TROPHIES.get();
+        h.assertTrue(distinct == kinds.length, "test assumes the default kind count");
+        // A full stack of one kind takes all but one place per missing kind, so the core can always finish.
+        ItemStack first = stack(kinds[0], total);
+        use(h, p, C, first);
+        h.assertTrue(c.saveWithoutMetadata().getCompound("Offerings").getInt(kinds[0]) == total - (distinct - 1),
+                "one kind leaves room for the others: " + c.saveWithoutMetadata());
+        h.assertTrue(first.getCount() == distinct - 1, "the rest of the stack is returned");
+        ItemStack again = stack(kinds[0], total);
+        use(h, p, C, again);
+        h.assertTrue(again.getCount() == total, "the same kind is refused while other kinds are missing");
+        for (int i = 1; i < kinds.length; i++) use(h, p, C, stack(kinds[i], total));
+        CompoundTag t = c.saveWithoutMetadata().getCompound("Offerings");
+        h.assertTrue(t.getAllKeys().size() == distinct && t.getAllKeys().stream().mapToInt(t::getInt).sum() == total,
+                "offered exactly " + total + " of " + distinct + " kinds: " + t);
+        // A core saved in the old stuck state (the whole total from one kind) accepts new kinds again.
         h.setBlock(C, Blocks.AIR);
         DormantCoreBlockEntity c2 = core(h, C, CoreKind.SHADOW);
-        for (String k : kinds) use(h, p, C, stack(k, 4));
+        CompoundTag stuck = c2.saveWithoutMetadata();
+        CompoundTag one = new CompoundTag();
+        one.putInt(kinds[0], total);
+        stuck.put("Offerings", one);
+        c2.load(stuck);
+        for (int i = 1; i < kinds.length; i++) use(h, p, C, stack(kinds[i], 4));
         CompoundTag t2 = c2.saveWithoutMetadata();
+        h.assertTrue(t2.getCompound("Offerings").getAllKeys().size() == distinct, "stuck core unlocked: " + t2);
         t2.putInt("Vigil", ATSConfig.HUNTER_VIGIL_SECONDS.get() - 1);
         c2.load(t2);
         remove(p);

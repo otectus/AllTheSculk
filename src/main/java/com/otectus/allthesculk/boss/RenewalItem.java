@@ -83,7 +83,12 @@ public class RenewalItem extends Item {
         } else if (kind == Kind.ABYSS) {
             tooltip.add(Component.translatable("item.allthesculk.progress.darkness", charge(stack) / 60, need / 60).withStyle(ChatFormatting.DARK_AQUA));
         } else if (kind == Kind.LURE) {
-            int sec = ATSConfig.LURE_RIPEN_SECONDS.get();
+            int sec;
+            try {
+                sec = ATSConfig.LURE_RIPEN_SECONDS.get();
+            } catch (IllegalStateException notLoaded) {
+                sec = 300; // server config not loaded on this side (the default)
+            }
             tooltip.add(Component.translatable("item.allthesculk.echoing_lure.time", sec / 60, sec % 60).withStyle(ChatFormatting.DARK_AQUA));
         }
     }

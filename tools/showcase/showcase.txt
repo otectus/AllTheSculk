@@ -1,0 +1,221 @@
+# All the Sculk CurseForge showcase. Paths relative to the client run dir.
+cmd gamemode spectator
+cmd effect give @s minecraft:night_vision infinite 0 true
+cmd gamerule sendCommandFeedback false
+cmd execute in deeperdarker:otherside run tp @s 0 70 0
+wait 100
+hud off
+vista_biome deeperdarker:echoing_forest
+wait 140
+shot biome_echoing_forest
+vista_biome deeperdarker:blooming_caverns
+wait 140
+shot biome_blooming_caverns
+vista_biome deeperdarker:overcast_columns
+wait 140
+shot biome_overcast_columns
+vista_biome deeperdarker:deeplands
+wait 140
+shot biome_deeplands
+vista_biome callfromthedepth_:deepforest
+wait 140
+shot biome_deepforest
+vista_biome callfromthedepth_:forgottenforest
+wait 140
+shot biome_forgottenforest
+vista_biome callfromthedepth_:deepamethistforest
+wait 140
+shot biome_deepamethistforest
+vista_biome callfromthedepth_:lostsoulsbiome
+wait 140
+shot biome_lostsoulsbiome
+vista_biome callfromthedepth_:deepmagma
+wait 140
+shot biome_deepmagma
+vista_biome callfromthedepth_:strongsculkswamp
+wait 140
+shot biome_strongsculkswamp
+vista_biome callfromthedepth_:skulkswamp
+wait 140
+shot biome_skulkswamp
+vista_biome callfromthedepth_:deeprot
+wait 140
+shot biome_deeprot
+vista_biome callfromthedepth_:deepdepth
+wait 140
+shot biome_deepdepth
+vista_biome sculks_of_arda:wisterya_forest
+wait 140
+shot biome_wisterya_forest
+vista_biome sculks_of_arda:black_birch_forest
+wait 140
+shot biome_black_birch_forest
+vista_biome sculks_of_arda:radioactive_balsa_forest
+wait 140
+shot biome_radioactive_balsa_forest
+vista_biome sculks_of_arda:mushroom_sculk_forest
+wait 140
+shot biome_mushroom_sculk_forest
+vista_biome sculks_of_arda:sculk_deserts
+wait 140
+shot biome_sculk_deserts
+vista_biome sculks_of_arda:soul_sculk_plains
+wait 140
+shot biome_soul_sculk_plains
+vista_biome sculks_of_arda:sculk_plains
+wait 140
+shot biome_sculk_plains
+vista_biome sculks_of_arda:sculk_woods
+wait 140
+shot biome_sculk_woods
+cmd execute in deeperdarker:otherside run tp @s -173 58 76
+wait 60
+vista_box -216 24 33 -129 58 120 -173 41 76
+wait 160
+shot landmark_ancient_temple
+cmd execute in deeperdarker:otherside run tp @s 406 116 -431
+wait 60
+vista_box 332 39 -481 480 116 -380 406 77 -431
+wait 160
+shot landmark_sacrificial_bastion
+cmd execute in deeperdarker:otherside run tp @s -654 116 -306
+wait 60
+vista_box -704 27 -356 -604 116 -256 -654 71 -306
+wait 160
+shot landmark_marble_forge
+cmd execute in deeperdarker:otherside run tp @s 727 116 -1009
+wait 60
+vista_box 634 46 -1061 820 116 -957 727 81 -1009
+wait 160
+shot landmark_depths_temple
+cmd execute in deeperdarker:otherside run tp @s 374 90 -830
+wait 60
+vista_box 300 48 -911 449 90 -748 374 69 -830
+wait 160
+shot landmark_golem_hall
+cmd execute in deeperdarker:otherside run tp @s -1009 107 -209
+wait 60
+vista_box -1076 76 -276 -941 107 -141 -1009 91 -209
+wait 160
+shot landmark_shadow_arena
+cmd execute in deeperdarker:otherside run tp @s 114 113 -2179
+wait 60
+vista_box 65 77 -2228 164 113 -2129 114 95 -2179
+wait 160
+shot landmark_radioactive_grove
+cmd execute in deeperdarker:otherside run tp @s 349 41 -382
+wait 60
+vista_box 294 27 -432 404 41 -332 349 34 -382
+wait 160
+shot landmark_ancient_library
+cmd execute in deeperdarker:otherside run tp @s 744 116 -1048
+wait 60
+vista_box 716 50 -1076 772 116 -1020 744 83 -1048
+wait 160
+shot landmark_ancient_tower
+cmd execute in deeperdarker:otherside run tp @s 370 62 -831
+wait 60
+cmd execute in deeperdarker:otherside run summon sculks_of_arda:sculk_boss_1_t 370 53 -831 {NoAI:1b,PersistenceRequired:1b,Silent:1b}
+vista_box 344 50 -857 396 70 -805 370 55 -831
+wait 140
+shot boss_sculk_golem
+cmd execute in deeperdarker:otherside run kill @e[type=sculks_of_arda:sculk_boss_1_t]
+cmd execute in deeperdarker:otherside run tp @s -1009 89 -209
+wait 60
+cmd execute in deeperdarker:otherside run summon sculks_of_arda:shadow_hunter -1009 80 -209 {NoAI:1b,PersistenceRequired:1b,Silent:1b}
+vista_box -1035 77 -235 -983 97 -183 -1009 82 -209
+wait 140
+shot boss_shadow_hunter
+cmd execute in deeperdarker:otherside run kill @e[type=sculks_of_arda:shadow_hunter]
+cmd execute in deeperdarker:otherside run tp @s 115 92 -2178
+wait 60
+cmd execute in deeperdarker:otherside run summon sculks_of_arda:radioactive_warden 115 83 -2178 {NoAI:1b,PersistenceRequired:1b,Silent:1b}
+vista_box 89 80 -2204 141 100 -2152 115 85 -2178
+wait 140
+shot boss_radioactive_warden
+cmd execute in deeperdarker:otherside run kill @e[type=sculks_of_arda:radioactive_warden]
+cmd execute in deeperdarker:otherside run tp @s 430 97 -431
+wait 60
+cmd execute in deeperdarker:otherside run summon callfromthedepth_:agonysoul 430 88 -431 {NoAI:1b,PersistenceRequired:1b,Silent:1b}
+vista_box 404 85 -457 456 105 -405 430 90 -431
+wait 140
+shot boss_agony_soul
+cmd execute in deeperdarker:otherside run kill @e[type=callfromthedepth_:agonysoul]
+cmd execute in deeperdarker:otherside run tp @s -654 111 -306
+wait 60
+cmd execute in deeperdarker:otherside run summon callfromthedepth_:injured_ancient_guard -654 102 -306 {NoAI:1b,PersistenceRequired:1b,Silent:1b}
+vista_box -680 99 -332 -628 119 -280 -654 104 -306
+wait 140
+shot boss_marble_guardian
+cmd execute in deeperdarker:otherside run kill @e[type=callfromthedepth_:injured_ancient_guard]
+cmd execute in deeperdarker:otherside run tp @s 769 65 -1009
+wait 60
+cmd execute in deeperdarker:otherside run summon callfromthedepth_:deepdarkestspawn 769 56 -1009 {NoAI:1b,PersistenceRequired:1b,Silent:1b}
+vista_box 743 53 -1035 795 73 -983 769 58 -1009
+wait 140
+shot boss_deep_darkest_spawn
+cmd execute in deeperdarker:otherside run kill @e[type=callfromthedepth_:deepdarkestspawn]
+cmd execute in deeperdarker:otherside run tp @s -172 38 76
+wait 60
+cmd execute in deeperdarker:otherside run summon deeperdarker:stalker -172 29 76 {NoAI:1b,PersistenceRequired:1b,Silent:1b}
+vista_box -198 26 50 -146 46 102 -172 31 76
+wait 140
+shot boss_stalker
+cmd execute in deeperdarker:otherside run kill @e[type=deeperdarker:stalker]
+cmd execute in deeperdarker:otherside run setblock 370 52 -831 allthesculk:dormant_golem_core
+cmd execute in deeperdarker:otherside run tp @s 373.5 53.2 -827.5 135 25
+wait 100
+shot core_golem
+cmd execute in deeperdarker:otherside run setblock -1009 79 -209 allthesculk:dormant_shadow_core
+cmd execute in deeperdarker:otherside run tp @s -1005.5 80.2 -205.5 135 25
+wait 100
+shot core_shadow
+cmd execute in deeperdarker:otherside run setblock 115 82 -2178 allthesculk:dormant_radioactive_core
+cmd execute in deeperdarker:otherside run tp @s 118.5 83.2 -2174.5 135 25
+wait 100
+shot core_radioactive
+hud on
+cmd gamemode creative
+jei_recipes callfromthedepth_:depth
+wait 40
+shot jei_depths_key
+close
+wait 10
+jei_types allthesculk:otherside_portal
+wait 40
+shot jei_portal
+close
+wait 10
+jei_types allthesculk:boss_encounter
+wait 40
+shot jei_boss_encounters
+close
+wait 10
+jei_types allthesculk:boss_renewal
+wait 40
+shot jei_boss_renewal
+close
+wait 10
+jei_types allthesculk:material_equalization
+wait 40
+shot jei_materials
+close
+wait 10
+jei_recipes allthesculk:hollow_agony_key
+wait 40
+shot jei_hollow_agony_key
+close
+wait 10
+jei_recipes callfromthedepth_:soullight
+wait 40
+shot jei_soul_lamp
+close
+wait 10
+cmd advancement grant @s from allthesculk:route/first_ingredient
+wait 400
+advancements allthesculk:route/first_ingredient
+wait 40
+shot advancements
+close
+wait 20
+quit

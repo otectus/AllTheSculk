@@ -137,9 +137,14 @@ public class DormantCoreBlockEntity extends BlockEntity {
                 }
             }
             case SHADOW -> {
-                if (held.is(TROPHIES) && trophies() < ATSConfig.HUNTER_TROPHIES.get()) {
-                    int take = Math.min(held.getCount(), ATSConfig.HUNTER_TROPHIES.get() - trophies());
+                if (held.is(TROPHIES) && !offered()) {
                     String id = String.valueOf(ForgeRegistries.ITEMS.getKey(held.getItem()));
+                    int take = Math.min(held.getCount(), trophyRoom(id));
+                    if (take <= 0) {
+                        Feedback.actionBar(sp, "message.allthesculk.core.shadow_other_kind",
+                                ATSConfig.HUNTER_DISTINCT_TROPHIES.get() - offerings.size());
+                        return InteractionResult.CONSUME;
+                    }
                     offerings.merge(id, take, Integer::sum);
                     if (!creative) held.shrink(take);
                     feed(SoundEvents.SOUL_ESCAPE);
@@ -195,6 +200,18 @@ public class DormantCoreBlockEntity extends BlockEntity {
 
     private int trophies() {
         return offerings.values().stream().mapToInt(Integer::intValue).sum();
+    }
+
+    /**
+     * How many trophies of one kind the core accepts now. Every kind still missing keeps one place in the total, so
+     * no order of offerings can fill the total without the required variety (a full stack of one kind used to take
+     * every place and leave the core unable to finish). A core saved in that state accepts new kinds again.
+     */
+    int trophyRoom(String id) {
+        int needTotal = Math.max(0, ATSConfig.HUNTER_TROPHIES.get() - trophies());
+        int needKinds = Math.max(0, ATSConfig.HUNTER_DISTINCT_TROPHIES.get() - offerings.size());
+        if (needKinds > 0 && !offerings.containsKey(id)) return Math.max(1, needTotal - (needKinds - 1));
+        return Math.max(0, needTotal - needKinds);
     }
 
     private boolean offered() {

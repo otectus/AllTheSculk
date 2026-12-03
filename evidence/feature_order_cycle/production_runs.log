@@ -1,0 +1,27 @@
+# Feature order cycle: reproduction and fix (production server, installer-built Forge 47.4.23, seed 20261202)
+# Data pack: cycle_repro/ (adds minecraft:fossil_upper to sculks_of_arda:black_birch_forest, step underground_structures).
+# Command: execute in deeperdarker:otherside run allthesculk scan 0 0 1|2
+
+## allthesculk 0.1.0 (crash report crash-2026-12-02_22.17.19-server.txt)
+Caused by: java.lang.IllegalStateException: Feature order cycle found, involved sources: [Reference{ResourceKey[minecraft:worldgen/biome / sculks_of_arda:black_birch_forest]=net.minecraft.world.level.biome.Biome}, Reference{ResourceKey[minecraft:worldgen/biome / sculks_of_arda:sculk_woods]=net.minecraft.world.level.biome.Biome}]
+
+## allthesculk 0.1.1, new world with the pack
+[Server thread/WARN] [co.ot.al.AllTheSculk/]: [allthesculk] The Otherside's biomes list 1 pair(s) of placed features in opposite orders, which would stop world generation with "Feature order cycle found". Usually another mod or data pack adds a feature that some Otherside biomes already have. All the Sculk keeps every feature and only relaxes these constraints:
+[Server thread/WARN] [co.ot.al.AllTheSculk/]: [allthesculk]   underground_structures: sculks_of_arda:diamond_geode_deepgranulite before minecraft:fossil_upper in [sculks_of_arda:black_birch_forest] conflicts with minecraft:fossil_upper -> minecraft:fossil_lower -> sculks_of_arda:diamond_geode_deepgranulite in [deeperdarker:deeplands, sculks_of_arda:sculk_deserts, deeperdarker:overcast_columns, sculks_of_arda:soul_sculk_plains, callfromthedepth_:deepdepth, sculks_of_arda:mushroom_sculk_forest, +2 more]; kept the second order
+[Server thread/INFO] [co.ot.al.AllTheSculk/]: [allthesculk] otherside feature order: 1 conflicting pair(s) relaxed (added by another mod or data pack; generation continues)
+[Server thread/INFO] [co.ot.al.AllTheSculk/]: [allthesculk]   underground_structures: sculks_of_arda:diamond_geode_deepgranulite before minecraft:fossil_upper in [sculks_of_arda:black_birch_forest] conflicts with minecraft:fossil_upper -> minecraft:fossil_lower -> sculks_of_arda:diamond_geode_deepgranulite in [deeperdarker:deeplands, sculks_of_arda:sculk_deserts, deeperdarker:overcast_columns, sculks_of_arda:soul_sculk_plains, callfromthedepth_:deepdepth, sculks_of_arda:mushroom_sculk_forest, +2 more]; kept the second order
+[Server thread/INFO] [co.ot.al.AllTheSculk/]: [allthesculk] status: no problems found
+[Server thread/INFO] [minecraft/MinecraftServer]: scanned 25 chunks in 3013 ms, 1 structure starts; report: <world>/allthesculk/reports/scan-otherside-0_0_r2.json
+[Server thread/INFO] [minecraft/MinecraftServer]: otherside feature order: 1 conflicting pair(s) relaxed (added by another mod or data pack; generation continues)
+[Server thread/INFO] [co.ot.al.AllTheSculk/]: [allthesculk] autostop reached; halting server
+
+## allthesculk 0.1.1, the world that crashed under 0.1.0
+[Server thread/INFO] [co.ot.al.AllTheSculk/]: [allthesculk] otherside feature order: 1 conflicting pair(s) relaxed (added by another mod or data pack; generation continues)
+[Server thread/INFO] [co.ot.al.AllTheSculk/]: [allthesculk] status: no problems found
+[Server thread/INFO] [minecraft/MinecraftServer]: scanned 25 chunks in 3144 ms, 1 structure starts; report: <world>/allthesculk/reports/scan-otherside-0_0_r2.json
+[Server thread/INFO] [co.ot.al.AllTheSculk/]: [allthesculk] autostop reached; halting server
+
+## allthesculk 0.1.1 release jar, new world without the pack
+[Server thread/INFO] [co.ot.al.AllTheSculk/]: [allthesculk] otherside feature order: consistent
+[Server thread/INFO] [co.ot.al.AllTheSculk/]: [allthesculk] status: no problems found
+[Server thread/INFO] [minecraft/MinecraftServer]: scanned 25 chunks in 3196 ms, 1 structure starts; report: <world>/allthesculk/reports/scan-otherside-0_0_r2.json

@@ -15,5 +15,7 @@ Arda's Sculks 1.4.3.5_1 (`sculks_of_arda`). Spec: `All_the_Sculk_Implementation_
   Production server copy: `.cache/prod/forge-1.20.1-47.4.23-server`.
 - Client checks: `-PquickPlay=<save> -PmusicTrace -PdevCommands="@ticks:cmd;..."` under `gamescope --backend headless`
   (Quick Play auto-confirms the experimental-settings screen); kill client JVMs by anchored PID match, not `pkill -f`.
+- Screenshots: add `-Pshowcase=tools/showcase/<script>.txt -PclientSize=1920x1080`; shots land in `run/screenshots/`.
+  The showcase lives in `src/devClient` (runClient only, never in the jar).
 - After a worldgen change: regenerate inventory (`/allthesculk inventory`), run `tools/feature_cycles.py`, scan fresh
   chunks and grep for "Tried to load a block entity" and "far chunk".

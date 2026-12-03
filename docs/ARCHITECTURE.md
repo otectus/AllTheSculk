@@ -2,7 +2,7 @@
 
 All the Sculk is mostly data (a generated data pack inside the mod) plus Java for the parts data cannot express:
 portal policy and the removal of the two donor dimensions, a cavern-floor placement for jigsaw structures, a structure
-exclusion hook, boss renewal, retired items, two loot-modifier types, a structure processor, the material records,
+exclusion hook, a feature-order guard for the Otherside, boss renewal, retired items, two loot-modifier types, a structure processor, the material records,
 the client music director, the JEI plugin and the diagnostics.
 
 ## Data pack (generated)
@@ -41,6 +41,7 @@ it; tags, biome modifiers and loot modifiers add to the upstream ones.
 | `portal/LegacyPortals`, `portal/DonorDimensions` | relight old donor portals; notify players in a donor dimension; `/allthesculk escape`. |
 | `world/CavernJigsawStructure` | `allthesculk:cavern_jigsaw`: identical to `minecraft:jigsaw` except on the Otherside generator, where the assembled structure is moved so its box bottom sits on the lowest cave floor with the configured clearance at the chunk centre (read from the generator's base noise column, so no neighbour chunks are generated), clamped below `max_y`. The pieces are assembled once with the same random a vanilla start uses and then translated, so jigsaw completion is unchanged. |
 | `mixin/StructureMixin` | `Structure#findValidGenerationPoint` returns empty for structures in `#allthesculk:excluded_from_otherside` on the Otherside generator. This is needed because Arda adds its biomes to vanilla `has_structure/*` tags, and biome tags are additive. |
+| `world/FeatureOrder`, `mixin/ChunkGeneratorMixin` | wraps every chunk generator's feature order. Vanilla's order is used whenever it exists; only when vanilla reports a feature order cycle on the Otherside generator (another mod or data pack added a feature that some Otherside biomes list in a different position) is the order rebuilt with vanilla's traversal minus the edges that close a cycle. Every feature is still placed; the relaxed pairs are logged and shown by `/allthesculk status`. Other dimensions keep vanilla's behaviour. |
 | `mixin/WorldDimensionsMixin` | filters `callfromthedepth_:depth` and `sculks_of_arda:sculk_world` out of `WorldDimensions#bake` (new worlds, loaded worlds, integrated and dedicated servers). The next save drops them from level.dat; region folders are untouched. Config `removeDonorDimensions`. |
 | `mixin/compat/DepthPortalBlockMixin`, `SculkWorldPortalBlockMixin` | HEAD of the two upstream portal blocks' `entityInside` (`entityInside`/`m_7892_`, remap off): upstream would call `changeDimension(null)` once the dimension is gone. Contact relights the frame as an Otherside portal (Overworld/Otherside) or clears it. |
 | `portal/DonorDimensions` | on login, reads the player's saved dimension from playerdata (or level.dat for the single-player host); if it names a removed dimension the player is moved to their respawn point or the world spawn. Unregisters Arda's `/teleportssculks`. |

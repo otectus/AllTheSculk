@@ -1,0 +1,47 @@
+cmd gamemode spectator
+cmd effect give @s minecraft:night_vision infinite 0 true
+cmd gamerule sendCommandFeedback false
+cmd execute in deeperdarker:otherside run tp @s 0 70 0
+wait 100
+hud off
+wait 20
+vista_biome callfromthedepth_:lostsoulsbiome
+wait 120
+hud on
+cmd gamemode creative
+cmd advancement grant @s from allthesculk:route/first_ingredient
+wait 60
+toasts_clear
+chat_clear
+jei_recipes callfromthedepth_:depth
+mouse_park
+wait 30
+toasts_clear
+chat_clear
+wait 10
+shot jei_depths_key
+close
+wait 20
+toasts_clear
+chat_clear
+jei_recipes allthesculk:hollow_agony_key
+mouse_park
+wait 30
+toasts_clear
+chat_clear
+wait 10
+shot jei_hollow_agony_key
+close
+wait 20
+toasts_clear
+chat_clear
+jei_recipes callfromthedepth_:soullight
+mouse_park
+wait 30
+toasts_clear
+chat_clear
+wait 10
+shot jei_soul_lamp
+close
+wait 20
+quit

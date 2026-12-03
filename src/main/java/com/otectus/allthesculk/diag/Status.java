@@ -7,6 +7,7 @@ import com.otectus.allthesculk.material.MaterialRecords;
 import com.otectus.allthesculk.portal.DonorDimensions;
 import com.otectus.allthesculk.portal.PortalLinks;
 import com.otectus.allthesculk.world.CavernJigsawStructure;
+import com.otectus.allthesculk.world.FeatureOrder;
 import com.otectus.allthesculk.world.OthersideGen;
 import net.minecraft.core.Holder;
 import net.minecraft.core.Registry;
@@ -84,6 +85,18 @@ public final class Status {
             List<ResourceLocation> missing = intended.stream().filter(b -> !placeable.contains(b)).toList();
             if (!missing.isEmpty()) problems.add("integrated biome source is not active; not placeable: " + missing
                     + " (a data pack or older save overrides deeperdarker:otherside; see docs/UPGRADING.md)");
+            // Builds the feature order now (it is otherwise built on the first decorated chunk), so a conflict between
+            // the biomes' feature lists is reported at startup rather than on the first visit.
+            try {
+                List<FeatureOrder.Relaxed> relaxed = ((FeatureOrder.Access) gen).allthesculk$relaxedFeatureOrder();
+                lines.add("otherside feature order: " + (relaxed.isEmpty() ? "consistent"
+                        : relaxed.size() + " conflicting pair(s) relaxed (added by another mod or data pack; generation continues)"));
+                relaxed.forEach(r -> lines.add("  " + r.describe()));
+            } catch (IllegalStateException e) {
+                // Only reachable when a pack replaces the Otherside with a generator on other noise settings.
+                problems.add("otherside feature order: " + e.getMessage() + " (the dimension does not use deeperdarker:otherside"
+                        + " noise settings, so All the Sculk cannot repair it)");
+            }
         }
 
         Optional<? extends Recipe<?>> key = server.getRecipeManager().byKey(Upstream.KEY_RECIPE);

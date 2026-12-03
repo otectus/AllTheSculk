@@ -155,8 +155,9 @@ Right-click the core at any time to see its progress.
 
 **Fight again: Dormant Shadow Core.** It appears where the spawner stood after the Hunter is gone.
 
-1. **Offer 16 trophies of at least 4 kinds.** Right-click the core holding a stack; it takes what it needs. Trophies
-   are the spoils of the Otherside's hunted creatures, from all three mods:
+1. **Offer 16 trophies of at least 4 kinds.** Right-click the core holding a stack; it takes what it needs and
+   always keeps one place for each kind still missing, so one kind fills at most 13 places. Once that kind is in,
+   offer a different one. Trophies are the spoils of the Otherside's hunted creatures, from all three mods:
 
    | Deeper and Darker | Arda's Sculks | Call from the Depths |
    |---|---|---|

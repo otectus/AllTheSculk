@@ -104,6 +104,7 @@
   "message.allthesculk.core.golem_catalysts": "Dormant Golem Core: sculk catalysts %s / %s",
   "message.allthesculk.core.golem_xp": "Golem Core: experience %s / %s (mob deaths nearby, or sneak-use empty-handed)",
   "message.allthesculk.core.shadow_offerings": "Shadow Core: trophies %s / %s, kinds %s / %s",
+  "message.allthesculk.core.shadow_other_kind": "Shadow Core: offer a different kind of trophy (%s more kinds needed)",
   "message.allthesculk.core.shadow_vigil": "Shadow Core vigil: %s / %s min in darkness (block light %s or less)",
   "message.allthesculk.core.radioactive_fuel": "Radioactive Core: radioactive mushrooms %s / %s",
   "message.allthesculk.core.radioactive_charge": "Radioactive Core: %s / %s min charged, %s radioactive blocks nearby (need %s)",

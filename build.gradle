@@ -25,6 +25,11 @@ sourceSets {
         compileClasspath += sourceSets.main.output + sourceSets.main.compileClasspath
         runtimeClasspath += sourceSets.main.output + sourceSets.main.runtimeClasspath
     }
+    // Development client tools (the screenshot showcase, -Pshowcase). Loaded by runClient only; never in the jar.
+    devClient {
+        compileClasspath += sourceSets.main.output + sourceSets.main.compileClasspath
+        runtimeClasspath += sourceSets.main.output + sourceSets.main.runtimeClasspath
+    }
 }
 
 minecraft {
@@ -40,8 +45,14 @@ minecraft {
             mods { allthesculk { source sourceSets.main } }
         }
         client {
+            mods { allthesculk { source sourceSets.devClient } }
             if (project.hasProperty('devCommands')) property 'allthesculk.devCommands', project.property('devCommands')
             if (project.hasProperty('musicTrace')) property 'allthesculk.musicTrace', 'true'
+            if (project.hasProperty('showcase')) property 'allthesculk.showcase', file(project.property('showcase')).absolutePath
+            if (project.hasProperty('clientSize')) {
+                def wh = project.property('clientSize').toString().split('x')
+                args '--width', wh[0], '--height', wh[1]
+            }
             if (project.hasProperty('quickPlay')) {
                 args '--quickPlaySingleplayer', project.property('quickPlay')
                 property 'allthesculk.devAutoConfirm', 'true'

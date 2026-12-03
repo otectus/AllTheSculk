@@ -15,14 +15,18 @@ import net.minecraft.world.item.ItemStack;
 import java.util.ArrayList;
 import java.util.List;
 
-/** Shared layout: a row of slots on top, wrapped explanatory text below; the full text is also the tooltip. */
+/**
+ * Shared layout: a row of slots on top, wrapped explanatory text below; the full text is also the tooltip. The
+ * height fits the longest text among the category's recipes ({@link #measure}), so no line is cut off.
+ */
 abstract class TextCategory<T> implements IRecipeCategory<T> {
     static final int WIDTH = 170;
     protected final IGuiHelper gui;
     private final RecipeType<T> type;
     private final Component title;
     private final IDrawable icon;
-    private final int height;
+    private final int minHeight;
+    private int height;
     protected final IDrawable slot;
     protected final IDrawable arrow;
     protected static final int TEXT_Y = 24;
@@ -32,12 +36,24 @@ abstract class TextCategory<T> implements IRecipeCategory<T> {
         this.type = type;
         this.title = Component.translatable(titleKey);
         this.icon = gui.createDrawableItemStack(icon);
+        this.minHeight = height;
         this.height = height;
         this.slot = gui.getSlotDrawable();
         this.arrow = gui.getRecipeArrow();
     }
 
     abstract List<Component> lines(T recipe);
+
+    /**
+     * Sizes the category for the recipes it shows: tall enough for the longest wrapped text in the current
+     * language, never below the designed height. Called whenever the category's recipes are (re)registered.
+     */
+    void measure(List<T> recipes) {
+        Font font = Minecraft.getInstance().font;
+        int lines = 0;
+        for (T r : recipes) lines = Math.max(lines, wrapped(r, font).size());
+        height = Math.max(minHeight, TEXT_Y + lines * font.lineHeight);
+    }
 
     @Override
     public RecipeType<T> getRecipeType() {

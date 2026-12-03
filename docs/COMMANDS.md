@@ -5,7 +5,7 @@ unless noted.
 
 | Command | What it does |
 |---|---|
-| `/allthesculk status` | Reports versions, data pack order, the Otherside's biome source and how many of the 21 biomes it can place, the key recipe, optional recipes, portal policy, removed dimensions, structure handling and material records, then lists any problems. Run it first when something seems wrong. |
+| `/allthesculk status` | Reports versions, data pack order, the Otherside's biome source and how many of the 21 biomes it can place, the key recipe, optional recipes, portal policy, removed dimensions, the Otherside's feature order, structure handling and material records, then lists any problems. Run it first when something seems wrong. |
 | `/allthesculk material <id>` | Shows the material record for an item or block: whether it is the canonical form, a merged duplicate or an exception, and why. Example: `/allthesculk material sculks_of_arda:diamond_sculk_ore` |
 | `/allthesculk arena <structure>` | Shows a landmark's host biomes, terrain handling, cave placement, spacing and building size. Example: `/allthesculk arena sculks_of_arda:sculk_golem_boss_structure` |
 | `/allthesculk sample biomes [seed] [radius] [step]` | Samples the Otherside's biome layout for any seed (default: this world's seed, radius 2048, step 64; radius up to 8192, step at least 32) and reports which biomes occur and how near the origin. Writes a JSON report. Does not generate chunks. |

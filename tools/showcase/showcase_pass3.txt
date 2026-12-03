@@ -1,0 +1,74 @@
+cmd gamemode spectator
+cmd effect give @s minecraft:night_vision infinite 0 true
+cmd gamerule sendCommandFeedback false
+cmd execute in deeperdarker:otherside run tp @s 0 70 0
+wait 100
+hud off
+wait 20
+vista_biome callfromthedepth_:lostsoulsbiome
+wait 120
+hud on
+cmd gamemode creative
+cmd advancement grant @s from allthesculk:route/first_ingredient
+wait 60
+toasts_clear
+chat_clear
+jei_types allthesculk:boss_encounter
+mouse_park
+wait 30
+toasts_clear
+chat_clear
+mouse_park
+wait 5
+shot jei_boss_encounters
+close
+wait 10
+toasts_clear
+chat_clear
+jei_types allthesculk:boss_renewal
+mouse_park
+wait 30
+toasts_clear
+chat_clear
+mouse_park
+wait 5
+shot jei_boss_renewal
+close
+wait 10
+toasts_clear
+chat_clear
+jei_types allthesculk:material_equalization
+mouse_park
+wait 30
+toasts_clear
+chat_clear
+mouse_park
+wait 5
+shot jei_materials
+close
+wait 10
+toasts_clear
+chat_clear
+jei_types allthesculk:otherside_portal
+mouse_park
+wait 30
+toasts_clear
+chat_clear
+mouse_park
+wait 5
+shot jei_portal
+close
+wait 10
+guiscale 4
+toasts_clear
+chat_clear
+advancements allthesculk:route/first_ingredient
+mouse_park
+wait 30
+toasts_clear
+chat_clear
+shot advancements
+close
+guiscale 3
+wait 20
+quit

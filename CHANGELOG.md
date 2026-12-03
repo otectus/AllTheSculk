@@ -3,6 +3,34 @@
 All notable changes to All the Sculk. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and versions follow [Semantic Versioning](https://semver.org/).
 
+## [0.1.1] - 2026-12-02
+
+### Fixed
+
+- **Crash on entering the Otherside ("Feature order cycle found").** The Otherside places the biomes of three mods,
+  and some of them share features. When another mod or a data pack added a feature to some Otherside biomes in a
+  different position from where other Otherside biomes list it, no single feature order fitted every biome and the
+  first Otherside chunk crashed the game. All the Sculk now builds an order that sets aside only the conflicting
+  pair: every feature still generates, and the pair is named in the log and by `/allthesculk status`. Worlds without
+  such a conflict generate exactly as before, and other dimensions are not affected. A world that crashed this way
+  loads and generates normally after updating.
+- **Dormant Shadow Core could become impossible to finish.** A full stack of one trophy kind filled every place, after
+  which the core refused the other kinds it still needed. Each missing kind now keeps a place (with the default
+  settings, one kind fills at most 13 of the 16), and a core already stuck this way accepts the missing kinds again.
+- **JEI text was cut off.** The Otherside Portal page dropped its instruction ("Use the key on the frame. Reusable."),
+  and longer descriptions on the Boss Encounters, Boss Renewal and Material Equalization pages ran past their box.
+  Each page now grows to fit its text.
+- The Echoing Lure's tooltip read a server setting without a fallback. Where server settings are not loaded it now
+  shows the default ripening time, like the other renewal items.
+- Pending portal crossings, pending dormant-core placements and the list of loaded Golem cores are cleared when a
+  server stops, so nothing carries over from one single-player world to the next.
+
+### Changed
+
+- `/allthesculk status` also reports the Otherside's feature order: consistent, or the pairs that were set aside.
+- A Dormant Shadow Core that is offered more of a kind it already has, while other kinds are missing, says how many
+  more kinds it needs.
+
 ## [0.1.0] - 2026-12-02
 
 First release, for Minecraft 1.20.1 and Forge 47.1.3+, with Deeper and Darker 1.3.3, Call from the Depths 1.22.1 and

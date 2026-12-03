@@ -36,6 +36,10 @@ public final class AllTheSculkJeiPlugin implements IModPlugin {
     private static IJeiRuntime runtime;
     private static List<JeiRecipes.Material> shownMaterials = List.of();
     private static boolean listening;
+    private Categories.Portal portal;
+    private Categories.Encounter encounter;
+    private Categories.Renewal renewal;
+    private static Categories.Material material;
 
     @Override
     public ResourceLocation getPluginUid() {
@@ -45,15 +49,26 @@ public final class AllTheSculkJeiPlugin implements IModPlugin {
     @Override
     public void registerCategories(IRecipeCategoryRegistration reg) {
         IGuiHelper gui = reg.getJeiHelpers().getGuiHelper();
-        reg.addRecipeCategories(new Categories.Portal(gui), new Categories.Encounter(gui), new Categories.Renewal(gui), new Categories.Material(gui));
+        portal = new Categories.Portal(gui);
+        encounter = new Categories.Encounter(gui);
+        renewal = new Categories.Renewal(gui);
+        material = new Categories.Material(gui);
+        reg.addRecipeCategories(portal, encounter, renewal, material);
     }
 
     @Override
     public void registerRecipes(IRecipeRegistration reg) {
-        reg.addRecipes(Categories.PORTAL, JeiRecipes.portals());
-        reg.addRecipes(Categories.ENCOUNTER, JeiRecipes.encounters());
-        reg.addRecipes(Categories.RENEWAL, JeiRecipes.renewals());
+        List<JeiRecipes.Portal> portals = JeiRecipes.portals();
+        List<JeiRecipes.Encounter> encounters = JeiRecipes.encounters();
+        List<JeiRecipes.Renewal> renewals = JeiRecipes.renewals();
+        portal.measure(portals);
+        encounter.measure(encounters);
+        renewal.measure(renewals);
+        reg.addRecipes(Categories.PORTAL, portals);
+        reg.addRecipes(Categories.ENCOUNTER, encounters);
+        reg.addRecipes(Categories.RENEWAL, renewals);
         shownMaterials = JeiRecipes.materials(currentRecords());
+        material.measure(shownMaterials);
         reg.addRecipes(Categories.MATERIAL, shownMaterials);
 
         info(reg, Upstream.DEPTHS_KEY, "depth");
@@ -111,6 +126,7 @@ public final class AllTheSculkJeiPlugin implements IModPlugin {
                 if (rt == null) return;
                 rt.getRecipeManager().hideRecipes(Categories.MATERIAL, shownMaterials);
                 shownMaterials = JeiRecipes.materials(records);
+                if (material != null) material.measure(shownMaterials);
                 rt.getRecipeManager().addRecipes(Categories.MATERIAL, shownMaterials);
             });
         }

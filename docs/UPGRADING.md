@@ -32,6 +32,12 @@ next load, with the region files that were left in place.
 To keep the old Otherside layout instead, put a data pack with Deeper and Darker's original
 `data/deeperdarker/dimension/otherside.json` above the mod (see `docs/PACK_AUTHORS.md`).
 
+## Updating All the Sculk
+
+Replace the JAR. 0.1.1 needs no world or config changes. A world that crashed on entering the Otherside with "Feature
+order cycle found" loads normally after the update, and a Dormant Shadow Core that refused further trophies accepts
+the kinds it is missing.
+
 ## Upgrading the content mods
 
 The version ranges in `mods.toml` only accept the pinned lines. A different content-mod version needs a re-check:
