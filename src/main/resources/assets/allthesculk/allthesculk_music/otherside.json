@@ -82,6 +82,10 @@
     "callfromthedepth_:ctf8l2n11s": {
       "gain": 1.0,
       "lufs": -17.9
+    },
+    "beyond_deepest_dark:ancient_fallen_boss_music": {
+      "gain": 0.7,
+      "lufs": -15.0
     }
   },
   "pools": [
@@ -240,6 +244,12 @@
       "sound": "",
       "range": 32,
       "priority": 0
+    },
+    {
+      "entity": "beyond_deepest_dark:ancientfallen",
+      "sound": "beyond_deepest_dark:ancient_fallen_boss_music",
+      "range": 72,
+      "priority": 1
     }
   ]
 }

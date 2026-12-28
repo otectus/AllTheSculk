@@ -27,7 +27,6 @@ import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraftforge.registries.ForgeRegistries;
 
-import java.util.HashSet;
 import java.util.Map;
 import java.util.Set;
 import java.util.TreeMap;
@@ -287,7 +286,7 @@ public class DormantCoreBlockEntity extends BlockEntity {
     }
 
     public static Set<BlockPos> golemCores(Level level) {
-        return GOLEM_CORES.getOrDefault(level.dimension(), new HashSet<>());
+        return GOLEM_CORES.getOrDefault(level.dimension(), Set.of());
     }
 
     public static ResourceLocation id(CoreKind kind) {

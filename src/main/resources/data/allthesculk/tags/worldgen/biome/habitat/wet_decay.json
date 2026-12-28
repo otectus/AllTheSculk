@@ -1,9 +1,21 @@
 {
   "replace": false,
   "values": [
-    "callfromthedepth_:skulkswamp",
-    "callfromthedepth_:strongsculkswamp",
-    "callfromthedepth_:deeprot",
-    "sculks_of_arda:radioactive_balsa_forest"
+    {
+      "id": "callfromthedepth_:skulkswamp",
+      "required": false
+    },
+    {
+      "id": "callfromthedepth_:strongsculkswamp",
+      "required": false
+    },
+    {
+      "id": "callfromthedepth_:deeprot",
+      "required": false
+    },
+    {
+      "id": "sculks_of_arda:radioactive_balsa_forest",
+      "required": false
+    }
   ]
 }

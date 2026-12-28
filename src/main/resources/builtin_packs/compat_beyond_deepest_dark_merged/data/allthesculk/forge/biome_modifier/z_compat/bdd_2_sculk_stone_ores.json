@@ -1,0 +1,15 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#allthesculk:otherside/beyond_deepest_dark",
+  "step": "underground_ores",
+  "features": [
+    "deeperdarker:sculk_coal",
+    "deeperdarker:sculk_iron",
+    "deeperdarker:sculk_copper",
+    "deeperdarker:sculk_gold",
+    "deeperdarker:sculk_redstone",
+    "deeperdarker:sculk_emerald",
+    "deeperdarker:sculk_lapis",
+    "deeperdarker:sculk_diamond"
+  ]
+}

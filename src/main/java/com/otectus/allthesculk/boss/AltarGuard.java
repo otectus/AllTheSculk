@@ -27,7 +27,7 @@ public final class AltarGuard {
         BlockPos pos = event.getPos();
         var blockId = ForgeRegistries.BLOCKS.getKey(level.getBlockState(pos).getBlock());
         Boss.byActivator(blockId).filter(b -> b.summonItem != null).ifPresent(boss -> {
-            if (!boss.summonItem.equals(ForgeRegistries.ITEMS.getKey(event.getEntity().getMainHandItem().getItem()))) return;
+            if (!boss.summonItem.equals(ForgeRegistries.ITEMS.getKey(event.getItemStack().getItem()))) return;
             if (!awake(level, pos, boss)) return;
             event.setCanceled(true);
             event.setCancellationResult(InteractionResult.FAIL);
@@ -38,7 +38,7 @@ public final class AltarGuard {
     }
 
     public static boolean awake(Level level, BlockPos pos, Boss boss) {
-        int r = ATSConfig.SUMMON_GUARD_RADIUS.get();
+        int r = ATSConfig.summonGuardRadius();
         return r > 0 && !level.getEntitiesOfClass(LivingEntity.class, new AABB(pos).inflate(r), e -> e.isAlive() && boss.matches(e)).isEmpty();
     }
 }

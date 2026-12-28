@@ -5,6 +5,12 @@ import com.otectus.allthesculk.boss.AltarGuard;
 import com.otectus.allthesculk.boss.ArenaRegrowth;
 import com.otectus.allthesculk.boss.KeyAttunement;
 import com.otectus.allthesculk.boss.StalkerLure;
+import com.otectus.allthesculk.compat.BeyondDeepestDarkCompat;
+import com.otectus.allthesculk.compat.ConditionalPacks;
+import com.otectus.allthesculk.compat.DeepDarkTraderCompat;
+import com.otectus.allthesculk.compat.SpellbooksCompat;
+import com.otectus.allthesculk.compat.WardenCompat;
+import com.otectus.allthesculk.compat.WorldProfileData;
 import com.otectus.allthesculk.content.RetiredItems;
 import com.otectus.allthesculk.command.ATSCommand;
 import com.otectus.allthesculk.diag.Status;
@@ -54,6 +60,7 @@ public final class AllTheSculk {
             }
         });
         modBus.addListener(RetiredItems::onBuildTabs);
+        modBus.addListener(ConditionalPacks::onAddPackFinders);
         Network.register();
 
         IEventBus forge = MinecraftForge.EVENT_BUS;
@@ -65,6 +72,10 @@ public final class AllTheSculk {
         forge.register(ArenaRegrowth.class);
         forge.register(AltarGuard.class);
         forge.register(StalkerLure.class);
+        forge.register(SpellbooksCompat.class);
+        forge.register(DeepDarkTraderCompat.class);
+        forge.register(WardenCompat.class);
+        forge.register(BeyondDeepestDarkCompat.class);
         forge.addListener(Network::onDatapackSync);
         forge.addListener((RegisterCommandsEvent e) -> ATSCommand.register(e.getDispatcher()));
         forge.addListener((AddReloadListenerEvent e) -> e.addListener(MaterialRecords.get()));
@@ -76,6 +87,10 @@ public final class AllTheSculk {
     }
 
     private static void onServerStarted(ServerStartedEvent event) {
+        String profileWarning = WorldProfileData.get(event.getServer()).reconcileAndCheckMismatch();
+        if (profileWarning != null) {
+            LOGGER.warn("[allthesculk] world profile warning: {}", profileWarning);
+        }
         if (!ATSConfig.LOG_DIAGNOSTICS.get()) return;
         Status.Report report = Status.build(event.getServer());
         report.lines().forEach(l -> LOGGER.info("[allthesculk] {}", l));

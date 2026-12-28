@@ -1,0 +1,18 @@
+{
+  "structures": [
+    {
+      "structure": "pv:dungeon_deeperdarker_hard",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 78423248,
+    "spacing": 26,
+    "separation": 12,
+    "exclusion_zone": {
+      "other_set": "pv:dungeon_deeperdarker_sculk",
+      "chunk_count": 6
+    }
+  }
+}

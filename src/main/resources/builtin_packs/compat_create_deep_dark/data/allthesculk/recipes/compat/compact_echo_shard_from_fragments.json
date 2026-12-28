@@ -1,0 +1,48 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    },
+    {
+      "type": "allthesculk:config",
+      "option": "echoShardSplit"
+    }
+  ],
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "item": "callfromthedepth_:echoshardfragment"
+    },
+    {
+      "item": "callfromthedepth_:echoshardfragment"
+    },
+    {
+      "item": "callfromthedepth_:echoshardfragment"
+    },
+    {
+      "item": "callfromthedepth_:echoshardfragment"
+    },
+    {
+      "item": "callfromthedepth_:echoshardfragment"
+    },
+    {
+      "item": "callfromthedepth_:echoshardfragment"
+    },
+    {
+      "item": "callfromthedepth_:echoshardfragment"
+    },
+    {
+      "item": "callfromthedepth_:echoshardfragment"
+    },
+    {
+      "item": "callfromthedepth_:echoshardfragment"
+    }
+  ],
+  "results": [
+    {
+      "item": "minecraft:echo_shard",
+      "count": 1
+    }
+  ]
+}

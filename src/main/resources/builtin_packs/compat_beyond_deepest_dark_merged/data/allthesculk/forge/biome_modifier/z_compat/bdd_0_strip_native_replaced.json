@@ -1,0 +1,19 @@
+{
+  "type": "forge:remove_features",
+  "biomes": "#allthesculk:otherside/beyond_deepest_dark",
+  "steps": "surface_structures",
+  "features": [
+    "beyond_deepest_dark:abondeddebrisspawn",
+    "beyond_deepest_dark:echoorespawn",
+    "beyond_deepest_dark:ironorespawn",
+    "beyond_deepest_dark:goldorespawn",
+    "beyond_deepest_dark:diamondorespawn",
+    "beyond_deepest_dark:lapisorespawn",
+    "beyond_deepest_dark:darksculkfeature",
+    "beyond_deepest_dark:fadedsculkbiomespawn",
+    "beyond_deepest_dark:frozensculkfeature",
+    "beyond_deepest_dark:obscurestonespawn",
+    "beyond_deepest_dark:quietbiomespawnblocks",
+    "beyond_deepest_dark:echopyramids"
+  ]
+}

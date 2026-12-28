@@ -1,0 +1,26 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "P",
+    "T",
+    "P"
+  ],
+  "key": {
+    "P": {
+      "item": "resonant_synthesis:otherside_sheet"
+    },
+    "T": {
+      "item": "create:fluid_tank"
+    }
+  },
+  "result": {
+    "item": "resonant_synthesis:otherside_tank",
+    "count": 1
+  }
+}

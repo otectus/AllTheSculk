@@ -20,7 +20,9 @@ import net.minecraft.world.level.levelgen.Heightmap;
 import net.minecraft.server.level.TicketType;
 import net.minecraft.util.Mth;
 
+import java.util.LinkedHashSet;
 import java.util.Optional;
+import java.util.Set;
 
 /**
  * Otherside portal geometry, validation and safe exit placement.
@@ -166,18 +168,51 @@ public final class OthersidePortals {
 
     /** Deeper and Darker's fallback platform, refused if it would remove any protected block or block entity. */
     private static Optional<BlockPos> forcedPlatform(ServerLevel level, BlockPos target, Direction dir, int width, int height) {
-        int y = Mth.clamp(target.getY(), level.getMinBuildHeight() + 16, level.getMaxBuildHeight() - 20);
-        BlockPos base = new BlockPos(target.getX(), y, target.getZ());
-        if (!level.getWorldBorder().isWithinBounds(base)) return Optional.empty();
+        int minY = level.getMinBuildHeight() + 16;
+        int maxY = level.getMaxBuildHeight() - 20;
+        if (minY > maxY) return Optional.empty();
         Direction across = dir.getClockWise();
+        Set<Integer> ys = new LinkedHashSet<>();
+        ys.add(Mth.clamp(target.getY(), minY, maxY));
+        for (int preferred : new int[]{32, 48, 64, 80, 96}) {
+            if (preferred >= minY && preferred <= maxY) ys.add(preferred);
+        }
+        for (int y = minY; y <= maxY; y += 4) ys.add(y);
+
+        for (int y : ys) {
+            BlockPos base = new BlockPos(target.getX(), y, target.getZ());
+            if (canCarvePlatform(level, base, dir, across, width, height)) {
+                carvePlatform(level, base, dir, across, width, height);
+                return Optional.of(base);
+            }
+        }
+        for (BlockPos.MutableBlockPos col : BlockPos.spiralAround(target, 12, Direction.EAST, Direction.SOUTH)) {
+            if (col.getX() == target.getX() && col.getZ() == target.getZ()) continue;
+            for (int y : ys) {
+                BlockPos base = new BlockPos(col.getX(), y, col.getZ());
+                if (canCarvePlatform(level, base, dir, across, width, height)) {
+                    carvePlatform(level, base, dir, across, width, height);
+                    return Optional.of(base);
+                }
+            }
+        }
+        return Optional.empty();
+    }
+
+    private static boolean canCarvePlatform(ServerLevel level, BlockPos base, Direction dir, Direction across, int width, int height) {
+        if (!level.getWorldBorder().isWithinBounds(base)) return false;
         for (int i = -2; i <= 2; i++) {
             for (int j = -1; j <= width; j++) {
                 for (int k = -1; k <= height + 1; k++) {
                     BlockPos p = base.relative(dir, j).relative(across, i).above(k);
-                    if (isProtected(level, p) || isHazard(level, p)) return Optional.empty();
+                    if (isProtected(level, p) || isHazard(level, p)) return false;
                 }
             }
         }
+        return true;
+    }
+
+    private static void carvePlatform(ServerLevel level, BlockPos base, Direction dir, Direction across, int width, int height) {
         for (int i = -2; i <= 2; i++) {
             for (int j = 0; j < width; j++) {
                 for (int k = -1; k < height; k++) {
@@ -187,7 +222,6 @@ public final class OthersidePortals {
                 }
             }
         }
-        return Optional.of(base);
     }
 
     private static void build(ServerLevel level, BlockPos origin, Direction dir, Direction.Axis axis, int width, int height) {

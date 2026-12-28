@@ -254,8 +254,12 @@ public final class MusicDirector {
     }
 
     private static ResourceLocation pick(MusicProfile.Pool pool) {
-        List<MusicProfile.Entry> choices = pool.tracks().stream().filter(e -> !RECENT.contains(e.sound())).toList();
-        if (choices.isEmpty()) choices = pool.tracks();
+        List<MusicProfile.Entry> available = pool.tracks().stream()
+                .filter(e -> ForgeRegistries.SOUND_EVENTS.containsKey(e.sound()))
+                .toList();
+        if (available.isEmpty()) return null;
+        List<MusicProfile.Entry> choices = available.stream().filter(e -> !RECENT.contains(e.sound())).toList();
+        if (choices.isEmpty()) choices = available;
         int total = choices.stream().mapToInt(MusicProfile.Entry::weight).sum();
         if (total <= 0) return null;
         int r = RANDOM.nextInt(total);

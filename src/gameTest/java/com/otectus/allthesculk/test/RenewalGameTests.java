@@ -236,6 +236,13 @@ public class RenewalGameTests {
         ItemStack key = stack(Boss.AGONY_SOUL.summonItem.toString(), 1);
         use(h, p, C, key);
         h.assertTrue(Upstream.is(p.getMainHandItem(), Boss.AGONY_SOUL.summonItem), "key kept: the summon was refused");
+        // Off-hand boss keys must also be blocked while the boss is awake.
+        p.setItemInHand(InteractionHand.MAIN_HAND, ItemStack.EMPTY);
+        p.setItemInHand(InteractionHand.OFF_HAND, stack(Boss.AGONY_SOUL.summonItem.toString(), 1));
+        BlockPos abs = h.absolutePos(C);
+        p.gameMode.useItemOn(p, h.getLevel(), p.getOffhandItem(), InteractionHand.OFF_HAND,
+                new BlockHitResult(Vec3.atCenterOf(abs), Direction.UP, abs, false));
+        h.assertTrue(Upstream.is(p.getOffhandItem(), Boss.AGONY_SOUL.summonItem), "off-hand key kept: the summon was refused");
         if (boss != null) boss.discard();
         remove(p);
         h.succeed();

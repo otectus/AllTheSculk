@@ -63,14 +63,18 @@ minecraft {
         }
         // Dedicated-server boot check: its own directory so it never shares a world with the client.
         server {
-            workingDirectory project.file(project.findProperty('serverDirectory') ?: 'run-server')
+            workingDirectory project.file(project.findProperty('serverDirectory')
+                    ?: (project.hasProperty('optionalProfile') ? "run-server-${project.property('optionalProfile')}" : 'run-server'))
             args '--nogui'
             if (project.hasProperty('autostopTicks')) property 'allthesculk.autostopTicks', project.property('autostopTicks')
             if (project.hasProperty('devCommands')) property 'allthesculk.devCommands', project.property('devCommands')
+            if (project.hasProperty('optionalProfile')) property 'allthesculk.optionalProfile', project.property('optionalProfile').toString()
         }
         gameTestServer {
-            workingDirectory project.file(project.findProperty('gameTestDirectory') ?: 'run-gametest')
+            workingDirectory project.file(project.findProperty('gameTestDirectory')
+                    ?: (project.hasProperty('optionalProfile') ? "run-gametest-${project.property('optionalProfile')}" : 'run-gametest'))
             property 'allthesculk.examplesDir', file('examples').absolutePath
+            if (project.hasProperty('optionalProfile')) property 'allthesculk.optionalProfile', project.property('optionalProfile').toString()
             mods { allthesculk { source sourceSets.gameTest } }
         }
     }
@@ -94,6 +98,139 @@ repositories {
         name = 'GeckoLib'
         url = 'https://dl.cloudsmith.io/public/geckolib3/geckolib/maven/'
         content { includeGroupByRegex 'software\\.bernie.*' }
+    }
+    if (project.hasProperty('optionalProfile')) {
+        def profileName = project.property('optionalProfile').toString()
+        def profileDirs = [] as Set
+        def profileJars = [
+            dungeons       : ['01_dungeons_dd/dungeons-and-villages-deeper-and-darker-1481113-9049315.jar'],
+            resonant_nocreate: ['02_resonant_synthesis/resonant-synthesis-1374600-8082368.jar',
+                                '_deps/curios/curios-forge-5.14.1+1.20.1.jar'],
+            resonant_create6 : ['02_resonant_synthesis/resonant-synthesis-1374600-8082368.jar',
+                                '_deps/curios/curios-forge-5.14.1+1.20.1.jar',
+                                '_deps/create_60/create/create-1.20.1-6.0.8.jar'],
+            spellbooks_a   : ['03_dd_spellbooks_a/darkermagic-1.4.0-1.20.1-ver.a.jar',
+                              '_deps/irons_spellbooks/irons_spellbooks-1.20.1-3.16.4.jar',
+                              '_deps/irons_lib_2_5/irons_lib-1.20.1-2.5.0.jar',
+                              '_deps/playeranimator/player-animation-lib-forge-1.0.2-rc1+1.20.jar',
+                              '_deps/caelus/caelus-forge-3.2.0+1.20.1.jar',
+                              '_deps/curios/curios-forge-5.14.1+1.20.1.jar'],
+            spellbooks_b   : ['03_dd_spellbooks_b/deeper-and-darker-spellbooks-1432746-9326774.jar',
+                              '_deps/irons_spellbooks/irons_spellbooks-1.20.1-3.16.4.jar',
+                              '_deps/irons_lib_2_5/irons_lib-1.20.1-2.5.0.jar',
+                              '_deps/playeranimator/player-animation-lib-forge-1.0.2-rc1+1.20.jar',
+                              '_deps/caelus/caelus-forge-3.2.0+1.20.1.jar',
+                              '_deps/curios/curios-forge-5.14.1+1.20.1.jar'],
+            cataclysm      : ['04_dd_cataclysm/deeper-and-darker-to-cataclysm-progression-1207952-6973586.jar',
+                              '_deps/cataclysm/lendercataclysm-551586-8193609.jar',
+                              '_deps/lionfishapi/lionfishapi-3.0.jar',
+                              '_deps/curios/curios-forge-5.14.1+1.20.1.jar'],
+            cataclysm_tools: ['04_dd_cataclysm/deeper-and-darker-to-cataclysm-progression-1207952-6973586.jar',
+                              '_deps/cataclysm/lendercataclysm-551586-8193609.jar',
+                              '_deps/lionfishapi/lionfishapi-3.0.jar',
+                              '_deps/curios/curios-forge-5.14.1+1.20.1.jar',
+                              '_deps/cataclysm_tools/cataclysm_tools-2.0.0-forge-1.20.1.jar',
+                              '_deps/cataclysm_weaponery/CataclysmWeaponery2.0-1.20.1.jar'],
+            delight        : ['05_dd_delight/deeper-and-darker-delight-a-farmers-delight-add-on-1836894-9879650.jar',
+                              '_deps/farmersdelight/FarmersDelight-1.20.1-1.3.4.jar',
+                              '_deps/komikans_pantry/komikans-pantry-1836887-9864745.jar'],
+            soul_elytra    : ['06_soul_elytra_cataclysm/deeper-and-darker-soul-elytra-with-cataclysm-1397446-8209747.jar',
+                              '_deps/cataclysm/lendercataclysm-551586-8193609.jar',
+                              '_deps/lionfishapi/lionfishapi-3.0.jar',
+                              '_deps/curios/curios-forge-5.14.1+1.20.1.jar'],
+            emc            : ['07_emc_dd/projecte-emc-for-deeperdarker-1670641-8747445.jar',
+                              '_deps/projecte/projecte-226410-4901949.jar'],
+            adventure_set  : ['01_dungeons_dd/dungeons-and-villages-deeper-and-darker-1481113-9049315.jar',
+                              '02_resonant_synthesis/resonant-synthesis-1374600-8082368.jar',
+                              '03_dd_spellbooks_b/deeper-and-darker-spellbooks-1432746-9326774.jar',
+                              '_deps/irons_spellbooks/irons_spellbooks-1.20.1-3.16.4.jar',
+                              '_deps/irons_lib_2_5/irons_lib-1.20.1-2.5.0.jar',
+                              '_deps/playeranimator/player-animation-lib-forge-1.0.2-rc1+1.20.jar',
+                              '_deps/caelus/caelus-forge-3.2.0+1.20.1.jar',
+                              '_deps/curios/curios-forge-5.14.1+1.20.1.jar'],
+            full_expedition: ['01_dungeons_dd/dungeons-and-villages-deeper-and-darker-1481113-9049315.jar',
+                              '02_resonant_synthesis/resonant-synthesis-1374600-8082368.jar',
+                              '03_dd_spellbooks_b/deeper-and-darker-spellbooks-1432746-9326774.jar',
+                              '04_dd_cataclysm/deeper-and-darker-to-cataclysm-progression-1207952-6973586.jar',
+                              '05_dd_delight/deeper-and-darker-delight-a-farmers-delight-add-on-1836894-9879650.jar',
+                              '06_soul_elytra_cataclysm/deeper-and-darker-soul-elytra-with-cataclysm-1397446-8209747.jar',
+                              '09_create_deep_dark/create-deep-dark-1020173-5868515.jar',
+                              '10_deep_dark_trader/deep-dark-trader-1233118-7697164.jar',
+                              '_deps/curios/curios-forge-5.14.1+1.20.1.jar',
+                              '_deps/create_60/create/create-1.20.1-6.0.8.jar',
+                              '_deps/irons_spellbooks/irons_spellbooks-1.20.1-3.16.4.jar',
+                              '_deps/irons_lib_2_5/irons_lib-1.20.1-2.5.0.jar',
+                              '_deps/playeranimator/player-animation-lib-forge-1.0.2-rc1+1.20.jar',
+                              '_deps/caelus/caelus-forge-3.2.0+1.20.1.jar',
+                              '_deps/cataclysm/lendercataclysm-551586-8193609.jar',
+                              '_deps/lionfishapi/lionfishapi-3.0.jar',
+                              '_deps/farmersdelight/FarmersDelight-1.20.1-1.3.4.jar',
+                              '_deps/komikans_pantry/komikans-pantry-1836887-9864745.jar'],
+            regrowth       : ['08_regrowth/deep-dark-regrowth-827619-5308579.jar'],
+            create_dd_05   : ['09_create_deep_dark/create-deep-dark-1020173-5868515.jar',
+                              '_deps/create_05/create/create-1.20.1-0.5.1.j.jar'],
+            create_dd_60   : ['09_create_deep_dark/create-deep-dark-1020173-5868515.jar',
+                              '_deps/create_60/create/create-1.20.1-6.0.8.jar'],
+            trader         : ['10_deep_dark_trader/deep-dark-trader-1233118-7697164.jar'],
+            trader_delight : ['10_deep_dark_trader/deep-dark-trader-1233118-7697164.jar',
+                              '05_dd_delight/deeper-and-darker-delight-a-farmers-delight-add-on-1836894-9879650.jar',
+                              '_deps/farmersdelight/FarmersDelight-1.20.1-1.3.4.jar',
+                              '_deps/komikans_pantry/komikans-pantry-1836887-9864745.jar'],
+            sculk_horde    : ['11_sculk_horde/sculk-horde-501766-8704762.jar'],
+            super_warden   : ['12_epic_fight_super_warden/epic-fight-super-warden-1272352-7144759.jar',
+                              '_deps/epic_fight_avalon/epic-fight-avalon-1268823-7415398.jar',
+                              '_deps/epicfight_20_13_6/epicfight-forge-20.13.6-1.20.1.jar'],
+            one_warden     : ['13_one_warden/one-warden-for-each-ancient-city-953869-4981393.jar'],
+            warden_reborn  : ['14_warden_reborn/warden-reborn-1609494-10286094.jar'],
+            beyond_unmerged: ['15_beyond_deepest_dark/beyond-deepest-dark-sculk-dimension-1450057-7710516.jar'],
+            beyond_merged  : ['15_beyond_deepest_dark/beyond-deepest-dark-sculk-dimension-1450057-7710516.jar'],
+        ][profileName]
+        if (profileJars == null) {
+            throw new GradleException("Unknown optionalProfile '${profileName}'")
+        }
+        profileJars.each { rel ->
+            def jarFile = file("upstream/optional/${rel}")
+            if (!jarFile.isFile()) throw new GradleException("Missing optional profile jar: ${jarFile}")
+            profileDirs << jarFile.parentFile
+        }
+        flatDir {
+            dirs profileDirs.toList()
+            content { includeGroup 'local' }
+        }
+        ext.selectedOptionalProfileJars = profileJars
+    }
+}
+
+if (project.hasProperty('optionalProfile')) {
+    def activeProfile = project.property('optionalProfile').toString()
+    if (activeProfile == 'beyond_merged' || activeProfile == 'beyond_unmerged') {
+        def enableMerge = (activeProfile == 'beyond_merged')
+        afterEvaluate {
+            tasks.matching { it.name in ['runGameTestServer', 'runServer', 'runClient'] }.configureEach {
+                doFirst {
+                    def dirName = (name == 'runGameTestServer')
+                            ? (project.findProperty('gameTestDirectory') ?: "run-gametest-${activeProfile}")
+                            : (name == 'runServer'
+                                ? (project.findProperty('serverDirectory') ?: "run-server-${activeProfile}")
+                                : 'run')
+                    def cfgFile = project.file("${dirName}/config/allthesculk-common.toml")
+                    cfgFile.parentFile.mkdirs()
+                    if (!cfgFile.exists()) {
+                        cfgFile.setText("[integrations]\n\tenableBeyondDeepestDarkMerge = ${enableMerge}\n", 'UTF-8')
+                    } else {
+                        def txt = cfgFile.getText('UTF-8')
+                        if (txt.contains('enableBeyondDeepestDarkMerge')) {
+                            txt = txt.replaceAll(/(?m)^\s*enableBeyondDeepestDarkMerge\s*=\s*\S+/, "\tenableBeyondDeepestDarkMerge = ${enableMerge}")
+                        } else if (txt.contains('[integrations]')) {
+                            txt = txt.replaceFirst(/\[integrations\]/, "[integrations]\n\tenableBeyondDeepestDarkMerge = ${enableMerge}")
+                        } else {
+                            txt += "\n[integrations]\n\tenableBeyondDeepestDarkMerge = ${enableMerge}\n"
+                        }
+                        cfgFile.setText(txt, 'UTF-8')
+                    }
+                }
+            }
+        }
     }
 }
 
@@ -121,6 +258,16 @@ dependencies {
     upstreamPins deeperdarker_coord
     upstreamPins callfromthedepth_coord
     upstreamPins sculks_of_arda_coord
+
+    if (project.hasProperty('optionalProfile')) {
+        repositories.ext.selectedOptionalProfileJars.each { rel ->
+            def stem = file("upstream/optional/${rel}").name.replaceFirst(/\.jar$/, '')
+            def idx = stem.lastIndexOf('-')
+            def modName = stem.substring(0, idx)
+            def modVer = stem.substring(idx + 1)
+            runtimeOnly fg.deobf("local:${modName}:${modVer}")
+        }
+    }
 }
 
 // Fails the build if any resolved upstream archive differs from the file named in the handoff.

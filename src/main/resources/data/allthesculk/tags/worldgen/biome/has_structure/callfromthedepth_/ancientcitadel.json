@@ -4,9 +4,21 @@
     "#allthesculk:habitat/open_ground",
     "#allthesculk:habitat/temperate_woods",
     "#allthesculk:habitat/soul_and_heat",
-    "callfromthedepth_:deepforest",
-    "callfromthedepth_:deepdepth",
-    "callfromthedepth_:deeprot",
-    "callfromthedepth_:lostsoulsbiome"
+    {
+      "id": "callfromthedepth_:deepforest",
+      "required": false
+    },
+    {
+      "id": "callfromthedepth_:deepdepth",
+      "required": false
+    },
+    {
+      "id": "callfromthedepth_:deeprot",
+      "required": false
+    },
+    {
+      "id": "callfromthedepth_:lostsoulsbiome",
+      "required": false
+    }
   ]
 }

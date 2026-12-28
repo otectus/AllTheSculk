@@ -4,6 +4,7 @@ import com.google.common.base.Suppliers;
 import com.mojang.serialization.Codec;
 import com.mojang.serialization.codecs.RecordCodecBuilder;
 import com.otectus.allthesculk.ATSConfig;
+import com.otectus.allthesculk.compat.Integrations;
 import it.unimi.dsi.fastutil.objects.ObjectArrayList;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.ItemStack;
@@ -23,19 +24,34 @@ import java.util.function.Supplier;
  */
 public final class AddTableModifier extends LootModifier {
     public static final Supplier<Codec<AddTableModifier>> CODEC = Suppliers.memoize(() -> RecordCodecBuilder.create(i ->
-            codecStart(i).and(ResourceLocation.CODEC.fieldOf("table").forGetter(m -> m.table))
+            codecStart(i)
+                    .and(ResourceLocation.CODEC.fieldOf("table").forGetter(m -> m.table))
+                    .and(Codec.STRING.optionalFieldOf("chance_config", "").forGetter(m -> m.chanceConfig))
                     .apply(i, AddTableModifier::new)));
 
     private final ResourceLocation table;
+    private final String chanceConfig;
 
     public AddTableModifier(LootItemCondition[] conditions, ResourceLocation table) {
+        this(conditions, table, "");
+    }
+
+    public AddTableModifier(LootItemCondition[] conditions, ResourceLocation table, String chanceConfig) {
         super(conditions);
         this.table = table;
+        this.chanceConfig = chanceConfig == null ? "" : chanceConfig;
     }
 
     @Override
     protected @NotNull ObjectArrayList<ItemStack> doApply(ObjectArrayList<ItemStack> loot, LootContext context) {
-        if (!ATSConfig.BONUS_LOOT.get()) return loot;
+        if ("dungeons_regional_supply".equals(chanceConfig)) {
+            if (!Integrations.Entry.DUNGEONS_AND_VILLAGES.isActive()) return loot;
+            if (context.getRandom().nextDouble() >= ATSConfig.dungeonsRegionalSupplyChance()) return loot;
+        } else if ("regrowth_ecological_bridge".equals(chanceConfig)) {
+            if (!Integrations.Entry.REGROWTH.isActive() || !ATSConfig.regrowthEcologicalBridge()) return loot;
+        } else if (!ATSConfig.BONUS_LOOT.get()) {
+            return loot;
+        }
         context.getResolver().getLootTable(table).getRandomItemsRaw(context, loot::add);
         return loot;
     }

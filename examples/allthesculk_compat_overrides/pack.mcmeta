@@ -1,0 +1,6 @@
+{
+  "pack": {
+    "pack_format": 15,
+    "description": "All the Sculk 0.3.0 compat overrides (dungeon supplies, disabled Regrowth collectibles, extended Sculk Horde allies)"
+  }
+}

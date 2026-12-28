@@ -3,9 +3,21 @@
   "values": [
     "#allthesculk:habitat/open_ground",
     "#allthesculk:habitat/temperate_woods",
-    "callfromthedepth_:deepmagma",
-    "callfromthedepth_:deepdepth",
-    "callfromthedepth_:deepforest",
-    "callfromthedepth_:deeprot"
+    {
+      "id": "callfromthedepth_:deepmagma",
+      "required": false
+    },
+    {
+      "id": "callfromthedepth_:deepdepth",
+      "required": false
+    },
+    {
+      "id": "callfromthedepth_:deepforest",
+      "required": false
+    },
+    {
+      "id": "callfromthedepth_:deeprot",
+      "required": false
+    }
   ]
 }

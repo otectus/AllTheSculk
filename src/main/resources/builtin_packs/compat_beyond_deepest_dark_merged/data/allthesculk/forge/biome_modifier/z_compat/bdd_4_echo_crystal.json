@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "beyond_deepest_dark:echocaverns",
+  "step": "underground_ores",
+  "features": "allthesculk:compat/bdd_echo_crystal"
+}

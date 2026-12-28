@@ -1,0 +1,10 @@
+{
+  "type": "allthesculk:add_table",
+  "conditions": [
+    {
+      "condition": "forge:loot_table_id",
+      "loot_table_id": "minecraft:chests/rare"
+    }
+  ],
+  "table": "allthesculk:compat/delight_kitchen_supplies"
+}

@@ -4,6 +4,7 @@ import com.mojang.brigadier.tree.CommandNode;
 import com.otectus.allthesculk.ATSConfig;
 import com.otectus.allthesculk.AllTheSculk;
 import com.otectus.allthesculk.Upstream;
+import com.otectus.allthesculk.compat.BeyondDeepestDarkCompat;
 import net.minecraft.ChatFormatting;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.registries.Registries;
@@ -22,6 +23,7 @@ import net.minecraft.world.level.storage.LevelResource;
 import net.minecraft.world.phys.Vec3;
 import net.minecraftforge.event.RegisterCommandsEvent;
 import net.minecraftforge.event.entity.player.PlayerEvent;
+import net.minecraftforge.event.server.ServerStoppedEvent;
 import net.minecraftforge.eventbus.api.EventPriority;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 
@@ -66,7 +68,8 @@ public final class DonorDimensions {
     }
 
     public static boolean inDonor(Player player) {
-        return Upstream.DONOR_DIMENSIONS.contains(player.level().dimension());
+        return Upstream.DONOR_DIMENSIONS.contains(player.level().dimension())
+                || BeyondDeepestDarkCompat.isInLegacyMergedDimension(player);
     }
 
     @SubscribeEvent(priority = EventPriority.LOWEST)
@@ -92,6 +95,11 @@ public final class DonorDimensions {
     }
 
     @SubscribeEvent
+    public static void onServerStopped(ServerStoppedEvent event) {
+        REMOVED_THIS_SESSION.clear();
+    }
+
+    @SubscribeEvent
     public static void onLogin(PlayerEvent.PlayerLoggedInEvent event) {
         if (!(event.getEntity() instanceof ServerPlayer player)) return;
         if (removing()) {
@@ -101,7 +109,9 @@ public final class DonorDimensions {
                         .withStyle(ChatFormatting.GOLD));
                 AllTheSculk.LOGGER.info("[allthesculk] moved {} out of removed dimension {} to {}", player.getGameProfile().getName(), dim, to);
             });
-        } else if (inDonor(player) && ATSConfig.SEAL_DONOR_PORTALS.get()) {
+        }
+        if ((!removing() && Upstream.DONOR_DIMENSIONS.contains(player.level().dimension()) && ATSConfig.SEAL_DONOR_PORTALS.get())
+                || BeyondDeepestDarkCompat.isInLegacyMergedDimension(player)) {
             player.sendSystemMessage(Component.translatable("message.allthesculk.in_donor_dimension",
                     player.level().dimension().location().toString()).withStyle(ChatFormatting.GOLD));
         }

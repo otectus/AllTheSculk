@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "deep_dark_regrowth:stalker",
+      "required": false
+    }
+  ]
+}

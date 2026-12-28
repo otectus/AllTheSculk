@@ -1,0 +1,18 @@
+{
+  "structures": [
+    {
+      "structure": "pv:dungeon_deeperdarker_sculk",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 48645418,
+    "spacing": 32,
+    "separation": 16,
+    "exclusion_zone": {
+      "other_set": "deeperdarker:ancient_temple",
+      "chunk_count": 6
+    }
+  }
+}

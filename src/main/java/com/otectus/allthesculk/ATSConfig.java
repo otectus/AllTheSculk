@@ -1,6 +1,13 @@
 package com.otectus.allthesculk;
 
+import com.electronwill.nightconfig.core.file.CommentedFileConfig;
 import net.minecraftforge.common.ForgeConfigSpec;
+import net.minecraftforge.fml.loading.FMLPaths;
+
+import java.nio.file.Files;
+import java.nio.file.Path;
+import java.util.List;
+import java.util.Locale;
 
 /**
  * Three specs. COMMON is read while data packs and worlds load (recipe conditions, which dimensions exist), before a
@@ -22,6 +29,26 @@ public final class ATSConfig {
     public static final ForgeConfigSpec.BooleanValue BONUS_LOOT;
     // COMMON: world loading
     public static final ForgeConfigSpec.BooleanValue REMOVE_DONOR_DIMENSIONS;
+
+    // COMMON: optional mod integrations
+    public static final ForgeConfigSpec.BooleanValue ENABLE_DUNGEONS_AND_VILLAGES;
+    public static final ForgeConfigSpec.DoubleValue DUNGEONS_REGIONAL_SUPPLY_CHANCE;
+    public static final ForgeConfigSpec.BooleanValue ENABLE_RESONANT_SYNTHESIS;
+    public static final ForgeConfigSpec.BooleanValue ENABLE_SPELLBOOKS;
+    public static final ForgeConfigSpec.BooleanValue ENABLE_CATACLYSM_PROGRESSION;
+    public static final ForgeConfigSpec.BooleanValue CATACLYSM_DETERMINISTIC_NETHERITE_REMOVAL;
+    public static final ForgeConfigSpec.BooleanValue ENABLE_DELIGHT;
+    public static final ForgeConfigSpec.BooleanValue ENABLE_SOUL_ELYTRA_FUSION;
+    public static final ForgeConfigSpec.BooleanValue ENABLE_EMC_GUARD;
+    public static final ForgeConfigSpec.ConfigValue<String> EMC_POLICY;
+    public static final ForgeConfigSpec.BooleanValue ENABLE_REGROWTH;
+    public static final ForgeConfigSpec.BooleanValue REGROWTH_ECOLOGICAL_BRIDGE;
+    public static final ForgeConfigSpec.BooleanValue ENABLE_CREATE_DEEP_DARK;
+    public static final ForgeConfigSpec.BooleanValue ENABLE_DEEP_DARK_TRADER;
+    public static final ForgeConfigSpec.BooleanValue ENABLE_SCULK_HORDE;
+    public static final ForgeConfigSpec.BooleanValue ENABLE_WARDEN_COMPAT;
+    public static final ForgeConfigSpec.BooleanValue ENABLE_BEYOND_DEEPEST_DARK_MERGE;
+    public static final ForgeConfigSpec.BooleanValue BEYOND_DEEPEST_DARK_ALLOW_PROFILE_UPGRADE;
 
     // SERVER: portal and travel policy
     public static final ForgeConfigSpec.BooleanValue KEY_CONSUMES_DURABILITY;
@@ -72,6 +99,46 @@ public final class ATSConfig {
                         "Their region files stay on disk; players saved there are moved to their respawn point or the world spawn.",
                         "Set false to keep them registered (sealed, operator access only). Takes effect on the next world load.")
                 .define("removeDonorDimensions", true);
+        common.pop();
+        common.comment("Optional mod integrations (0.3.0). Auto-activate only when their external mods are installed,",
+                "except merged Beyond Deepest Dark expansion which is opt-in (false by default).")
+              .push("integrations");
+        ENABLE_DUNGEONS_AND_VILLAGES = common.comment("Adapt Dungeons and Villages: Deeper and Darker dungeon placement to the integrated Otherside and add one optional regional supply roll.")
+                .define("enableDungeonsAndVillages", true);
+        DUNGEONS_REGIONAL_SUPPLY_CHANCE = common.comment("Chance (0.0 to 1.0) per qualifying dungeon supply chest for All the Sculk's small regional supply roll.")
+                .defineInRange("dungeonsRegionalSupplyChance", 0.35, 0.0, 1.0);
+        ENABLE_RESONANT_SYNTHESIS = common.comment("Extend Resonant Synthesis Otherside ores to compatible Call/Arda sculk stone habitats while keeping gloomslate and crystal deposits local.")
+                .define("enableResonantSynthesis", true);
+        ENABLE_SPELLBOOKS = common.comment("Adapt Deeper and Darker: Spellbooks Otherside ruin placement, summon/owner combat credit guards, and library hints.")
+                .define("enableSpellbooks", true);
+        ENABLE_CATACLYSM_PROGRESSION = common.comment("Integrate Deeper and Darker to Cataclysm Progression alongside All the Sculk without cross-wiring Resonant gear.")
+                .define("enableCataclysmProgression", true);
+        CATACLYSM_DETERMINISTIC_NETHERITE_REMOVAL = common.comment("Repair and enforce deterministic removal of verified direct Netherite -> Ignitium/Cursium bypass recipes when Cataclysm Progression is active. Set false to defer completely to upstream.")
+                .define("cataclysmDeterministicNetheriteRemoval", true);
+        ENABLE_DELIGHT = common.comment("Integrate Deeper and Darker Delight regional kitchen supply rolls, shard-to-stew hints, and stealth coordination.")
+                .define("enableDelight", true);
+        ENABLE_SOUL_ELYTRA_FUSION = common.comment("Integrate Deeper and Darker Soul Elytra with Cataclysm Ignitium Chestplate Fusion discovery hints and checks.")
+                .define("enableSoulElytraFusion", true);
+        ENABLE_EMC_GUARD = common.comment("Enable progression protection when EMC for Deeper and Darker and ProjectE are present.")
+                .define("enableEmcGuard", true);
+        EMC_POLICY = common.comment("EMC policy when EMC for Deeper and Darker is present: PROTECTED strips/blocks Heart, key, retired igniter, cores, spawners, templates, and boss keys; PASSTHROUGH defers cleanly to upstream values.")
+                .defineInList("emcPolicy", "PROTECTED", List.of("PROTECTED", "PASSTHROUGH"));
+        ENABLE_REGROWTH = common.comment("Enable Deep Dark: Regrowth compatibility (Stalker isolation, Deep Dark/Overworld safety, optional non-spreading flora loot).")
+                .define("enableRegrowth", true);
+        REGROWTH_ECOLOGICAL_BRIDGE = common.comment("When Deep Dark: Regrowth is active, include a conservative non-spreading ecological collectible in selected wet-decay or fungal supply loot.")
+                .define("regrowthEcologicalBridge", true);
+        ENABLE_CREATE_DEEP_DARK = common.comment("Enable Create: Deep Dark compatibility (conditional 9 Echo Shard Fragments <-> 1 Echo Shard lossless reassembly, yield verification).")
+                .define("enableCreateDeepDark", true);
+        ENABLE_DEEP_DARK_TRADER = common.comment("Enable Deep Dark Trader compatibility (weighted safe local trades added to Deep Dark Trader).")
+                .define("enableDeepDarkTrader", true);
+        ENABLE_SCULK_HORDE = common.comment("Enable Sculk Horde compatibility (explicit Call/Arda faction mapping and non-aggressive portal/altar protection).")
+                .define("enableSculkHorde", true);
+        ENABLE_WARDEN_COMPAT = common.comment("Enable Warden compatibility guards for Super Warden, One Warden For Each Ancient City, and Warden Reborn.")
+                .define("enableWardenCompat", true);
+        ENABLE_BEYOND_DEEPEST_DARK_MERGE = common.comment("Separately switchable world expansion: merge Beyond Deepest Dark into All the Sculk's Otherside climate grid. Default OFF; keep false on existing unmerged saves unless explicitly backed up and upgrading.")
+                .define("enableBeyondDeepestDarkMerge", false);
+        BEYOND_DEEPEST_DARK_ALLOW_PROFILE_UPGRADE = common.comment("Explicit opt-in allowing an existing unmerged save to upgrade when enableBeyondDeepestDarkMerge is true.")
+                .define("beyondDeepestDarkAllowProfileUpgrade", false);
         common.pop();
         COMMON_SPEC = common.build();
 
@@ -133,6 +200,95 @@ public final class ATSConfig {
             return REMOVE_DONOR_DIMENSIONS.get();
         } catch (IllegalStateException notLoaded) {
             return true;
+        }
+    }
+
+    /** Safe server-config accessor for dual-sided events; falls back to false if server config is not loaded. */
+    public static boolean heartIgnites() {
+        try {
+            return HEART_IGNITES.get();
+        } catch (IllegalStateException notLoaded) {
+            return false;
+        }
+    }
+
+    /** Safe server-config accessor for dual-sided events; falls back to 96 if server config is not loaded. */
+    public static int summonGuardRadius() {
+        try {
+            return SUMMON_GUARD_RADIUS.get();
+        } catch (IllegalStateException notLoaded) {
+            return 96;
+        }
+    }
+
+    /** Reads a COMMON boolean safely even during early AddPackFindersEvent before Forge finishes loading specs. */
+    public static boolean safeCommonBool(ForgeConfigSpec.BooleanValue value, String... tomlPath) {
+        try {
+            if (COMMON_SPEC.isLoaded()) return value.get();
+        } catch (IllegalStateException ignored) {}
+        Object early = readEarlyCommonValue(tomlPath);
+        return early instanceof Boolean b ? b : value.getDefault();
+    }
+
+    /** Reads a COMMON string safely even during early pack setup. */
+    public static String safeCommonString(ForgeConfigSpec.ConfigValue<String> value, String... tomlPath) {
+        try {
+            if (COMMON_SPEC.isLoaded()) return value.get();
+        } catch (IllegalStateException ignored) {}
+        Object early = readEarlyCommonValue(tomlPath);
+        return early instanceof String s ? s : value.getDefault();
+    }
+
+    public static String emcPolicy() {
+        String raw = safeCommonString(EMC_POLICY, "integrations", "emcPolicy");
+        return "PASSTHROUGH".equalsIgnoreCase(raw) ? "PASSTHROUGH" : "PROTECTED";
+    }
+
+    public static boolean isProtectedEmcPolicy() {
+        return safeCommonBool(ENABLE_EMC_GUARD, "integrations", "enableEmcGuard")
+                && "PROTECTED".equalsIgnoreCase(emcPolicy());
+    }
+
+    private static volatile Double dungeonsRegionalSupplyChanceOverride;
+    private static volatile Boolean regrowthEcologicalBridgeOverride;
+
+    /** GameTest-only runtime override for {@link #dungeonsRegionalSupplyChance()} avoiding disk TOML autosave races. */
+    public static void setDungeonsRegionalSupplyChanceOverride(Double value) {
+        dungeonsRegionalSupplyChanceOverride = value;
+    }
+
+    /** GameTest-only runtime override for {@link #regrowthEcologicalBridge()} avoiding disk TOML autosave races. */
+    public static void setRegrowthEcologicalBridgeOverride(Boolean value) {
+        regrowthEcologicalBridgeOverride = value;
+    }
+
+    public static double dungeonsRegionalSupplyChance() {
+        Double override = dungeonsRegionalSupplyChanceOverride;
+        if (override != null) return override;
+        try {
+            return DUNGEONS_REGIONAL_SUPPLY_CHANCE.get();
+        } catch (IllegalStateException notLoaded) {
+            return DUNGEONS_REGIONAL_SUPPLY_CHANCE.getDefault();
+        }
+    }
+
+    public static boolean regrowthEcologicalBridge() {
+        Boolean override = regrowthEcologicalBridgeOverride;
+        if (override != null) return override;
+        return safeCommonBool(REGROWTH_ECOLOGICAL_BRIDGE, "integrations", "regrowthEcologicalBridge");
+    }
+
+    private static Object readEarlyCommonValue(String... path) {
+        if (path == null || path.length == 0) return null;
+        try {
+            Path file = FMLPaths.CONFIGDIR.get().resolve(AllTheSculk.MOD_ID + "-common.toml");
+            if (!Files.isRegularFile(file)) return null;
+            try (CommentedFileConfig cfg = CommentedFileConfig.of(file)) {
+                cfg.load();
+                return cfg.get(List.of(path));
+            }
+        } catch (Exception ignored) {
+            return null;
         }
     }
 }

@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "deeperdarker:deeplands",
+      "required": false
+    },
+    "#allthesculk:habitat/open_ground",
+    "#allthesculk:habitat/crystal_fungal_caverns"
+  ]
+}

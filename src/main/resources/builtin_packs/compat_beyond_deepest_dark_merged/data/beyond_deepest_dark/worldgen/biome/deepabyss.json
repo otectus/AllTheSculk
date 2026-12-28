@@ -1,0 +1,59 @@
+{
+  "has_precipitation": true,
+  "temperature": -0.1,
+  "downfall": 1.0,
+  "effects": {
+    "ambient_sound": "beyond_deepest_dark:dark_beyond_ambient_1",
+    "music": {
+      "sound": "beyond_deepest_dark:dark_light_music",
+      "min_delay": 12000,
+      "max_delay": 24000,
+      "replace_current_music": true
+    },
+    "particle": {
+      "options": {
+        "type": "beyond_deepest_dark:sculkspores"
+      },
+      "probability": 0.04
+    },
+    "foliage_color": 10387789,
+    "grass_color": 9470285,
+    "sky_color": -15132365,
+    "fog_color": -15132365,
+    "water_color": -15132365,
+    "water_fog_color": 329011
+  },
+  "spawners": {
+    "monster": [],
+    "creature": [],
+    "ambient": [],
+    "axolotls": [],
+    "underground_water_creature": [],
+    "water_creature": [],
+    "water_ambient": [],
+    "misc": []
+  },
+  "spawn_costs": {},
+  "carvers": {
+    "air": [
+      "deeperdarker:cave"
+    ]
+  },
+  "features": [
+    [],
+    [
+      "minecraft:lake_lava_underground"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [
+      "minecraft:sculk_vein"
+    ],
+    [],
+    [],
+    [],
+    []
+  ]
+}

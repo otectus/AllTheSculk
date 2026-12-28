@@ -26,6 +26,7 @@ import net.minecraft.world.phys.Vec3;
 import net.minecraftforge.common.util.ITeleporter;
 import net.minecraftforge.event.TickEvent;
 import net.minecraftforge.event.entity.EntityTravelToDimensionEvent;
+import net.minecraftforge.event.entity.player.PlayerEvent;
 import net.minecraftforge.event.server.ServerStoppedEvent;
 import net.minecraftforge.eventbus.api.EventPriority;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
@@ -133,6 +134,14 @@ public final class PortalTravel {
         reentry = false;
     }
 
+    /** Any player arriving in the Otherside (even through a portal opened by someone else) completes the route step. */
+    @SubscribeEvent
+    public static void onPlayerChangedDimension(PlayerEvent.PlayerChangedDimensionEvent event) {
+        if (event.getEntity() instanceof ServerPlayer player && event.getTo().equals(Upstream.OTHERSIDE)) {
+            Feedback.award(player, "route/open_the_way", "opened");
+        }
+    }
+
     private static void cross(MinecraftServer server, Pending p) {
         Entity entity = p.entity();
         ServerLevel src = (ServerLevel) entity.level();
@@ -191,8 +200,9 @@ public final class PortalTravel {
         if (moved == null) return;
         moved.setPortalCooldown();
         links.recordCrossing(srcKey, destKey);
-        if (entity instanceof ServerPlayer player && dest.dimension().equals(Upstream.OTHERSIDE)) {
+        if (moved instanceof ServerPlayer player && dest.dimension().equals(Upstream.OTHERSIDE)) {
             links.recordAnchor(player.getUUID(), srcKey, destKey);
+            Feedback.award(player, "route/open_the_way", "opened");
         }
     }
 

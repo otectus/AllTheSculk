@@ -1,0 +1,22 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "resonant_synthesis:deeper_shaft"
+    },
+    {
+      "item": "deeperdarker:echo_planks"
+    }
+  ],
+  "result": {
+    "item": "resonant_synthesis:deeper_cogwheel",
+    "count": 1
+  }
+}

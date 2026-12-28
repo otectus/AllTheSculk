@@ -1,0 +1,38 @@
+{
+  "replace": true,
+  "comment": "All the Sculk PROTECTED EMC policy: keeps ordinary D&D material values and removes progression skips (Heart, Ancient Vase, Warden template).",
+  "values": {
+    "before": {
+      "deeperdarker:echo_soil": 1,
+      "deeperdarker:cobbled_gloomslate": 2,
+      "deeperdarker:cobbled_sculk_stone": 2,
+      "deeperdarker:blooming_sculk_stone": 4,
+      "deeperdarker:gloomy_grass": 1,
+      "deeperdarker:glowing_grass": 1,
+      "deeperdarker:glowing_roots": 1,
+      "deeperdarker:sculk_tendrils": 4,
+      "deeperdarker:sculk_vines": 4,
+      "deeperdarker:gloomy_sculk": 16,
+      "deeperdarker:gloomy_geyser": 16,
+      "deeperdarker:bloom_berries": 16,
+      "deeperdarker:glowing_flowers": 16,
+      "deeperdarker:ice_lily": 16,
+      "deeperdarker:gloomy_cactus": 16,
+      "deeperdarker:blooming_moss_block": 12,
+      "deeperdarker:sculk_gleam": 8,
+      "deeperdarker:grime_ball": 16,
+      "deeperdarker:sculk_bone": 144,
+      "deeperdarker:soul_dust": 192,
+      "deeperdarker:crystallized_amber": 32,
+      "deeperdarker:sculk_jaw": 64,
+      "deeperdarker:sculk_transmitter": 512,
+      "deeperdarker:soul_crystal": 512,
+      "deeperdarker:resonarium": 768,
+      "deeperdarker:warden_carapace": 1024,
+      "deeperdarker:blooming_stem": 32,
+      "deeperdarker:stripped_blooming_stem": 32,
+      "deeperdarker:echo_log": 32,
+      "deeperdarker:stripped_echo_log": 32
+    }
+  }
+}

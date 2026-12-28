@@ -17,14 +17,18 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 EXTRACT = ROOT / '.extract'
 OUT = ROOT / 'src' / 'main' / 'resources'
 DATA = OUT / 'data'
+BUILTIN = OUT / 'builtin_packs'
 
 DD, CALL, ARDA, ATS = 'deeperdarker', 'callfromthedepth_', 'sculks_of_arda', 'allthesculk'
+RS, DDC = 'resonant_synthesis', 'deeper_and_darker_to_cataclysm'  # migrated into builtin_packs/
 
 OWNED = [
     DATA / ATS, DATA / DD, DATA / CALL, DATA / ARDA, DATA / 'minecraft', DATA / 'forge',
+    BUILTIN,
     OUT / 'assets' / ATS / 'lang', OUT / 'assets' / ATS / 'models', OUT / 'assets' / ATS / 'blockstates',
     OUT / 'assets' / ATS / 'textures', OUT / 'assets' / ATS / 'allthesculk_music',
 ]
+LEGACY_OWNED = [DATA / RS, DATA / DDC]
 
 WRITTEN = []
 
@@ -42,6 +46,14 @@ def write(rel, obj):
     p.parent.mkdir(parents=True, exist_ok=True)
     p.write_text(json.dumps(obj, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
     WRITTEN.append(rel)
+
+
+def bp_meta(pack_id, description):
+    write(f'builtin_packs/{pack_id}/pack.mcmeta', {'pack': {'description': description, 'pack_format': 15}})
+
+
+def bp(pack_id, ns, kind, path, obj):
+    write(f'builtin_packs/{pack_id}/data/{ns}/{kind}/{path}.json', obj)
 
 
 def d(ns, kind, path, obj):
@@ -86,13 +98,21 @@ GRID = [
 assert sorted(set(sum(GRID, []))) == sorted(ALL), 'all 21 biomes appear in the climate grid'
 
 
+def opt_tag(values):
+    out = []
+    for v in values:
+        ns = v.lstrip('#').split(':')[0]
+        out.append(v if ns in ('minecraft', ATS) else {'id': v, 'required': False})
+    return out
+
+
 def tags_biomes():
-    d(ATS, 'tags/worldgen/biome', 'otherside', {'replace': False, 'values': ALL})
+    d(ATS, 'tags/worldgen/biome', 'otherside', {'replace': False, 'values': opt_tag(ALL)})
     for fam, lst in (('deeperdarker', DD_BIOMES), ('callfromthedepth', CALL_BIOMES), ('sculks_of_arda', ARDA_BIOMES)):
         ns = {'deeperdarker': DD, 'callfromthedepth': CALL, 'sculks_of_arda': ARDA}[fam]
-        d(ATS, 'tags/worldgen/biome', f'otherside/{fam}', {'replace': False, 'values': [f'{ns}:{b}' for b in lst]})
+        d(ATS, 'tags/worldgen/biome', f'otherside/{fam}', {'replace': False, 'values': opt_tag([f'{ns}:{b}' for b in lst])})
     for h, lst in HABITATS.items():
-        d(ATS, 'tags/worldgen/biome', f'habitat/{h}', {'replace': False, 'values': lst})
+        d(ATS, 'tags/worldgen/biome', f'habitat/{h}', {'replace': False, 'values': opt_tag(lst)})
     # Deeper and Darker's Ancient Temple: deeplands only upstream (~28% of the unmodified Otherside, measured).
     # Adding its open-ground neighbours keeps the same host share (7 of 25 climate cells = 28%).
     d(DD, 'tags/worldgen/biome', 'has_structure/ancient_temple', {'replace': False, 'values': [f'#{ATS}:habitat/open_ground']})
@@ -157,7 +177,7 @@ SURFACES = {
 }
 
 
-def noise_settings():
+def build_otherside_noise_settings(extra_surfaces=()):
     ns = upstream('deeperdarker', DD, 'worldgen/noise_settings', 'otherside')
     rules = ns['surface_rule']['sequence']
     assert rules[0]['then_run']['result_state']['Name'] == 'minecraft:bedrock' and len(rules) == 7
@@ -172,8 +192,17 @@ def noise_settings():
         cond({'type': 'minecraft:noise_threshold', 'noise': 'minecraft:surface', 'min_threshold': -0.25, 'max_threshold': 0.25},
              block(f'{CALL}:lostsoulssand')),
         block(f'{CALL}:lostsoulssoil')))))
+    for biome, (top, under) in extra_surfaces:
+        parts = [cond(floor(False), block(top))]
+        if under:
+            parts.append(cond(floor(True), block(under)))
+        added.append(when_biome([biome], seq(*parts)))
     ns['surface_rule']['sequence'] = rules[:2] + added + rules[2:]
-    d(DD, 'worldgen/noise_settings', 'otherside', ns)
+    return ns
+
+
+def noise_settings():
+    d(DD, 'worldgen/noise_settings', 'otherside', build_otherside_noise_settings())
 
 
 # ---------------------------------------------------------------------------------------------------------------
@@ -202,22 +231,27 @@ def arda_ambience():
         eff['ambient_sound'] = loop
         eff['mood_sound'] = {'sound': f'{DD}:ambient.otherside.additions', 'tick_delay': 6000, 'block_search_extent': 8, 'offset': 2.0}
         eff['music'] = {'sound': ARDA_FALLBACK_MUSIC[b], 'min_delay': 12000, 'max_delay': 24000, 'replace_current_music': False}
+        # Overworld carvers target #minecraft:overworld_carver_replaceables and cannot carve sculk_stone.
+        biome['carvers'] = {'air': [f'{DD}:cave']}
         d(ARDA, 'worldgen/biome', b, biome)
 
 
 def repairs():
-    # strongsculkswamp: trailing comma after minecraft:ore_copper made the whole feature list fail to decode.
-    b = lenient(EXTRACT / 'callfromthedepth' / 'data' / CALL / 'worldgen' / 'biome' / 'strongsculkswamp.json')
-    b['features'] = [[f for f in step if f] if isinstance(step, list) else step for step in b['features']]
-    d(CALL, 'worldgen/biome', 'strongsculkswamp', b)
-    # deepamethistforest: callfromthedepth_:sculkcreeper is not registered (the defaulted entity registry would
-    # resolve it to a pig). Arda's registered sculk creeper takes its place at a moderate weight.
-    b = upstream('callfromthedepth', CALL, 'worldgen/biome', 'deepamethistforest')
-    b['spawners']['monster'] = [{'type': f'{ARDA}:sculk_creeper', 'weight': 8, 'minCount': 1, 'maxCount': 2}]
-    # Its music names callfromthedepth_:memories_pain, which Call never registers; Call's registered track is "memory".
-    assert b['effects']['music']['sound'] == f'{CALL}:memories_pain'
-    b['effects']['music']['sound'] = f'{CALL}:memory'
-    d(CALL, 'worldgen/biome', 'deepamethistforest', b)
+    for name in CALL_BIOMES:
+        b = lenient(EXTRACT / 'callfromthedepth' / 'data' / CALL / 'worldgen' / 'biome' / f'{name}.json')
+        if name == 'strongsculkswamp':
+            # strongsculkswamp: trailing comma after minecraft:ore_copper made the whole feature list fail to decode.
+            b['features'] = [[f for f in step if f] if isinstance(step, list) else step for step in b['features']]
+        elif name == 'deepamethistforest':
+            # deepamethistforest: callfromthedepth_:sculkcreeper is not registered (the defaulted entity registry would
+            # resolve it to a pig). Arda's registered sculk creeper takes its place at a moderate weight.
+            b['spawners']['monster'] = [{'type': f'{ARDA}:sculk_creeper', 'weight': 8, 'minCount': 1, 'maxCount': 2}]
+            # Its music names callfromthedepth_:memories_pain, which Call never registers; Call's registered track is "memory".
+            assert b['effects']['music']['sound'] == f'{CALL}:memories_pain'
+            b['effects']['music']['sound'] = f'{CALL}:memory'
+        # Overworld carvers target #minecraft:overworld_carver_replaceables and cannot carve sculk_stone.
+        b['carvers'] = {'air': [f'{DD}:cave']}
+        d(CALL, 'worldgen/biome', name, b)
 
 
 # ---------------------------------------------------------------------------------------------------------------
@@ -468,14 +502,14 @@ def spawns():
 # ---------------------------------------------------------------------------------------------------------------
 # id -> (habitat tags, terrain adaptation, cavern params, (spacing, separation) or None to keep, exclusion set or None)
 STRUCTURES = {
-    f'{CALL}:ancientaqueduct': (['temperate_woods', 'wet_decay'], 'beard_thin', {'min_floor_y': 18, 'max_floor_y': 50}, None, None),
-    f'{CALL}:ruined_ancientaqueduct': (['temperate_woods', 'wet_decay'], 'beard_thin', {'min_floor_y': 18, 'max_floor_y': 50}, None, None),
+    f'{CALL}:ancientaqueduct': (['temperate_woods', 'wet_decay'], 'beard_box', {'min_floor_y': 18, 'max_floor_y': 50}, None, None),
+    f'{CALL}:ruined_ancientaqueduct': (['temperate_woods', 'wet_decay'], 'beard_box', {'min_floor_y': 18, 'max_floor_y': 50}, None, None),
     f'{CALL}:ancientcitadel': (['open_ground', 'temperate_woods', 'soul_and_heat'], 'beard_box', {'clearance': 24}, (56, 16), f'{CALL}:ancientprison'),
-    f'{CALL}:ancientgates': (['open_ground'], 'beard_thin', {}, None, None),
-    f'{CALL}:ruinedancientgates': (['open_ground'], 'beard_thin', {}, None, None),
+    f'{CALL}:ancientgates': (['open_ground'], 'beard_box', {}, None, None),
+    f'{CALL}:ruinedancientgates': (['open_ground'], 'beard_box', {}, None, None),
     f'{CALL}:ancientlibrary': (['open_ground', 'wet_decay', 'soul_and_heat'], 'beard_box', {'clearance': 12}, None, None),
-    f'{CALL}:ancientmotherstatue': (['open_ground', 'temperate_woods'], 'beard_thin', {}, None, None),
-    f'{CALL}:ancientportal': (['open_ground', 'wet_decay'], 'beard_thin', {}, None, None),
+    f'{CALL}:ancientmotherstatue': (['open_ground', 'temperate_woods'], 'beard_box', {}, None, None),
+    f'{CALL}:ancientportal': (['open_ground', 'wet_decay'], 'beard_box', {}, None, None),
     f'{CALL}:ancientprison': (['open_ground', 'soul_and_heat', 'wet_decay'], 'beard_box', {'clearance': 24}, (83, 25), None),
     f'{CALL}:ancientshrine': (['open_ground', 'temperate_woods', 'wet_decay'], 'beard_box', {}, None, None),
     f'{CALL}:ancienttower': (['open_ground', 'temperate_woods'], 'beard_box', {'clearance': 16}, None, None),
@@ -490,10 +524,10 @@ STRUCTURES = {
     # test seed, so it gets a denser grid than the other two Arda arenas (evidence/locate_*.txt).
     f'{ARDA}:radioactive_warden_structure': ([f'{ARDA}:radioactive_balsa_forest'], 'beard_box', {'clearance': 16}, (36, 12), f'{CALL}:marbleforge'),
     # Arda exploration landmarks
-    f'{ARDA}:b_house_spawn': (['open_ground', 'temperate_woods', 'crystal_fungal_caverns'], 'beard_thin', {}, None, None),
-    f'{ARDA}:sacred_obsidian_build': (['open_ground', 'temperate_woods', 'crystal_fungal_caverns'], 'beard_thin', {}, (16, 5), None),
-    f'{ARDA}:sculk_outpost': (['open_ground', 'temperate_woods', 'crystal_fungal_caverns'], 'beard_box', {}, None, None),
-    f'{ARDA}:sculk_ruined_portal_1': (['open_ground', 'temperate_woods', 'crystal_fungal_caverns'], 'beard_thin', {}, None, None),
+    f'{ARDA}:b_house_spawn': (['open_ground', 'temperate_woods', 'crystal_fungal_caverns'], 'beard_box', {}, None, None),
+    f'{ARDA}:sacred_obsidian_build': (['open_ground', 'temperate_woods', 'crystal_fungal_caverns'], 'beard_box', {}, (16, 5), None),
+    f'{ARDA}:sculk_outpost': (['open_ground', 'temperate_woods', 'crystal_fungal_caverns'], 'beard_box', {'floor_offset': -2}, None, None),
+    f'{ARDA}:sculk_ruined_portal_1': (['open_ground', 'temperate_woods', 'crystal_fungal_caverns'], 'beard_box', {}, None, None),
     f'{ARDA}:sculk_temple': (['open_ground', 'temperate_woods', 'crystal_fungal_caverns'], 'beard_box', {}, None, None),
 }
 EXCLUDED = ['minecraft:mineshaft', 'minecraft:mineshaft_mesa', 'minecraft:buried_treasure', 'minecraft:nether_fossil',
@@ -509,11 +543,15 @@ def structures():
         assert s['type'] == 'minecraft:jigsaw', sid
         orig = s['biomes']
         tags = [h if ':' in h else f'#{ATS}:habitat/{h}' for h in habitats]
-        d(ATS, 'tags/worldgen/biome', f'has_structure/{ns}/{path}', {'replace': False, 'values': tags + ([orig] if isinstance(orig, str) else orig)})
+        orig_list = [orig] if isinstance(orig, str) else orig
+        d(ATS, 'tags/worldgen/biome', f'has_structure/{ns}/{path}', {'replace': False, 'values': opt_tag(tags + orig_list)})
         s['biomes'] = f'#{ATS}:has_structure/{ns}/{path}'
         s['type'] = f'{ATS}:cavern_jigsaw'
         s['terrain_adaptation'] = terrain
-        s['otherside'] = dict({'min_floor_y': 18, 'max_floor_y': 80, 'clearance': 8, 'floor_offset': -1, 'min_y': 6, 'max_y': 116}, **cavern)
+        s['otherside'] = dict({
+            'min_floor_y': 18, 'max_floor_y': 80, 'clearance': 8, 'floor_offset': -1,
+            'min_y': 6, 'max_y': 114, 'min_open_columns': 3, 'require_perimeter_open': True,
+        }, **cavern)
         d(ns, 'worldgen/structure', path, s)
         if spacing or exclusion:
             ss = upstream(mod_dir, ns, 'worldgen/structure_set', path)
@@ -522,12 +560,34 @@ def structures():
             if exclusion:
                 ss['placement']['exclusion_zone'] = {'other_set': exclusion, 'chunk_count': 6}
             d(ns, 'worldgen/structure_set', path, ss)
+        # Strip minecraft:air from block_ignore so template air carves solid sculk_stone/gloomslate rooms.
+        pool_path = s['start_pool'].split(':')[1]
+        pool = upstream(mod_dir, ns, 'worldgen/template_pool', pool_path)
+        pool_changed = False
+        for elem in pool.get('elements', []):
+            el = elem.get('element', {})
+            procs = el.get('processors')
+            if isinstance(procs, dict):
+                kept_procs = []
+                for pr in procs.get('processors', []):
+                    if pr.get('processor_type') == 'minecraft:block_ignore' and 'blocks' in pr:
+                        filtered = [b for b in pr['blocks'] if b.get('Name') != 'minecraft:air']
+                        if len(filtered) != len(pr['blocks']):
+                            pr['blocks'] = filtered
+                            pool_changed = True
+                        if filtered:
+                            kept_procs.append(pr)
+                    else:
+                        kept_procs.append(pr)
+                procs['processors'] = kept_procs
+        if sid == f'{ARDA}:sculk_golem_boss_structure':
+            # The four verifiably empty supply barrels in the Sculk Golem arena receive a cross-mod supply table.
+            pool['elements'][0]['element']['processors']['processors'].append(
+                {'processor_type': f'{ATS}:fill_empty_container', 'block': 'minecraft:barrel', 'loot_table': f'{ATS}:chests/arda_golem_supplies'})
+            pool_changed = True
+        if pool_changed:
+            d(ns, 'worldgen/template_pool', pool_path, pool)
     d(ATS, 'tags/worldgen/structure', 'excluded_from_otherside', {'replace': False, 'values': [{'id': e, 'required': False} for e in EXCLUDED]})
-    # The four verifiably empty supply barrels in the Sculk Golem arena receive a cross-mod supply table.
-    pool = upstream('sculks_of_arda', ARDA, 'worldgen/template_pool', 'sculk_golem_boss_structure')
-    pool['elements'][0]['element']['processors']['processors'].append(
-        {'processor_type': f'{ATS}:fill_empty_container', 'block': 'minecraft:barrel', 'loot_table': f'{ATS}:chests/arda_golem_supplies'})
-    d(ARDA, 'worldgen/template_pool', 'sculk_golem_boss_structure', pool)
 
 
 # ---------------------------------------------------------------------------------------------------------------
@@ -591,6 +651,828 @@ def renewal_recipes():
         'cookingtime': SORROW_BLAST_TICKS})
 
 
+# ---------------------------------------------------------------------------------------------------------------
+# 7b. Conditional built-in compatibility packs (builtin_packs/<id>/, loaded only when target mods & flags apply)
+# ---------------------------------------------------------------------------------------------------------------
+def mod_loaded(modid, recipe):
+    return dict({'conditions': [{'type': 'forge:mod_loaded', 'modid': modid}]}, **recipe)
+
+
+def compat_packs_group1():
+    def shapeless(ingredients, result, count=1):
+        return {'type': 'minecraft:crafting_shapeless', 'category': 'misc',
+                'ingredients': [{'item': i} for i in ingredients], 'result': {'item': result, 'count': count}}
+
+    def chest_item(i, w, lo, hi):
+        return {'type': 'minecraft:item', 'name': i, 'weight': w,
+                'functions': [{'function': 'minecraft:set_count', 'count': {'type': 'minecraft:uniform', 'min': lo, 'max': hi}}]}
+
+    # 1. Dungeons And Villages: Deeper and Darker
+    pid = 'compat_dungeons_dd'
+    bp_meta(pid, 'All the Sculk: Dungeons and Villages D&D cavern placement and regional supply rolls')
+    dungeons_specs = [
+        ('dungeon_deeperdarker_gloom', 'pv:dungeon_deeperdarker_gloom/centers', 116,
+         [f'{DD}:overcast_columns', f'#{ATS}:habitat/wet_decay', f'{CALL}:deepdepth'],
+         {'min_floor_y': 18, 'max_floor_y': 78, 'clearance': 14, 'floor_offset': -1, 'min_y': 6, 'max_y': 114,
+          'min_open_columns': 3, 'require_perimeter_open': True},
+         654367, 28, 14, f'{DD}:ancient_temple'),
+        ('dungeon_deeperdarker_hard', 'pv:dungeon_deeperdarker_hard/centers', 116,
+         [f'{DD}:blooming_caverns', f'#{ATS}:habitat/crystal_fungal_caverns'],
+         {'min_floor_y': 18, 'max_floor_y': 80, 'clearance': 10, 'floor_offset': -1, 'min_y': 6, 'max_y': 114,
+          'min_open_columns': 3, 'require_perimeter_open': True},
+         78423248, 26, 12, 'pv:dungeon_deeperdarker_sculk'),
+        ('dungeon_deeperdarker_sculk', 'pv:dungeon_deeperdarker_sculk/centers', 116,
+         [f'{DD}:blooming_caverns', f'#{ATS}:habitat/open_ground'],
+         {'min_floor_y': 18, 'max_floor_y': 76, 'clearance': 16, 'floor_offset': -1, 'min_y': 6, 'max_y': 114,
+          'min_open_columns': 3, 'require_perimeter_open': True},
+         48645418, 32, 16, f'{DD}:ancient_temple'),
+        ('village_deeperdarker_echoing', 'pv:village_deeperdarker_echoing/centers', 40,
+         [f'{DD}:echoing_forest', f'#{ATS}:habitat/temperate_woods'],
+         {'min_floor_y': 18, 'max_floor_y': 80, 'clearance': 12, 'floor_offset': -1, 'min_y': 6, 'max_y': 114,
+          'min_open_columns': 3, 'require_perimeter_open': True},
+         5373248, 56, 28, f'{CALL}:deepvillage'),
+    ]
+    for name, pool, max_dist, biomes, cavern, salt, spacing, sep, excl in dungeons_specs:
+        bp(pid, ATS, 'tags/worldgen/biome', f'has_structure/pv/{name}', {'replace': False, 'values': opt_tag(biomes)})
+        bp(pid, 'pv', 'worldgen/structure', name, {
+            'type': f'{ATS}:cavern_jigsaw',
+            'biomes': f'#{ATS}:has_structure/pv/{name}',
+            'step': 'surface_structures',
+            'spawn_overrides': {},
+            'terrain_adaptation': 'beard_box',
+            'start_pool': pool,
+            'size': 7,
+            'start_height': {'absolute': 64},
+            'max_distance_from_center': max_dist,
+            'use_expansion_hack': False,
+            'otherside': cavern,
+        })
+        bp(pid, 'pv', 'worldgen/structure_set', name, {
+            'structures': [{'structure': f'pv:{name}', 'weight': 1}],
+            'placement': {
+                'type': 'minecraft:random_spread', 'salt': salt, 'spacing': spacing, 'separation': sep,
+                'exclusion_zone': {'other_set': excl, 'chunk_count': 6},
+            },
+        })
+    bp(pid, ATS, 'loot_tables', 'compat/dungeons_regional_supply', {
+        'type': 'minecraft:chest',
+        'pools': [{'rolls': 1, 'entries': [
+            chest_item(f'{CALL}:marble_block', 3, 2, 4),
+            chest_item(f'{ARDA}:black_birch_planks', 3, 2, 6),
+            chest_item(f'{DD}:echo_planks', 3, 2, 6),
+            chest_item(f'{CALL}:jawsappleeat', 2, 1, 2),
+            chest_item('minecraft:torch', 2, 3, 8),
+        ]}],
+    })
+    dung_glm = []
+    for key, target in (('gloom', 'pv:dungeon/gloom_dungeon'), ('hard', 'pv:dungeon/hard_dungeon'), ('sculk', 'pv:dungeon/sculk_dungeon')):
+        mod_path = f'compat/dungeons_{key}_supply'
+        bp(pid, ATS, 'loot_modifiers', mod_path, {
+            'type': f'{ATS}:add_table',
+            'conditions': [{'condition': 'forge:loot_table_id', 'loot_table_id': target}],
+            'table': f'{ATS}:compat/dungeons_regional_supply',
+            'chance_config': 'dungeons_regional_supply',
+        })
+        dung_glm.append(f'{ATS}:{mod_path}')
+    bp(pid, 'forge', 'loot_modifiers', 'global_loot_modifiers', {'replace': False, 'entries': dung_glm})
+
+    # 2. Resonant Synthesis
+    pid = 'compat_resonant_synthesis'
+    bp_meta(pid, 'All the Sculk: Resonant Synthesis substrate ore extension and Create recipe guards')
+    rs_recipes = [
+        ('crafting/deeper_alloy', {'type': 'minecraft:crafting_shaped', 'category': 'misc',
+            'key': {'S': {'item': 'minecraft:sculk'}, 'N': {'item': f'{RS}:nugget_of_the_deeper'}},
+            'pattern': ['SN', 'NS'], 'result': {'item': f'{RS}:deeper_alloy', 'count': 1}}),
+        ('crafting/deeper_shaft', {'type': 'minecraft:crafting_shaped', 'category': 'misc', 'pattern': ['A', 'A'],
+            'key': {'A': {'item': f'{RS}:deeper_alloy'}}, 'result': {'item': f'{RS}:deeper_shaft', 'count': 8}}),
+        ('crafting/deeper_cogwheel', shapeless([f'{RS}:deeper_shaft', f'{DD}:echo_planks'], f'{RS}:deeper_cogwheel')),
+        ('crafting/deeper_large_cogwheel', shapeless([f'{RS}:deeper_cogwheel', f'{DD}:echo_planks'], f'{RS}:deeper_large_cogwheel')),
+        ('crafting/deeper_large_cogwheel_from_shaft',
+            shapeless([f'{RS}:deeper_shaft', f'{DD}:echo_planks', f'{DD}:echo_planks'], f'{RS}:deeper_large_cogwheel')),
+        ('crafting/deeper_press', {'type': 'minecraft:crafting_shaped', 'pattern': ['S', 'C', 'B'],
+            'key': {'S': {'item': f'{RS}:deeper_shaft'}, 'C': {'item': f'{RS}:deeper_casing'},
+                    'B': {'item': f'{RS}:block_of_the_deeper'}},
+            'result': {'item': f'{RS}:deeper_press', 'count': 1}}),
+        ('crafting/otherside_tank', {'type': 'minecraft:crafting_shaped', 'pattern': ['P', 'T', 'P'],
+            'key': {'P': {'item': f'{RS}:otherside_sheet'}, 'T': {'item': 'create:fluid_tank'}},
+            'result': {'item': f'{RS}:otherside_tank', 'count': 1}}),
+    ]
+    for path, rec in rs_recipes:
+        bp(pid, RS, 'recipes', path, mod_loaded('create', rec))
+    resonant_host_biomes = [
+        f'{CALL}:deepdepth', f'{CALL}:deepforest', f'{CALL}:deepamethistforest', f'{CALL}:deeprot',
+        f'{CALL}:skulkswamp', f'{CALL}:strongsculkswamp',
+        f'{ARDA}:sculk_plains', f'{ARDA}:sculk_deserts', f'{ARDA}:black_birch_forest',
+        f'{ARDA}:sculk_woods', f'{ARDA}:wisterya_forest', f'{ARDA}:mushroom_sculk_forest',
+    ]
+    bp(pid, ATS, 'forge/biome_modifier', 'z_compat/resonant_otherside_ores', {
+        'type': 'forge:add_features',
+        'biomes': resonant_host_biomes,
+        'features': [f'{RS}:otherside_sculk_ore', f'{RS}:sculk_stone_otherside_ore'],
+        'step': 'underground_ores',
+    })
+
+    # 3. Deeper and Darker: Spellbooks
+    pid = 'compat_spellbooks'
+    bp_meta(pid, 'All the Sculk: Spellbooks Otherside Forgotten Portal cavern placement and Call library hint')
+    bp(pid, 'darkermagic', 'tags/worldgen/biome', 'has_structure/forgotten_portal', {
+        'replace': False,
+        'values': opt_tag([f'{DD}:deeplands', f'#{ATS}:habitat/open_ground', f'#{ATS}:habitat/crystal_fungal_caverns']),
+    })
+    bp(pid, 'darkermagic', 'worldgen/structure', 'forgotten_portal', {
+        'type': f'{ATS}:cavern_jigsaw',
+        'start_pool': 'darkermagic:forgotten_portal/start_pool',
+        'size': 2,
+        'max_distance_from_center': 80,
+        'biomes': '#darkermagic:has_structure/forgotten_portal',
+        'step': 'underground_structures',
+        'terrain_adaptation': 'beard_box',
+        'start_height': {'type': 'minecraft:uniform', 'min_inclusive': {'above_bottom': 18}, 'max_inclusive': {'above_bottom': 95}},
+        'use_expansion_hack': False,
+        'spawn_overrides': {},
+        'otherside': {'min_floor_y': 18, 'max_floor_y': 84, 'clearance': 10, 'floor_offset': -1,
+                      'min_y': 6, 'max_y': 114, 'min_open_columns': 3, 'require_perimeter_open': True},
+    })
+    bp(pid, 'darkermagic', 'worldgen/structure_set', 'forgotten_portal', {
+        'structures': [{'structure': 'darkermagic:forgotten_portal', 'weight': 1}],
+        'placement': {
+            'type': 'minecraft:random_spread', 'salt': 1642136474, 'spacing': 30, 'separation': 12,
+            'exclusion_zone': {'other_set': f'{DD}:ancient_temple', 'chunk_count': 6},
+        },
+    })
+    bp(pid, ATS, 'advancements', 'compat/spellbooks_library_hint', {
+        'parent': f'{ATS}:route/enter_otherside',
+        'display': {
+            'icon': {'item': 'darkermagic:mage_journal'},
+            'title': {'translate': f'advancements.{ATS}.compat.spellbooks_library_hint.title'},
+            'description': {'translate': f'advancements.{ATS}.compat.spellbooks_library_hint.description'},
+            'frame': 'goal', 'show_toast': True, 'announce_to_chat': True, 'hidden': False,
+        },
+        'criteria': {
+            'in_library': {
+                'trigger': 'minecraft:location',
+                'conditions': {'player': [{'condition': 'minecraft:entity_properties', 'entity': 'this',
+                    'predicate': {'location': {'dimension': f'{DD}:otherside', 'structure': f'{CALL}:ancientlibrary'}}}]},
+            }
+        },
+    })
+
+    # 4. Deeper and Darker to Cataclysm Progression + optional tool dependency guards
+    pid = 'compat_cataclysm_progression'
+    bp_meta(pid, 'All the Sculk: Cataclysm Progression optional tool dependency guards')
+    for tool in ('axe', 'hoe', 'pickaxe', 'shovel'):
+        bp(pid, DDC, 'recipes', f'ignitium{tool}', mod_loaded('cataclysm_tools', {
+            'type': 'minecraft:smithing_transform',
+            'template': {'item': 'cataclysm:ignitium_upgrade_smithing_template'},
+            'base': {'item': f'{DD}:warden_{tool}'},
+            'addition': {'item': 'cataclysm:ignitium_ingot'},
+            'result': {'item': f'cataclysm_tools:ignitium_{tool}'},
+        }))
+    # cataclysm_tools 2.0.0 omits cataclysm_tools:ignitium_sword; disable upstream's broken ignitiumsword recipe cleanly.
+    bp(pid, DDC, 'recipes', 'ignitiumsword', {'conditions': [{'type': 'forge:false'}]})
+    for tool in ('axe', 'hoe', 'pickaxe', 'shovel', 'sword'):
+        bp(pid, DDC, 'recipes', f'altignitium{tool}', mod_loaded('cataclysm_weaponery', {
+            'type': 'minecraft:smithing_transform',
+            'template': {'item': 'cataclysm:ignitium_upgrade_smithing_template'},
+            'base': {'item': f'{DD}:warden_{tool}'},
+            'addition': {'item': 'cataclysm:ignitium_ingot'},
+            'result': {'item': f'cataclysm_weaponery:ignitium_{tool}'},
+        }))
+
+    pid = 'compat_cataclysm_netherite_removal'
+    bp_meta(pid, 'All the Sculk: deterministic removal of direct Netherite to Ignitium/Cursium bypass recipes')
+    disabled = {'conditions': [{'type': 'forge:false'}]}
+    for mat in ('cursium', 'ignitium'):
+        for piece in ('boots', 'chestplate', 'helmet', 'leggings'):
+            bp(pid, 'cataclysm', 'recipes', f'smithing/{mat}_{piece}', disabled)
+    for tool in ('axe', 'hoe', 'pickaxe', 'shovel', 'sword'):
+        bp(pid, 'cataclysm_tools', 'recipes', f'ignitium_{tool}', disabled)
+        bp(pid, 'cataclysm_weaponery', 'recipes', f'ignitium_{tool}_recipe', disabled)
+    for tool in ('axe', 'hoe', 'pickaxe', 'shovel'):
+        bp(pid, 'cataclysm_tools', 'recipes', f'ignitium_{tool}_recipe', disabled)
+
+    # 5. Deeper and Darker Delight
+    pid = 'compat_delight'
+    bp_meta(pid, 'All the Sculk: Deeper and Darker Delight regional kitchen supplies and marrow trail')
+    bp(pid, ATS, 'loot_tables', 'compat/delight_kitchen_supplies', {
+        'type': 'minecraft:chest',
+        'pools': [{'rolls': 1, 'conditions': [{'condition': 'minecraft:random_chance', 'chance': 0.45}], 'entries': [
+            chest_item('deeperdelight:sculk_marrow', 4, 1, 2),
+            chest_item('deeperdelight:gloomy_cactus_flesh', 4, 1, 3),
+            chest_item('deeperdelight:soul_salt', 3, 1, 3),
+            chest_item('deeperdelight:echo_bark', 3, 1, 3),
+            chest_item(f'{DD}:glowing_roots', 3, 1, 3),
+            chest_item('deeperdelight:silent_bone_broth', 1, 1, 1),
+        ]}],
+    })
+    delight_glm = []
+    for key, target in (('call_village_kitchen', 'minecraft:chests/rare'),
+                        ('sculk_dungeon_kitchen', 'pv:dungeon/sculk_dungeon'),
+                        ('gloom_dungeon_kitchen', 'pv:dungeon/gloom_dungeon')):
+        mod_path = f'compat/delight_{key}'
+        bp(pid, ATS, 'loot_modifiers', mod_path, {
+            'type': f'{ATS}:add_table',
+            'conditions': [{'condition': 'forge:loot_table_id', 'loot_table_id': target}],
+            'table': f'{ATS}:compat/delight_kitchen_supplies',
+        })
+        delight_glm.append(f'{ATS}:{mod_path}')
+    bp(pid, 'forge', 'loot_modifiers', 'global_loot_modifiers', {'replace': False, 'entries': delight_glm})
+    bp(pid, ATS, 'advancements', 'compat/delight_marrow_trail', {
+        'parent': f'{ATS}:route/enter_otherside',
+        'display': {
+            'icon': {'item': 'deeperdelight:sculk_marrow'},
+            'title': {'translate': f'advancements.{ATS}.compat.delight_marrow_trail.title'},
+            'description': {'translate': f'advancements.{ATS}.compat.delight_marrow_trail.description'},
+            'frame': 'task', 'show_toast': True, 'announce_to_chat': True, 'hidden': False,
+        },
+        'criteria': has_any([f'{DD}:sculk_bone']),
+    })
+
+    # 7. EMC for Deeper and Darker progression guard
+    pid = 'compat_emc_guard'
+    bp_meta(pid, 'All the Sculk: ProjectE progression protection preserving ordinary D&D materials')
+    ordinary_dd_emc = {
+        f'{DD}:echo_soil': 1, f'{DD}:cobbled_gloomslate': 2, f'{DD}:cobbled_sculk_stone': 2,
+        f'{DD}:blooming_sculk_stone': 4, f'{DD}:gloomy_grass': 1, f'{DD}:glowing_grass': 1,
+        f'{DD}:glowing_roots': 1, f'{DD}:sculk_tendrils': 4, f'{DD}:sculk_vines': 4,
+        f'{DD}:gloomy_sculk': 16, f'{DD}:gloomy_geyser': 16, f'{DD}:bloom_berries': 16,
+        f'{DD}:glowing_flowers': 16, f'{DD}:ice_lily': 16, f'{DD}:gloomy_cactus': 16,
+        f'{DD}:blooming_moss_block': 12, f'{DD}:sculk_gleam': 8, f'{DD}:grime_ball': 16,
+        f'{DD}:sculk_bone': 144, f'{DD}:soul_dust': 192, f'{DD}:crystallized_amber': 32,
+        f'{DD}:sculk_jaw': 64, f'{DD}:sculk_transmitter': 512, f'{DD}:soul_crystal': 512,
+        f'{DD}:resonarium': 768, f'{DD}:warden_carapace': 1024, f'{DD}:blooming_stem': 32,
+        f'{DD}:stripped_blooming_stem': 32, f'{DD}:echo_log': 32, f'{DD}:stripped_echo_log': 32,
+    }
+    bp(pid, DD, 'pe_custom_conversions', 'deeperdarker_default', {
+        'replace': True,
+        'comment': 'All the Sculk PROTECTED EMC policy: keeps ordinary D&D material values and removes progression skips (Heart, Ancient Vase, Warden template).',
+        'values': {'before': ordinary_dd_emc},
+    })
+    protected_free = {
+        f'{DD}:heart_of_the_deep': 'free',
+        f'{CALL}:depth': 'free',
+        f'{ARDA}:sculk_world': 'free',
+        f'{ARDA}:sculk_piece': 'free',
+        f'{CALL}:echoshardfragment': 'free',
+        f'{DD}:warden_upgrade_smithing_template': 'free',
+        f'{DD}:ancient_vase': 'free',
+        f'{CALL}:agonykey': 'free',
+        f'{CALL}:sorrowkey': 'free',
+        f'{CALL}:abysskey': 'free',
+        f'{ATS}:hollow_agony_key': 'free',
+        f'{ATS}:unforged_sorrow_key': 'free',
+        f'{ATS}:dim_abyss_key': 'free',
+        f'{ATS}:echoing_lure': 'free',
+        f'{ATS}:golem_core': 'free',
+        f'{ATS}:shadow_core': 'free',
+        f'{ATS}:radioactive_core': 'free',
+        f'{ARDA}:sculk_golem_spawner': 'free',
+        f'{ARDA}:shadow_hunter_spawner': 'free',
+        f'{ARDA}:radioactive_warden_spawner': 'free',
+        'minecraft:spawner': 'free',
+    }
+    bp(pid, ATS, 'pe_custom_conversions', 'progression_guard', {
+        'replace': True,
+        'comment': 'Zeroes progression-skipping stacks after inheritance under ATS PROTECTED policy.',
+        'values': {'after': protected_free},
+    })
+
+
+def compat_packs_group2():
+    def item(i, w, lo, hi):
+        return {'type': 'minecraft:item', 'name': i, 'weight': w,
+                'functions': [{'function': 'minecraft:set_count', 'count': {'type': 'minecraft:uniform', 'min': lo, 'max': hi}}]}
+
+    # 8. Deep Dark: Regrowth (strip forge:any Overworld-only features from Otherside + non-spreading ecological supply bridge)
+    pid = 'compat_regrowth_ecology'
+    bp_meta(pid, 'All the Sculk: Deep Dark Regrowth Otherside compatibility and non-spreading ecological supply bridge')
+    regrowth_ns = 'deep_dark_regrowth'
+    bp(pid, ATS, 'forge/biome_modifier', 'z_compat/regrowth_strip_otherside_ores', {
+        'type': 'forge:remove_features',
+        'biomes': f'#{ATS}:otherside',
+        'steps': 'underground_ores',
+        'features': [f'{regrowth_ns}:{f}' for f in (
+            'corrupted_combusted_soul_crystal_block', 'corrupted_deepslate', 'enlightened_deepslate',
+            'fake_sculk_sensor', 'fluorescent_moss', 'galm_hole', 'overloaded_sculk',
+            'sculk_biter', 'sculk_ribs', 'sculk_ribs_medium', 'sculk_ribs_small', 'sculk_soil',
+        )],
+    })
+    bp(pid, ATS, 'forge/biome_modifier', 'z_compat/regrowth_strip_otherside_structures', {
+        'type': 'forge:remove_features',
+        'biomes': f'#{ATS}:otherside',
+        'steps': 'underground_structures',
+        'features': [f'{regrowth_ns}:{f}' for f in (
+            'creeper_structure_remnants', 'illager_structure_remnants', 'time_capsule_chamber',
+            'warden_structure_remnants', 'wither_structure_remnants',
+        )],
+    })
+    bp(pid, ATS, 'forge/biome_modifier', 'z_compat/regrowth_strip_otherside_vegetal', {
+        'type': 'forge:remove_features',
+        'biomes': f'#{ATS}:otherside',
+        'steps': 'vegetal_decoration',
+        'features': [f'{regrowth_ns}:{f}' for f in (
+            'apatine_plant', 'exxo_growth', 'fernus', 'galm_fang',
+            'galm_traps_spawner', 'galm_traps_spawner_2', 'galm_traps_spawner_3',
+            'galm_traps_spawner_4', 'galm_traps_spawner_5', 'galm_traps_spawner_6',
+            'galmium', 'galmium_bush', 'galmium_claws', 'galmium_sprouts', 'galmium_sprouts_2',
+            'infected_mushroom', 'large_fernus', 'large_galm_fang', 'large_infected_mushroom',
+            'long_sculk_tendril', 'pulse_flower', 'sculk_sprouts', 'sculk_tendril',
+            'sculk_traps_spawner', 'sculk_traps_spawner_2', 'sculk_traps_spawner_3',
+            'sculk_traps_spawner_4', 'sculk_traps_spawner_5', 'sculk_traps_spawner_6',
+            'short_infected_mushroom', 'soul_crystal', 'spectating_galmium', 'spiky_galmium', 'vilethorn',
+        )],
+    })
+    bp(pid, ATS, 'loot_tables', 'compat/regrowth_ecological_collectibles', {
+        'type': 'minecraft:chest',
+        'pools': [{'rolls': 1, 'conditions': [{'condition': 'minecraft:random_chance', 'chance': 0.25}], 'entries': [
+            item('deep_dark_regrowth:ghost_flowers', 3, 1, 2),
+            item('deep_dark_regrowth:phantasmal_flower', 3, 1, 2),
+            item('deep_dark_regrowth:fluorescent_moss', 3, 1, 3),
+            item('deep_dark_regrowth:mossy_fluorite', 2, 1, 2),
+        ]}],
+    })
+    regrowth_glm = []
+    for key, target in (('library_collectibles', 'minecraft:chests/library_1'),
+                        ('fountain_collectibles', f'{DD}:chests/ancient_temple_fountain')):
+        mod_path = f'compat/regrowth_{key}'
+        bp(pid, ATS, 'loot_modifiers', mod_path, {
+            'type': f'{ATS}:add_table',
+            'conditions': [{'condition': 'forge:loot_table_id', 'loot_table_id': target}],
+            'table': f'{ATS}:compat/regrowth_ecological_collectibles',
+            'chance_config': 'regrowth_ecological_bridge',
+        })
+        regrowth_glm.append(f'{ATS}:{mod_path}')
+    bp(pid, 'forge', 'loot_modifiers', 'global_loot_modifiers', {'replace': False, 'entries': regrowth_glm})
+
+    # 9. Create: Deep Dark (conditional lossless 9 fragments -> 1 shard Create compacting bridge)
+    pid = 'compat_create_deep_dark'
+    bp_meta(pid, 'All the Sculk: Create Deep Dark conditional lossless fragment compacting')
+    bp(pid, ATS, 'recipes', 'compat/compact_echo_shard_from_fragments', {
+        'conditions': [
+            {'type': 'forge:mod_loaded', 'modid': 'create'},
+            {'type': 'allthesculk:config', 'option': 'echoShardSplit'},
+        ],
+        'type': 'create:compacting',
+        'ingredients': [{'item': f'{CALL}:echoshardfragment'} for _ in range(9)],
+        'results': [{'item': 'minecraft:echo_shard', 'count': 1}],
+    })
+
+    # 11. Sculk Horde (essential structure protection + explicit sculk faction entity tag)
+    pid = 'compat_sculk_horde'
+    bp_meta(pid, 'All the Sculk: Sculk Horde portal/altar protection and integrated entity faction tag')
+    protected_blocks = [
+        'minecraft:reinforced_deepslate',
+        f'{DD}:otherside_portal',
+        f'{CALL}:depth_portal',
+        f'{ARDA}:sculk_world_portal',
+        f'{DD}:ancient_vase',
+        f'{CALL}:stone_of_sacrificial',
+        f'{CALL}:corruptedstone',
+        f'{CALL}:darkstone',
+        f'{ARDA}:sculk_golem_spawner',
+        f'{ARDA}:shadow_hunter_spawner',
+        f'{ARDA}:radioactive_warden_spawner',
+        f'{ATS}:dormant_golem_core',
+        f'{ATS}:dormant_shadow_core',
+        f'{ATS}:dormant_radioactive_core',
+    ]
+    bp(pid, 'sculkhorde', 'tags/blocks', 'not_infestable', {'replace': False, 'values': opt_tag(protected_blocks)})
+    horde_allies = (
+        [f'{DD}:{e}' for e in ('angler_fish', 'sculk_centipede', 'sculk_leech', 'sculk_snapper',
+                               'shattered', 'shriek_worm', 'sludge', 'stalker')]
+        + [f'{CALL}:{e}' for e in ('agonysoul', 'citadelguardian', 'deepdarkestspawn', 'deepdarkestspwansecondphase',
+                                   'injured_ancient_guard', 'jaws', 'mushroom', 'riper', 'roteater', 'rotwalker',
+                                   'screamer', 'seeker', 'tentacle', 'tentacleofalientation',
+                                   'tentacleofblindness', 'tentacleofdespair', 'tentacleofvenom')]
+        + [f'{ARDA}:{e}' for e in ('agile_slime', 'radioactive_warden', 'sculk_boss_1_t', 'sculk_creaking',
+                                   'sculk_creeper', 'sculk_enderman', 'sculk_fish', 'sculk_fox', 'sculk_ghost',
+                                   'sculk_skeleton', 'shadow_hunter', 'tiny_agile_slime')]
+    )
+    bp(pid, ATS, 'tags/entity_types', 'sculk_horde_allies', {'replace': False, 'values': opt_tag(horde_allies)})
+
+
+def compat_packs_group3():
+    bdd = 'beyond_deepest_dark'
+
+    # 15a. Echo recipe collision guard (active whenever beyond_deepest_dark is loaded, unmerged or merged):
+    # Keeps 1 echo_shard -> 9 echoshardfragment intact and preserves lossless 1 echoshardfragment -> 1 echonugget.
+    rpid = 'compat_beyond_deepest_dark_recipes'
+    bp_meta(rpid, 'All the Sculk: resolve Echo Shard split collision with Beyond Deepest Dark')
+    bp(rpid, bdd, 'recipes', 'echonuggetcraft', {
+        'conditions': cfg_cond('echoShardSplit'),
+        'type': 'minecraft:crafting_shapeless',
+        'category': 'misc',
+        'ingredients': [{'item': f'{CALL}:echoshardfragment'}],
+        'result': {'item': f'{bdd}:echonugget', 'count': 1},
+    })
+    bp(rpid, ATS, 'recipes', 'compat/beyond_echonugget_from_shard_fallback', {
+        'conditions': [{'type': 'forge:not', 'value': cfg_cond('echoShardSplit')[0]}],
+        'type': 'minecraft:crafting_shapeless',
+        'category': 'misc',
+        'ingredients': [{'item': 'minecraft:echo_shard'}],
+        'result': {'item': f'{bdd}:echonugget', 'count': 9},
+    })
+
+    # 15b. Beyond Deepest Dark: opt-in merged Otherside expansion (27 biomes, zero reads from .extract/optional/)
+    pid = 'compat_beyond_deepest_dark_merged'
+    bp_meta(pid, 'All the Sculk: opt-in Beyond Deepest Dark Otherside expansion (27 biomes)')
+
+    bdd_biomes = ['darkwaters', 'deepabyss', 'echocaverns', 'forgottenvalley', 'frozendepths', 'quietwoods']
+    bdd_all = [f'{bdd}:{b}' for b in bdd_biomes]
+
+    # Biome and habitat tags
+    bp(pid, ATS, 'tags/worldgen/biome', 'otherside', {'replace': False, 'values': opt_tag(bdd_all)})
+    bp(pid, ATS, 'tags/worldgen/biome', f'otherside/{bdd}', {'replace': False, 'values': opt_tag(bdd_all)})
+    bdd_habitats = {
+        'open_ground': [f'{bdd}:deepabyss'],
+        'temperate_woods': [f'{bdd}:quietwoods'],
+        'crystal_fungal_caverns': [f'{bdd}:echocaverns', f'{bdd}:frozendepths'],
+        'wet_decay': [f'{bdd}:darkwaters', f'{bdd}:forgottenvalley'],
+    }
+    for hab, vals in bdd_habitats.items():
+        bp(pid, ATS, 'tags/worldgen/biome', f'habitat/{hab}', {'replace': False, 'values': opt_tag(vals)})
+
+    # Block protection, carvers, structure locator target, and Sculk Horde ally integration
+    bp(pid, ATS, 'tags/worldgen/structure', 'beyond_ancient_tomb',
+       {'replace': False, 'values': opt_tag([f'{bdd}:ancienttomb'])})
+    bp(pid, ATS, 'tags/blocks', 'portal_protected', {'replace': False, 'values': opt_tag([
+        f'{bdd}:sacrificialtable', f'{bdd}:ancientbinderstone', f'{bdd}:ancientblindnessstone', f'{bdd}:ancientvibrationstone',
+    ])})
+    bp(pid, 'sculkhorde', 'tags/blocks', 'not_infestable', {'replace': False, 'values': opt_tag([
+        f'{bdd}:sacrificialtable', f'{bdd}:ancientbinderstone', f'{bdd}:ancientblindnessstone', f'{bdd}:ancientvibrationstone',
+    ])})
+    bp(pid, DD, 'tags/blocks', 'otherside_carver_replaceables', {'replace': False, 'values': opt_tag([
+        f'{bdd}:petrifiedsculk', f'{bdd}:darkwetsculk', f'{bdd}:quietmossstone', f'{bdd}:quietstone',
+        f'{bdd}:sculkmossmud', f'{bdd}:sculkmud', f'{bdd}:frozensculk', f'{bdd}:echostone',
+        f'{bdd}:fadedsculk', f'{bdd}:mutesculk', 'minecraft:ice',
+    ])})
+    bp(pid, ATS, 'tags/entity_types', 'sculk_horde_allies', {'replace': False, 'values': opt_tag([
+        f'{bdd}:{e}' for e in (
+            'attractor', 'fadedwarden', 'outlander', 'sculkhound', 'sculkjellyfish',
+            'ancientsculkjellyfish', 'frozensculkjellyfish', 'sculkfrog', 'sculkserpent',
+            'leper', 'ancientcustodian',
+        )
+    ])})
+
+    # Deterministic 6x5 (30-cell) 27-biome climate grid extending the unmerged 5x5 grid cleanly
+    t6_bounds = [-2.0, -0.3608, -0.1607, 0.0, 0.1607, 0.3608, 2.0]
+    grid_merged = [
+        [f'{bdd}:frozendepths', f'{CALL}:lostsoulsbiome', f'{DD}:deeplands', f'{ARDA}:sculk_deserts', f'{DD}:overcast_columns', f'{CALL}:deepmagma'],
+        [f'{ARDA}:soul_sculk_plains', f'{CALL}:deepdepth', f'{bdd}:deepabyss', f'{ARDA}:sculk_plains', f'{DD}:deeplands', f'{bdd}:echocaverns'],
+        [f'{CALL}:forgottenforest', f'{DD}:blooming_caverns', f'{ARDA}:black_birch_forest', f'{CALL}:deepforest', f'{bdd}:quietwoods', f'{CALL}:deeprot'],
+        [f'{ARDA}:mushroom_sculk_forest', f'{CALL}:deepamethistforest', f'{DD}:echoing_forest', f'{bdd}:forgottenvalley', f'{ARDA}:sculk_woods', f'{ARDA}:radioactive_balsa_forest'],
+        [f'{DD}:blooming_caverns', f'{ARDA}:wisterya_forest', f'{CALL}:skulkswamp', f'{bdd}:darkwaters', f'{DD}:echoing_forest', f'{CALL}:strongsculkswamp'],
+    ]
+    assert sorted(set(sum(grid_merged, []))) == sorted(ALL + bdd_all), 'merged climate grid must cover all 27 biomes'
+    entries = []
+    for r, row in enumerate(grid_merged):
+        for c, biome in enumerate(row):
+            entries.append({'biome': biome, 'parameters': {
+                'temperature': [t6_bounds[c], t6_bounds[c + 1]], 'humidity': [H_BOUNDS[r], H_BOUNDS[r + 1]],
+                'continentalness': 0.0, 'erosion': 0.0, 'depth': 0.0, 'weirdness': 0.0, 'offset': 0.0}})
+    merged_dim = upstream('deeperdarker', DD, 'dimension', 'otherside')
+    merged_dim['generator']['biome_source'] = {'type': 'minecraft:multi_noise', 'biomes': entries}
+    bp(pid, DD, 'dimension', 'otherside', merged_dim)
+
+    bdd_surfaces = [
+        (f'{bdd}:echocaverns', (f'{bdd}:petrifiedsculk', f'{bdd}:petrifiedsculk')),
+        (f'{bdd}:darkwaters', (f'{bdd}:darkwetsculk', f'{bdd}:darkwetsculk')),
+        (f'{bdd}:quietwoods', (f'{bdd}:quietmossstone', f'{bdd}:quietstone')),
+        (f'{bdd}:deepabyss', ('minecraft:sculk', f'{bdd}:petrifiedsculk')),
+        (f'{bdd}:forgottenvalley', (f'{bdd}:sculkmossmud', f'{bdd}:sculkmud')),
+        (f'{bdd}:frozendepths', ('minecraft:ice', f'{bdd}:frozensculk')),
+    ]
+    bp(pid, DD, 'worldgen/noise_settings', 'otherside', build_otherside_noise_settings(bdd_surfaces))
+
+    # Clean 6 Beyond biome JSONs (deeperdarker:cave carver, vanilla ores and freeze_top_layer stripped)
+    def empty_spawners():
+        return {k: [] for k in ('monster', 'creature', 'ambient', 'axolotls', 'underground_water_creature', 'water_creature', 'water_ambient', 'misc')}
+
+    def bdd_biome_features(local_mods=None, underground_ores=None):
+        steps = [[] for _ in range(11)]
+        steps[1] = ['minecraft:lake_lava_underground']
+        if local_mods:
+            steps[2] = list(local_mods)
+        if underground_ores:
+            steps[6] = list(underground_ores)
+        return steps
+
+    bdd_biome_defs = {
+        'darkwaters': (0.1, 0.5, {
+            'ambient_sound': f'{bdd}:dark_beyond_ambient_1',
+            'music': {'sound': f'{bdd}:absolute_music', 'min_delay': 12000, 'max_delay': 24000, 'replace_current_music': True},
+            'foliage_color': 10387789, 'grass_color': 9470285, 'sky_color': -16768205, 'fog_color': -16767693,
+            'water_color': 4159204, 'water_fog_color': 329011,
+        }, bdd_biome_features()),
+        'deepabyss': (-0.1, 1.0, {
+            'ambient_sound': f'{bdd}:dark_beyond_ambient_1',
+            'music': {'sound': f'{bdd}:dark_light_music', 'min_delay': 12000, 'max_delay': 24000, 'replace_current_music': True},
+            'particle': {'options': {'type': f'{bdd}:sculkspores'}, 'probability': 0.04},
+            'foliage_color': 10387789, 'grass_color': 9470285, 'sky_color': -15132365, 'fog_color': -15132365,
+            'water_color': -15132365, 'water_fog_color': 329011,
+        }, bdd_biome_features(underground_ores=['minecraft:sculk_vein'])),
+        'echocaverns': (0.0, 0.4, {
+            'ambient_sound': f'{bdd}:dark_beyond_ambient_1',
+            'additions_sound': {'sound': f'{bdd}:far_scream_1', 'tick_chance': 0.0111},
+            'music': {'sound': f'{bdd}:dark_light_music', 'min_delay': 12000, 'max_delay': 24000, 'replace_current_music': True},
+            'particle': {'options': {'type': f'{bdd}:deepfog'}, 'probability': 0.1},
+            'foliage_color': 10387789, 'grass_color': 9470285, 'sky_color': -14784932, 'fog_color': -14784932,
+            'water_color': 4159204, 'water_fog_color': 329011,
+        }, bdd_biome_features()),
+        'forgottenvalley': (0.2, 0.5, {
+            'ambient_sound': f'{bdd}:dark_beyond_ambient_1',
+            'music': {'sound': f'{bdd}:absolute_music', 'min_delay': 12000, 'max_delay': 24000, 'replace_current_music': True},
+            'particle': {'options': {'type': f'{bdd}:obscurefog'}, 'probability': 0.1},
+            'foliage_color': 10387789, 'grass_color': 9470285, 'sky_color': -14521486, 'fog_color': -14521486,
+            'water_color': 4159204, 'water_fog_color': 329011,
+        }, bdd_biome_features()),
+        'frozendepths': (-0.1, 0.5, {
+            'ambient_sound': f'{bdd}:dark_beyond_ambient_1',
+            'music': {'sound': f'{bdd}:boketto_music', 'min_delay': 12000, 'max_delay': 24000, 'replace_current_music': True},
+            'particle': {'options': {'type': 'minecraft:snowflake'}, 'probability': 0.005},
+            'foliage_color': 10387789, 'grass_color': 9470285, 'sky_color': -10904660, 'fog_color': 12638463,
+            'water_color': 4159204, 'water_fog_color': 329011,
+        }, bdd_biome_features(local_mods=['minecraft:amethyst_geode'])),
+        'quietwoods': (0.3, 0.5, {
+            'ambient_sound': f'{bdd}:dark_beyond_ambient_1',
+            'music': {'sound': f'{bdd}:boketto_music', 'min_delay': 12000, 'max_delay': 24000, 'replace_current_music': True},
+            'foliage_color': 10387789, 'grass_color': 9470285, 'sky_color': -8443048, 'fog_color': -8442794,
+            'water_color': -12961465, 'water_fog_color': 329011,
+        }, bdd_biome_features()),
+    }
+    for name, (temp, downfall, effects, feat_steps) in bdd_biome_defs.items():
+        bp(pid, bdd, 'worldgen/biome', name, {
+            'has_precipitation': True,
+            'temperature': temp,
+            'downfall': downfall,
+            'effects': effects,
+            'spawners': empty_spawners(),
+            'spawn_costs': {},
+            'carvers': {'air': [f'{DD}:cave']},
+            'features': feat_steps,
+        })
+
+    # Strip redundant generic Beyond ores, heightmapped echopyramids, and leaked forge:any modifiers
+    bp(pid, ATS, 'forge/biome_modifier', 'z_compat/bdd_0_strip_native_replaced', {
+        'type': 'forge:remove_features',
+        'biomes': f'#{ATS}:otherside/{bdd}',
+        'steps': 'surface_structures',
+        'features': [f'{bdd}:{f}' for f in (
+            'abondeddebrisspawn', 'echoorespawn', 'ironorespawn', 'goldorespawn',
+            'diamondorespawn', 'lapisorespawn', 'darksculkfeature', 'fadedsculkbiomespawn',
+            'frozensculkfeature', 'obscurestonespawn', 'quietbiomespawnblocks', 'echopyramids',
+        )],
+    })
+    bp(pid, ATS, 'forge/biome_modifier', 'z_compat/bdd_0_strip_leaked_forge_any', {
+        'type': 'forge:remove_features',
+        'biomes': f'#{ATS}:otherside/{bdd}',
+        'steps': 'underground_ores',
+        'features': [f'{CALL}:swampblock', f'{ARDA}:ancient_granite_wall', f'{ARDA}:sculk_eye_block'],
+    })
+
+    # Ordered Otherside ores, distinctive Beyond deposits retargeted onto deeperdarker:sculk_stone, and cavern echopyramids
+    bp(pid, ATS, 'forge/biome_modifier', 'z_compat/bdd_1_clamped_sculk_patch', {
+        'type': 'forge:add_features',
+        'biomes': f'{bdd}:deepabyss',
+        'step': 'underground_ores',
+        'features': f'{ATS}:otherside/sculk_patch_deep_dark',
+    })
+    bp(pid, ATS, 'forge/biome_modifier', 'z_compat/bdd_2_sculk_stone_ores', {
+        'type': 'forge:add_features',
+        'biomes': f'#{ATS}:otherside/{bdd}',
+        'step': 'underground_ores',
+        'features': [f'{DD}:sculk_{o}' for o in DD_SCULK_ORES],
+    })
+
+    # Retargeted configured & placed features
+    bp(pid, ATS, 'worldgen/configured_feature', 'compat/bdd_abondeddebris', {
+        'type': 'minecraft:scattered_ore',
+        'config': {'size': 3, 'discard_chance_on_air_exposure': 1.0,
+                   'targets': [{'target': OTHERSIDE_ROCK, 'state': {'Name': f'{bdd}:abondeddebrisblock'}}]},
+    })
+    bp(pid, ATS, 'worldgen/placed_feature', 'compat/bdd_abondeddebris', {
+        'feature': f'{ATS}:compat/bdd_abondeddebris',
+        'placement': [
+            {'type': 'minecraft:count', 'count': 2}, {'type': 'minecraft:in_square'},
+            {'type': 'minecraft:height_range', 'height': {'type': 'minecraft:trapezoid', 'min_inclusive': {'absolute': 8}, 'max_inclusive': {'absolute': 25}}},
+            {'type': 'minecraft:biome'},
+        ],
+    })
+    bp(pid, ATS, 'forge/biome_modifier', 'z_compat/bdd_3_abondeddebris', {
+        'type': 'forge:add_features',
+        'biomes': [f'{bdd}:{b}' for b in ('darkwaters', 'deepabyss', 'echocaverns', 'forgottenvalley', 'quietwoods')],
+        'step': 'underground_ores',
+        'features': f'{ATS}:compat/bdd_abondeddebris',
+    })
+
+    bp(pid, ATS, 'worldgen/configured_feature', 'compat/bdd_echo_crystal', {
+        'type': 'minecraft:ore',
+        'config': {'size': 6, 'discard_chance_on_air_exposure': 0.0,
+                   'targets': [{'target': OTHERSIDE_ROCK, 'state': {'Name': f'{bdd}:echocrystall'}}]},
+    })
+    bp(pid, ATS, 'worldgen/placed_feature', 'compat/bdd_echo_crystal', {
+        'feature': f'{ATS}:compat/bdd_echo_crystal',
+        'placement': [
+            {'type': 'minecraft:count', 'count': 10}, {'type': 'minecraft:in_square'},
+            {'type': 'minecraft:height_range', 'height': {'type': 'minecraft:trapezoid', 'min_inclusive': {'absolute': 10}, 'max_inclusive': {'absolute': 118}}},
+            {'type': 'minecraft:biome'},
+        ],
+    })
+    bp(pid, ATS, 'forge/biome_modifier', 'z_compat/bdd_4_echo_crystal', {
+        'type': 'forge:add_features',
+        'biomes': f'{bdd}:echocaverns',
+        'step': 'underground_ores',
+        'features': f'{ATS}:compat/bdd_echo_crystal',
+    })
+
+    bp(pid, ATS, 'worldgen/configured_feature', 'compat/bdd_petrified_sculk', {
+        'type': 'minecraft:ore',
+        'config': {'size': 32, 'discard_chance_on_air_exposure': 0.0,
+                   'targets': [{'target': OTHERSIDE_ROCK, 'state': {'Name': f'{bdd}:petrifiedsculk'}}]},
+    })
+    bp(pid, ATS, 'worldgen/placed_feature', 'compat/bdd_petrified_sculk', {
+        'feature': f'{ATS}:compat/bdd_petrified_sculk',
+        'placement': [
+            {'type': 'minecraft:count', 'count': 6}, {'type': 'minecraft:in_square'},
+            {'type': 'minecraft:height_range', 'height': {'type': 'minecraft:uniform', 'min_inclusive': {'absolute': 8}, 'max_inclusive': {'absolute': 112}}},
+            {'type': 'minecraft:biome'},
+        ],
+    })
+    bp(pid, ATS, 'forge/biome_modifier', 'z_compat/bdd_5_petrified_sculk', {
+        'type': 'forge:add_features',
+        'biomes': [f'{bdd}:{b}' for b in ('darkwaters', 'deepabyss', 'echocaverns', 'forgottenvalley', 'quietwoods')],
+        'step': 'underground_ores',
+        'features': f'{ATS}:compat/bdd_petrified_sculk',
+    })
+
+    # Per-biome signature substrate blobs in underground_decoration
+    blob_specs = [
+        ('darkwaters', 'darkwetsculk', (3, 7), 40, (1, 126)),
+        ('forgottenvalley', 'fadedsculk', (3, 7), 40, (1, 126)),
+        ('frozendepths', 'frozensculk', (5, 9), 40, (1, 126)),
+        ('echocaverns', 'echostone', (3, 7), 60, (1, 126)),
+        ('quietwoods', 'mutesculk', (3, 7), 45, (3, 124)),
+    ]
+    for biome_name, block_id, (rlo, rhi), count, (ylo, yhi) in blob_specs:
+        fid = f'compat/bdd_blobs_{block_id}'
+        bp(pid, ATS, 'worldgen/configured_feature', fid, {
+            'type': 'minecraft:netherrack_replace_blobs',
+            'config': {
+                'target': {'Name': f'{DD}:sculk_stone'},
+                'state': {'Name': f'{bdd}:{block_id}'},
+                'radius': {'type': 'uniform', 'value': {'min_inclusive': rlo, 'max_inclusive': rhi}},
+            },
+        })
+        bp(pid, ATS, 'worldgen/placed_feature', fid, {
+            'feature': f'{ATS}:{fid}',
+            'placement': [
+                {'type': 'minecraft:count', 'count': count}, {'type': 'minecraft:in_square'},
+                {'type': 'minecraft:height_range', 'height': {'type': 'minecraft:uniform', 'min_inclusive': {'absolute': ylo}, 'max_inclusive': {'absolute': yhi}}},
+                {'type': 'minecraft:biome'},
+            ],
+        })
+        bp(pid, ATS, 'forge/biome_modifier', f'z_compat/bdd_6_blobs_{biome_name}', {
+            'type': 'forge:add_features',
+            'biomes': f'{bdd}:{biome_name}',
+            'step': 'underground_decoration',
+            'features': f'{ATS}:{fid}',
+        })
+
+    # Cavern-safe echopyramids (replaces heightmapped echopyramids)
+    bp(pid, ATS, 'worldgen/configured_feature', 'compat/bdd_echopyramids', {
+        'type': 'minecraft:forest_rock',
+        'config': {'state': {'Name': f'{bdd}:echocrystall'}},
+    })
+    bp(pid, ATS, 'worldgen/placed_feature', 'compat/bdd_echopyramids', {
+        'feature': f'{ATS}:compat/bdd_echopyramids',
+        'placement': coel(1) + [
+            {'type': 'minecraft:block_predicate_filter', 'predicate': {'type': 'minecraft:all_of', 'predicates': [
+                {'type': 'minecraft:matching_blocks', 'offset': [0, -1, 0], 'blocks': [f'{bdd}:petrifiedsculk', f'{DD}:sculk_stone']},
+                {'type': 'minecraft:matching_blocks', 'offset': [0, 3, 0], 'blocks': AIRS},
+            ]}},
+            {'type': 'minecraft:biome'},
+        ],
+    })
+    bp(pid, ATS, 'forge/biome_modifier', 'z_compat/bdd_7_echopyramids', {
+        'type': 'forge:add_features',
+        'biomes': f'{bdd}:echocaverns',
+        'step': 'surface_structures',
+        'features': f'{ATS}:compat/bdd_echopyramids',
+    })
+
+    # Moderate native Otherside spawns across Beyond biomes
+    bp(pid, ATS, 'forge/biome_modifier', 'z_compat/bdd_spawns_otherside', {
+        'type': 'forge:add_spawns',
+        'biomes': f'#{ATS}:otherside/{bdd}',
+        'spawners': [spawn(f'{DD}:shattered', 3, 1, 2), spawn(f'{DD}:sculk_snapper', 2, 1, 1), spawn(f'{DD}:sculk_centipede', 2, 1, 1)],
+    })
+
+    # All 8 Beyond Deepest Dark structures adapted cleanly to allthesculk:cavern_jigsaw
+    # name -> (biomes, size, dist, step, cavern_overrides, spacing, separation, salt, exclusion_set)
+    bdd_structures = [
+        ('ancienttomb', [f'{bdd}:deepabyss', f'{bdd}:echocaverns', f'{bdd}:forgottenvalley'], 2, 116, 'underground_structures',
+         {'min_floor_y': 16, 'max_floor_y': 64, 'clearance': 24}, 44, 18, 962432619, f'{DD}:ancient_temple'),
+        ('abondedancientcity', [f'{bdd}:deepabyss', f'{bdd}:forgottenvalley'], 7, 116, 'underground_decoration',
+         {'min_floor_y': 16, 'max_floor_y': 72, 'clearance': 22}, 52, 20, 2101244194, f'{bdd}:ancienttomb'),
+        ('abondedancientvillage', [f'{bdd}:deepabyss', f'{bdd}:forgottenvalley', f'{bdd}:quietwoods'], 7, 96, 'surface_structures',
+         {'clearance': 16}, 44, 16, 1171856398, f'{bdd}:abondedancientcity'),
+        ('ancient_citadel', [f'{bdd}:deepabyss', f'{bdd}:echocaverns'], 7, 116, 'surface_structures',
+         {'min_floor_y': 16, 'max_floor_y': 68, 'clearance': 24}, 52, 20, 157001876, f'{bdd}:ancienttomb'),
+        ('ancientcatacombs', [f'{bdd}:deepabyss', f'{bdd}:darkwaters', f'{bdd}:echocaverns'], 5, 116, 'surface_structures',
+         {'min_floor_y': 14, 'max_floor_y': 52, 'clearance': 14}, 42, 16, 816411357, f'{bdd}:ancient_citadel'),
+        ('ancientportal', bdd_all, 1, 64, 'surface_structures',
+         {'clearance': 12}, 36, 14, 1044773749, None),
+        ('ancientruins', bdd_all, 2, 64, 'surface_structures',
+         {'clearance': 10}, 28, 10, 1470030329, None),
+        ('crystallcave', [f'{bdd}:frozendepths', f'{bdd}:echocaverns'], 1, 64, 'surface_structures',
+         {'min_floor_y': 12, 'max_floor_y': 56, 'clearance': 10}, 26, 10, 980198935, None),
+    ]
+    for name, biomes, size, dist, step, cavern, spacing, sep, salt, excl in bdd_structures:
+        bp(pid, ATS, 'tags/worldgen/biome', f'has_structure/{bdd}/{name}', {'replace': False, 'values': opt_tag(biomes)})
+        bp(pid, bdd, 'worldgen/structure', name, {
+            'type': f'{ATS}:cavern_jigsaw',
+            'biomes': f'#{ATS}:has_structure/{bdd}/{name}',
+            'step': step,
+            'terrain_adaptation': 'beard_box',
+            'spawn_overrides': {},
+            'start_pool': f'{bdd}:{name}',
+            'size': size,
+            'max_distance_from_center': dist,
+            'start_height': {'type': 'minecraft:constant', 'value': {'absolute': 32}},
+            'use_expansion_hack': False,
+            'otherside': dict({
+                'min_floor_y': 18, 'max_floor_y': 80, 'clearance': 8, 'floor_offset': -1,
+                'min_y': 6, 'max_y': 114, 'min_open_columns': 3, 'require_perimeter_open': True,
+            }, **cavern),
+        })
+        placement = {'type': 'minecraft:random_spread', 'spacing': spacing, 'separation': sep, 'salt': salt}
+        if excl:
+            placement['exclusion_zone'] = {'other_set': excl, 'chunk_count': 6}
+        bp(pid, bdd, 'worldgen/structure_set', name, {
+            'structures': [{'structure': f'{bdd}:{name}', 'weight': 1}],
+            'placement': placement,
+        })
+
+    # Redirect Beyond Deepest Dark dimension advancements onto integrated Otherside + add ATS optional advancements
+    bp(pid, bdd, 'advancements', 'darkbeyondentrance', {
+        'display': {
+            'icon': {'item': f'{bdd}:darkbeyond'},
+            'title': {'translate': 'advancements.darkbeyondentrance.title'},
+            'description': {'translate': 'advancements.darkbeyondentrance.descr'},
+            'frame': 'goal', 'show_toast': True, 'announce_to_chat': True, 'hidden': False,
+        },
+        'criteria': {'darkbeyondentrance_0': {'trigger': 'minecraft:changed_dimension', 'conditions': {'to': f'{DD}:otherside'}}},
+        'rewards': {'experience': 20},
+        'parent': f'{bdd}:getabondedsouls',
+    })
+    bp(pid, bdd, 'advancements', 'leavedarkbeyond', {
+        'display': {
+            'icon': {'item': f'{bdd}:wardiniumarmor_helmet'},
+            'title': {'translate': 'advancements.leavedarkbeyond.title'},
+            'description': {'translate': 'advancements.leavedarkbeyond.descr'},
+            'frame': 'challenge', 'show_toast': True, 'announce_to_chat': True, 'hidden': False,
+        },
+        'criteria': {'leavedarkbeyond_0': {'trigger': 'minecraft:changed_dimension', 'conditions': {'from': f'{DD}:otherside'}}},
+        'rewards': {'experience': 30},
+        'parent': f'{bdd}:getabondedsouls',
+    })
+    bp(pid, bdd, 'advancements', 'intheendofjourney', {
+        'display': {
+            'icon': {'item': f'{bdd}:secretmusicdiscepilogue'},
+            'title': {'translate': 'advancements.intheendofjourney.title'},
+            'description': {'translate': 'advancements.intheendofjourney.descr'},
+            'frame': 'challenge', 'show_toast': True, 'announce_to_chat': True, 'hidden': False,
+        },
+        'criteria': {
+            'intheendofjourney_0': {'trigger': 'minecraft:inventory_changed', 'conditions': {'items': [{'items': [f'{bdd}:musicdisccoda'], 'count': {'min': 1, 'max': 1}}]}},
+            'intheendofjourney_1': {'trigger': 'minecraft:inventory_changed', 'conditions': {'items': [{'items': [f'{bdd}:infiniteancientsoullamp'], 'count': {'min': 1, 'max': 1}}]}},
+            'intheendofjourney_2': {'trigger': 'minecraft:inventory_changed', 'conditions': {'items': [{'items': [f'{bdd}:liberatorblade'], 'count': {'min': 1, 'max': 1}}]}},
+            'intheendofjourney_3': {'trigger': 'minecraft:inventory_changed', 'conditions': {'items': [{'items': [f'{bdd}:ancienttotem'], 'count': {'min': 1, 'max': 1}}]}},
+            'intheendofjourney_4': {'trigger': 'minecraft:changed_dimension', 'conditions': {'from': f'{DD}:otherside'}},
+        },
+        'rewards': {'experience': 600, 'recipes': [f'{bdd}:epiloguecraft']},
+        'parent': f'{bdd}:thelastnote',
+    })
+
+    explore_crit = {b: {'trigger': 'minecraft:location', 'conditions': {'player': [{
+        'condition': 'minecraft:entity_properties', 'entity': 'this',
+        'predicate': {'location': {'biome': f'{bdd}:{b}', 'dimension': f'{DD}:otherside'}},
+    }]}} for b in bdd_biomes}
+    bp(pid, ATS, 'advancements', 'compat/explore_beyond_deepest_dark', {
+        'parent': f'{ATS}:route/enter_otherside',
+        'display': disp(f'{bdd}:darkbeyond', 'compat.explore_beyond_deepest_dark', frame='goal'),
+        'criteria': explore_crit,
+        'requirements': [list(explore_crit)],
+    })
+    bp(pid, ATS, 'advancements', 'compat/boss_ancient_fallen', {
+        'parent': f'{ATS}:compat/explore_beyond_deepest_dark',
+        'display': disp(f'{bdd}:purgedsacrifice', 'compat.boss_ancient_fallen', frame='challenge'),
+        'criteria': {'killed': {'trigger': 'minecraft:player_killed_entity',
+                                'conditions': {'entity': [{'condition': 'minecraft:entity_properties', 'entity': 'this',
+                                                           'predicate': {'type': f'{bdd}:ancientfallen'}}]}}},
+    })
+
+
 def item_tags():
     opt = lambda ids: [{'id': i, 'required': False} for i in ids]
     planks = [f'{ARDA}:{p}' for p in ('sculk_log_planks', 'black_birch_planks', 'wisterya_planks', 'radioactive_balsa_planks')] + [f'{CALL}:silentreeplanks']
@@ -628,6 +1510,13 @@ def item_tags():
     d(ATS, 'tags/items', 'radioactive_fuel', {'replace': False, 'values': opt([f'{ARDA}:radioactive_mushroom'])})
     # Call's three ritual altars: a summon is refused while that altar's boss is already awake nearby.
     d(ATS, 'tags/blocks', 'boss_altars', {'replace': False, 'values': opt([f'{CALL}:stone_of_sacrificial', f'{CALL}:corruptedstone', f'{CALL}:darkstone'])})
+    # Extend Deeper and Darker's Otherside carver block tag with donor biome floor/rock blocks so deeperdarker:cave carves cleanly.
+    d(DD, 'tags/blocks', 'otherside_carver_replaceables', {'replace': False, 'values': opt([
+        f'{CALL}:deepstone', f'{CALL}:deepgrass', f'{CALL}:rotteddepthstone', f'{CALL}:heatedstone',
+        f'{CALL}:swampblock', f'{CALL}:lostsoulssoil', f'{CALL}:lostsoulssand',
+        f'{ARDA}:sculk_grass_block', f'{ARDA}:mycelium_sculk_grass', f'{ARDA}:soul_sculk_grass',
+        f'{ARDA}:ancient_sand', f'{ARDA}:sculk_moss_block', f'{ARDA}:wisterya_sculk_grass',
+        f'{ARDA}:radioactive_sculk_grass_block', f'{ARDA}:radioactive_sculk', f'{ARDA}:deep_granulite_stone'])})
 
 
 def advancement(path, display, criteria, parent=None, rewards=None, requirements=None, ns=ATS):
@@ -815,8 +1704,8 @@ ID_PATTERN = re.compile(r'^#?((?:deeperdarker|callfromthedepth_|sculks_of_arda|a
 
 
 def validate():
-    """Every upstream ID written must exist in the resolved registries (evidence/inventory/baseline_inventory.json)
-    or be generated here. A wrong ID in an additive vanilla tag would otherwise make the whole tag fail to load."""
+    """Every upstream ID written (including core references inside builtin_packs/) must exist in the resolved
+    registries (evidence/inventory/*_inventory.json) or be generated here."""
     known = set()
     invs = [json.loads(p.read_text()) for p in sorted((ROOT / 'evidence' / 'inventory').glob('*_inventory.json'))]
     for key, val in [kv for inv in invs for kv in inv.items()]:
@@ -828,17 +1717,23 @@ def validate():
     generated = set()
     for rel in WRITTEN:
         parts = pathlib.PurePosixPath(rel).parts
-        if parts[0] == 'data':
-            ns = parts[1]
-            sub = '/'.join(parts[2:])
-            for kind in ('loot_modifiers/', 'worldgen/placed_feature/', 'worldgen/configured_feature/', 'loot_tables/', 'recipes/', 'advancements/',
-                         'tags/worldgen/biome/', 'tags/worldgen/structure/', 'tags/items/', 'tags/blocks/', 'tags/fluids/'):
-                if sub.startswith(kind):
-                    generated.add(f'{ns}:{sub[len(kind):-5]}')
+        if parts[0] == 'data' and len(parts) >= 3:
+            ns, sub = parts[1], '/'.join(parts[2:])
+        elif parts[0] == 'builtin_packs' and len(parts) >= 5 and parts[2] == 'data':
+            ns, sub = parts[3], '/'.join(parts[4:])
+        else:
+            continue
+        for kind in ('loot_modifiers/', 'worldgen/placed_feature/', 'worldgen/configured_feature/', 'loot_tables/', 'recipes/', 'advancements/',
+                     'tags/worldgen/biome/', 'tags/worldgen/structure/', 'tags/items/', 'tags/blocks/', 'tags/fluids/', 'tags/entity_types/'):
+            if sub.startswith(kind):
+                generated.add(f'{ns}:{sub[len(kind):-5]}')
     generated |= {f'{ATS}:{i}' for i in ATS_ITEMS} | {f'{ATS}:item/{i}' for i in ATS_ITEMS} | {f'{ATS}:block/{i}' for i in ATS_ITEMS}
     generated |= {f'{ATS}:item/echo_reliquary', f'{ATS}:echo_reliquary', f'{ATS}:add_table', f'{ATS}:canonical_award', f'{ATS}:cavern_jigsaw', f'{ATS}:fill_empty_container', f'{ATS}:config'}
     upstream_templates = {f'{ns}:{p.stem}' for mod, ns in (('callfromthedepth', CALL), ('sculks_of_arda', ARDA), ('deeperdarker', DD))
                           for p in (EXTRACT / mod / 'data' / ns / 'structures').rglob('*.nbt')}
+    upstream_carvers = {f'{ns}:{p.stem}' for mod, ns in (('callfromthedepth', CALL), ('sculks_of_arda', ARDA), ('deeperdarker', DD))
+                        for p in (EXTRACT / mod / 'data' / ns / 'worldgen/configured_carver').rglob('*.json')}
+    known |= upstream_carvers
     bad = []
 
     def walk(o, rel):
@@ -863,7 +1758,7 @@ def validate():
 def main():
     if not EXTRACT.is_dir():
         sys.exit('missing .extract/: extract the pinned upstream jars first (docs/DEPENDENCIES.md)')
-    for p in OWNED:
+    for p in OWNED + LEGACY_OWNED:
         if p.exists():
             shutil.rmtree(p)
     tags_biomes()
@@ -875,6 +1770,9 @@ def main():
     spawns()
     structures()
     recipes()
+    compat_packs_group1()
+    compat_packs_group2()
+    compat_packs_group3()
     item_tags()
     advancements()
     loot()

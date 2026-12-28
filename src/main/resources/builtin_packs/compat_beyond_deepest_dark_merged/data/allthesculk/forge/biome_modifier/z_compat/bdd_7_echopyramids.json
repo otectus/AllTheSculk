@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "beyond_deepest_dark:echocaverns",
+  "step": "surface_structures",
+  "features": "allthesculk:compat/bdd_echopyramids"
+}

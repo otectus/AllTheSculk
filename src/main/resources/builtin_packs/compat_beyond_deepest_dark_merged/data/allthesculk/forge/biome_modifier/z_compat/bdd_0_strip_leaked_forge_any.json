@@ -1,0 +1,10 @@
+{
+  "type": "forge:remove_features",
+  "biomes": "#allthesculk:otherside/beyond_deepest_dark",
+  "steps": "underground_ores",
+  "features": [
+    "callfromthedepth_:swampblock",
+    "sculks_of_arda:ancient_granite_wall",
+    "sculks_of_arda:sculk_eye_block"
+  ]
+}

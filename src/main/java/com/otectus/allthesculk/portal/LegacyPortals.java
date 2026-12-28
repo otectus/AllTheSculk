@@ -1,6 +1,7 @@
 package com.otectus.allthesculk.portal;
 
 import com.otectus.allthesculk.Upstream;
+import com.otectus.allthesculk.compat.BeyondDeepestDarkCompat;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.server.level.ServerLevel;
@@ -52,6 +53,22 @@ public final class LegacyPortals {
 
     public static boolean isDonorPortal(BlockState state) {
         return Upstream.is(state, Upstream.DEPTH_PORTAL) || Upstream.is(state, Upstream.SCULK_WORLD_PORTAL);
+    }
+
+    public static boolean isBeyondPortal(BlockState state) {
+        return Upstream.is(state, BeyondDeepestDarkCompat.PORTAL_BLOCK);
+    }
+
+    public static boolean relightBeyondPortal(ServerLevel level, BlockPos start) {
+        BlockState kind = level.getBlockState(start);
+        if (!isBeyondPortal(kind)) return false;
+        List<BlockPos> blocks = connected(level, start, kind);
+        for (BlockPos p : blocks) level.setBlock(p, Blocks.AIR.defaultBlockState(), 2 | 16);
+        BlockPos lowest = blocks.stream().min(Comparator.<BlockPos>comparingInt(BlockPos::getY)
+                .thenComparingInt(BlockPos::getX).thenComparingInt(BlockPos::getZ)).orElse(start);
+        boolean lit = OthersidePortals.block().spawnPortal(level, lowest);
+        for (BlockPos p : blocks) level.sendBlockUpdated(p, kind, level.getBlockState(p), 3);
+        return lit;
     }
 
     /**

@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "beyond_deepest_dark:deepabyss",
+      "required": false
+    },
+    {
+      "id": "beyond_deepest_dark:echocaverns",
+      "required": false
+    },
+    {
+      "id": "beyond_deepest_dark:forgottenvalley",
+      "required": false
+    }
+  ]
+}

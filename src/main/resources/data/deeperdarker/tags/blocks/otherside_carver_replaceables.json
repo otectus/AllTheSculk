@@ -1,0 +1,69 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "callfromthedepth_:deepstone",
+      "required": false
+    },
+    {
+      "id": "callfromthedepth_:deepgrass",
+      "required": false
+    },
+    {
+      "id": "callfromthedepth_:rotteddepthstone",
+      "required": false
+    },
+    {
+      "id": "callfromthedepth_:heatedstone",
+      "required": false
+    },
+    {
+      "id": "callfromthedepth_:swampblock",
+      "required": false
+    },
+    {
+      "id": "callfromthedepth_:lostsoulssoil",
+      "required": false
+    },
+    {
+      "id": "callfromthedepth_:lostsoulssand",
+      "required": false
+    },
+    {
+      "id": "sculks_of_arda:sculk_grass_block",
+      "required": false
+    },
+    {
+      "id": "sculks_of_arda:mycelium_sculk_grass",
+      "required": false
+    },
+    {
+      "id": "sculks_of_arda:soul_sculk_grass",
+      "required": false
+    },
+    {
+      "id": "sculks_of_arda:ancient_sand",
+      "required": false
+    },
+    {
+      "id": "sculks_of_arda:sculk_moss_block",
+      "required": false
+    },
+    {
+      "id": "sculks_of_arda:wisterya_sculk_grass",
+      "required": false
+    },
+    {
+      "id": "sculks_of_arda:radioactive_sculk_grass_block",
+      "required": false
+    },
+    {
+      "id": "sculks_of_arda:radioactive_sculk",
+      "required": false
+    },
+    {
+      "id": "sculks_of_arda:deep_granulite_stone",
+      "required": false
+    }
+  ]
+}

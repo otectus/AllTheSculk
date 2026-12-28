@@ -1,0 +1,34 @@
+{
+  "parent": "allthesculk:compat/explore_beyond_deepest_dark",
+  "display": {
+    "icon": {
+      "item": "beyond_deepest_dark:purgedsacrifice"
+    },
+    "title": {
+      "translate": "advancements.allthesculk.compat.boss_ancient_fallen.title"
+    },
+    "description": {
+      "translate": "advancements.allthesculk.compat.boss_ancient_fallen.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "killed": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "beyond_deepest_dark:ancientfallen"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

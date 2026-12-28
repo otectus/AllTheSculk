@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "beyond_deepest_dark:frozendepths",
+      "required": false
+    },
+    {
+      "id": "beyond_deepest_dark:echocaverns",
+      "required": false
+    }
+  ]
+}

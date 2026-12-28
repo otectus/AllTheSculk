@@ -3,6 +3,8 @@ package com.otectus.allthesculk.client.compat.jei;
 import com.otectus.allthesculk.AllTheSculk;
 import com.otectus.allthesculk.Upstream;
 import com.otectus.allthesculk.boss.Boss;
+import com.otectus.allthesculk.compat.BeyondDeepestDarkCompat;
+import com.otectus.allthesculk.compat.Integrations;
 import com.otectus.allthesculk.content.RetiredItems;
 import com.otectus.allthesculk.material.MaterialRecords;
 import com.otectus.allthesculk.material.MaterialSnapshot;
@@ -88,6 +90,28 @@ public final class AllTheSculkJeiPlugin implements IModPlugin {
         reg.addItemStackInfo(new ItemStack(ATSRegistries.ECHO_RELIQUARY.get()), Component.translatable("jei.allthesculk.info.echo_reliquary"));
         List<ItemStack> legacy = shownMaterials.stream().filter(m -> !m.canonical().isEmpty()).flatMap(m -> m.sources().stream()).toList();
         if (!legacy.isEmpty()) reg.addItemStackInfo(legacy, Component.translatable("jei.allthesculk.info.legacy_ore"));
+        if (Integrations.Entry.SPELLBOOKS.isActive()) {
+            info(reg, Upstream.rl("darkermagic", "mage_journal"), "mage_journal");
+            info(reg, Upstream.rl("darkermagic", "sculk_rod"), "sculk_rod");
+            info(reg, Upstream.rl("darkermagic", "volume_of_the_deep"), "volume_of_the_deep");
+        }
+        if (Integrations.Entry.DELIGHT.isActive()) {
+            info(reg, Upstream.rl("deeperdelight", "sculk_marrow"), "sculk_marrow");
+            info(reg, Upstream.rl("deeperdelight", "hush_stew"), "hush_stew");
+        }
+        if (Integrations.Entry.SOUL_ELYTRA_FUSION.isActive()) {
+            info(reg, Upstream.rl("deeperenderelytra", "ignitium_soul_elytra_chestplate"), "ignitium_soul_elytra_chestplate");
+            info(reg, Upstream.rl("cataclysm", "mechanical_fusion_anvil"), "mechanical_fusion_anvil");
+        }
+        if (Integrations.Entry.CREATE_DEEP_DARK.isActive()) {
+            info(reg, Upstream.rl("create_deep_dark", "echo_ingot"), "echo_ingot");
+            info(reg, Upstream.rl("create_deep_dark", "echo_cake"), "echo_cake");
+        }
+        if (Integrations.Entry.BEYOND_DEEPEST_DARK.isActive()) {
+            info(reg, BeyondDeepestDarkCompat.ANCIENT_PRISM, "beyond_prism");
+            info(reg, BeyondDeepestDarkCompat.PURGED_SACRIFICE, "purged_sacrifice");
+            info(reg, BeyondDeepestDarkCompat.SACRIFICIAL_TABLE, "sacrificial_table");
+        }
     }
 
     private static void info(IRecipeRegistration reg, ResourceLocation item, String key) {

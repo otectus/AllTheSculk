@@ -1,0 +1,32 @@
+{
+  "parent": "allthesculk:route/enter_otherside",
+  "display": {
+    "icon": {
+      "item": "deeperdelight:sculk_marrow"
+    },
+    "title": {
+      "translate": "advancements.allthesculk.compat.delight_marrow_trail.title"
+    },
+    "description": {
+      "translate": "advancements.allthesculk.compat.delight_marrow_trail.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_sculk_bone": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "deeperdarker:sculk_bone"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

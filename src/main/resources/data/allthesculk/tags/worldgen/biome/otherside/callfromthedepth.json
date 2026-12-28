@@ -1,14 +1,41 @@
 {
   "replace": false,
   "values": [
-    "callfromthedepth_:deepdepth",
-    "callfromthedepth_:deepforest",
-    "callfromthedepth_:forgottenforest",
-    "callfromthedepth_:deepamethistforest",
-    "callfromthedepth_:skulkswamp",
-    "callfromthedepth_:strongsculkswamp",
-    "callfromthedepth_:deeprot",
-    "callfromthedepth_:lostsoulsbiome",
-    "callfromthedepth_:deepmagma"
+    {
+      "id": "callfromthedepth_:deepdepth",
+      "required": false
+    },
+    {
+      "id": "callfromthedepth_:deepforest",
+      "required": false
+    },
+    {
+      "id": "callfromthedepth_:forgottenforest",
+      "required": false
+    },
+    {
+      "id": "callfromthedepth_:deepamethistforest",
+      "required": false
+    },
+    {
+      "id": "callfromthedepth_:skulkswamp",
+      "required": false
+    },
+    {
+      "id": "callfromthedepth_:strongsculkswamp",
+      "required": false
+    },
+    {
+      "id": "callfromthedepth_:deeprot",
+      "required": false
+    },
+    {
+      "id": "callfromthedepth_:lostsoulsbiome",
+      "required": false
+    },
+    {
+      "id": "callfromthedepth_:deepmagma",
+      "required": false
+    }
   ]
 }

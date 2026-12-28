@@ -1,0 +1,30 @@
+{
+  "type": "allthesculk:cavern_jigsaw",
+  "start_pool": "darkermagic:forgotten_portal/start_pool",
+  "size": 2,
+  "max_distance_from_center": 80,
+  "biomes": "#darkermagic:has_structure/forgotten_portal",
+  "step": "underground_structures",
+  "terrain_adaptation": "beard_box",
+  "start_height": {
+    "type": "minecraft:uniform",
+    "min_inclusive": {
+      "above_bottom": 18
+    },
+    "max_inclusive": {
+      "above_bottom": 95
+    }
+  },
+  "use_expansion_hack": false,
+  "spawn_overrides": {},
+  "otherside": {
+    "min_floor_y": 18,
+    "max_floor_y": 84,
+    "clearance": 10,
+    "floor_offset": -1,
+    "min_y": 6,
+    "max_y": 114,
+    "min_open_columns": 3,
+    "require_perimeter_open": true
+  }
+}

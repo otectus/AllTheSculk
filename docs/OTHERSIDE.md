@@ -100,3 +100,25 @@ Arda's sculk creatures also still spawn in the Overworld's Deep Dark, as Arda's 
 
 Each biome keeps its own ambient loop and mood sounds; Arda's biomes, which ship none, borrow their neighbours'.
 Music is played by All the Sculk's director: see [Music](MUSIC.md).
+
+## Optional integration worldgen (`0.3.0`)
+
+Without optional add-ons, the Otherside uses the 21 biomes above. When supported optional mods are installed:
+
+- **Beyond Deepest Dark (opt-in `enableBeyondDeepestDarkMerge = true`):** expands the Otherside from a 5×5 to a 6×5
+  climate grid covering **27 biomes** (`2.86%–7.12%` per-biome shares across tested seeds, max nearest distance 773
+  blocks). The 6 added biomes join the existing habitats for landmarks and music:
+  - *Open ground:* `beyond_deepest_dark:deepabyss`
+  - *Temperate woods:* `beyond_deepest_dark:quietwoods`
+  - *Crystal and fungal caverns:* `beyond_deepest_dark:echocaverns`, `beyond_deepest_dark:frozendepths`
+  - *Wet, decayed and contaminated ground:* `beyond_deepest_dark:darkwaters`, `beyond_deepest_dark:forgottenvalley`
+  Nine Beyond deposits and decorations are retargeted onto `sculk_stone`, and Overworld carvers are replaced with
+  `deeperdarker:cave`. Keep `enableBeyondDeepestDarkMerge = false` (default) to leave `beyond_deepest_dark:darkbeyond`
+  separate.
+- **Resonant Synthesis (`enableResonantSynthesis = true`):** extends `resonant_synthesis:otherside_sculk_ore` and
+  `sculk_stone_otherside_ore` into compatible Call and Arda `sculk_stone` habitats while leaving gloomslate veins local
+  to Deeper and Darker biomes.
+- **Deep Dark: Regrowth (`enableRegrowth = true`):** keeps Regrowth's biomes Overworld-only and strips its 51
+  `forge:any`-injected Overworld features from `#allthesculk:otherside`.
+
+See [Optional integrations](INTEGRATIONS.md) for the full compatibility matrix.

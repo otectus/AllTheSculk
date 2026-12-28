@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:scattered_ore",
+  "config": {
+    "size": 3,
+    "discard_chance_on_air_exposure": 1.0,
+    "targets": [
+      {
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "deeperdarker:sculk_stone"
+        },
+        "state": {
+          "Name": "beyond_deepest_dark:abondeddebrisblock"
+        }
+      }
+    ]
+  }
+}

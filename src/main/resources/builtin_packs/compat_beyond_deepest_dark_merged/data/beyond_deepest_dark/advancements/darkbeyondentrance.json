@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "item": "beyond_deepest_dark:darkbeyond"
+    },
+    "title": {
+      "translate": "advancements.darkbeyondentrance.title"
+    },
+    "description": {
+      "translate": "advancements.darkbeyondentrance.descr"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "darkbeyondentrance_0": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "deeperdarker:otherside"
+      }
+    }
+  },
+  "rewards": {
+    "experience": 20
+  },
+  "parent": "beyond_deepest_dark:getabondedsouls"
+}

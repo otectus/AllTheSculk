@@ -3,6 +3,7 @@ package com.otectus.allthesculk.portal;
 import com.otectus.allthesculk.ATSConfig;
 import com.otectus.allthesculk.Feedback;
 import com.otectus.allthesculk.Upstream;
+import com.otectus.allthesculk.compat.BeyondDeepestDarkCompat;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.server.level.ServerLevel;
@@ -13,6 +14,7 @@ import net.minecraft.world.InteractionResult;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.phys.Vec3;
 import net.minecraftforge.event.entity.player.PlayerInteractEvent;
 import net.minecraftforge.eventbus.api.EventPriority;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
@@ -47,6 +49,8 @@ import net.minecraftforge.eventbus.api.SubscribeEvent;
  * All three run after a {@code RightClickBlock} event at HIGH priority is cancelled, so no mixin is needed.
  */
 public final class KeyIgnition {
+    private static final double WITNESS_RADIUS = 16.0;
+
     private KeyIgnition() {}
 
     @SubscribeEvent(priority = EventPriority.HIGH)
@@ -60,7 +64,7 @@ public final class KeyIgnition {
             if (event.getEntity() instanceof ServerPlayer player) {
                 Feedback.actionBar(player, "message.allthesculk.legacy_igniter");
             }
-        } else if (Upstream.is(stack, Upstream.HEART_OF_THE_DEEP) && !ATSConfig.HEART_IGNITES.get()) {
+        } else if (Upstream.is(stack, Upstream.HEART_OF_THE_DEEP) && !ATSConfig.heartIgnites()) {
             BlockPos target = event.getPos().relative(event.getHitVec().getDirection());
             Level level = event.getLevel();
             if (OthersidePortals.block().isPortal(level, target) != null) {
@@ -99,8 +103,17 @@ public final class KeyIgnition {
             }
             return;
         }
-        if (OthersidePortals.isPortal(at)) {
+        if (BeyondDeepestDarkCompat.isMergedActive(serverLevel) && LegacyPortals.isBeyondPortal(at)) {
+            if (LegacyPortals.relightBeyondPortal(serverLevel, target)) {
+                lit(serverLevel, player, stack, event, target);
+            } else {
+                Feedback.actionBar(player, "message.allthesculk.key.invalid_frame");
+            }
+            return;
+        }
+        if (OthersidePortals.isPortal(at) || OthersidePortals.isPortal(level.getBlockState(event.getPos()))) {
             Feedback.actionBar(player, "message.allthesculk.key.already_open");
+            Feedback.award(player, "route/open_the_way", "opened");
             return;
         }
         if (!at.isAir()) {
@@ -121,5 +134,13 @@ public final class KeyIgnition {
         }
         Feedback.actionBar(player, "message.allthesculk.key.opened");
         Feedback.award(player, "route/open_the_way", "opened");
+        Vec3 center = Vec3.atCenterOf(target);
+        double maxDistSq = WITNESS_RADIUS * WITNESS_RADIUS;
+        for (ServerPlayer witness : level.players()) {
+            if (witness != player && !witness.isSpectator()
+                    && witness.position().distanceToSqr(center) <= maxDistSq) {
+                Feedback.award(witness, "route/open_the_way", "opened");
+            }
+        }
     }
 }

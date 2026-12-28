@@ -1,0 +1,18 @@
+{
+  "structures": [
+    {
+      "structure": "beyond_deepest_dark:ancientcatacombs",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 42,
+    "separation": 16,
+    "salt": 816411357,
+    "exclusion_zone": {
+      "other_set": "beyond_deepest_dark:ancient_citadel",
+      "chunk_count": 6
+    }
+  }
+}

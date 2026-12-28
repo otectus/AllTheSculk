@@ -30,17 +30,25 @@ world preset needed.
 - **An advancement tab** that walks you from the first ingredient through every boss.
 - **Server-friendly.** Per-player portal links, double-summon protection, every amount configurable, operator
   diagnostics (`/allthesculk status`), and data-pack overrides for pack makers.
+- **Optional integrations (`0.3.0`).** Auto-activating compatibility bridges for 14 Forge 1.20.1 Deeper and Darker
+  add-ons and independent Deep Dark / Warden systems (Dungeons And Villages, Resonant Synthesis, Spellbooks,
+  Cataclysm Progression, Delight, Soul Elytra Fusion, ProjectE EMC guard, Deep Dark: Regrowth, Create: Deep Dark, Deep
+  Dark Trader, Sculk Horde, Super Warden, One Warden For Each Ancient City, and Warden Reborn), plus a 15th integration
+  for **Beyond Deepest Dark** (automatic Echo Shard Nugget recipe conflict resolution, plus an explicitly opt-in
+  27-biome merged world expansion with `enableBeyondDeepestDarkMerge = false` by default). See
+  [docs/INTEGRATIONS.md](docs/INTEGRATIONS.md).
 
 ## Requirements
 
-| Mod | Version | Side |
+| Mod / Runtime | Version | Side |
 |---|---|---|
+| Java | Java 17 (required by Minecraft 1.20.1 / Forge) | both |
 | Minecraft Forge | 1.20.1, 47.1.3 or newer (tested on 47.4.23) | both |
 | Deeper and Darker | 1.3.3 | both |
 | Call from the Depths | 1.22.1 | both |
 | Arda's Sculks | 1.4.3.5_1 | both |
 | GeckoLib | 4.4 or newer (tested on 4.8.4) | both |
-| JEI | optional (tested on 15.20.0.135) | client |
+| JEI | optional, 15.0+ (tested on 15.20.0.135) | client |
 
 Exact files and hashes: [docs/DEPENDENCIES.md](docs/DEPENDENCIES.md).
 
@@ -50,12 +58,12 @@ Start with **[Getting started](docs/GETTING_STARTED.md)**. The full index is in 
 
 | Players | Servers and pack makers | Reference |
 |---|---|---|
-| [Getting started](docs/GETTING_STARTED.md) | [Configuration](docs/CONFIGURATION.md) | [Architecture](docs/ARCHITECTURE.md) |
-| [The Depths key and portals](docs/DEPTHS_KEY.md) | [Commands](docs/COMMANDS.md) | [Manifest](docs/MANIFEST.md) |
-| [The Otherside](docs/OTHERSIDE.md) | [Multiplayer and servers](docs/MULTIPLAYER.md) | [Verification](docs/VERIFICATION.md) |
-| [Landmarks](docs/LANDMARKS.md) | [Existing worlds and uninstalling](docs/UPGRADING.md) | [Dependencies](docs/DEPENDENCIES.md) |
-| [Bosses](docs/BOSSES.md) | [Pack authors](docs/PACK_AUTHORS.md) | [Changelog](CHANGELOG.md) |
-| [Materials](docs/MATERIALS.md) | | |
+| [Getting started](docs/GETTING_STARTED.md) | [Configuration](docs/CONFIGURATION.md) | [Manifest](docs/MANIFEST.md) |
+| [The Depths key and portals](docs/DEPTHS_KEY.md) | [Commands](docs/COMMANDS.md) | [Dependencies](docs/DEPENDENCIES.md) |
+| [The Otherside](docs/OTHERSIDE.md) | [Multiplayer and servers](docs/MULTIPLAYER.md) | [Changelog](CHANGELOG.md) |
+| [Landmarks](docs/LANDMARKS.md) | [Existing worlds and uninstalling](docs/UPGRADING.md) | |
+| [Bosses](docs/BOSSES.md) | [Pack authors](docs/PACK_AUTHORS.md) | [Verification](docs/VERIFICATION.md) |
+| [Materials](docs/MATERIALS.md) | [Optional integrations](docs/INTEGRATIONS.md) | |
 | [Items and recipes](docs/ITEMS_AND_RECIPES.md) | | |
 | [Advancements](docs/ADVANCEMENTS.md) | | |
 | [Music](docs/MUSIC.md) | | |
@@ -70,16 +78,18 @@ there are moved to safety. Details: [docs/UPGRADING.md](docs/UPGRADING.md).
 
 ## Status
 
-Version 0.1.1. Built and verified with automated tests (30 GameTests, dedicated and production server boots, a
-scripted client run with JEI and sound) but not yet play-tested by hand. What has and has not been verified is listed
-in [docs/VERIFICATION.md](docs/VERIFICATION.md).
+Version 0.3.0. Built and verified with automated tests (`53` GameTests across `25` reproducible Gradle profiles,
+dedicated server boot/reload, five-seed sampling, cavern footprint scans, and static checks). See
+[docs/VERIFICATION.md](docs/VERIFICATION.md) and [docs/README.md](docs/README.md).
 
 ## Building from source
 
 ```
-./gradlew build                  # build/libs/allthesculk-1.20.1-0.1.1.jar
-./gradlew runGameTestServer      # GameTests
-python3 -I tools/gen_data.py     # regenerate the integrated data from tools/gen_data.py and validate every ID
+./gradlew verifyUpstreamPins build                     # build/libs/allthesculk-1.20.1-0.3.0.jar
+./gradlew runGameTestServer                            # Core 53 GameTests
+./gradlew runGameTestServer -PoptionalProfile=emc      # Any of the 25 optional test profiles
+python3 -I tools/gen_data.py                           # regenerate data + compat packs and validate every ID
+python3 -I tools/build_manifest.py                     # regenerate docs/MANIFEST.md
 ```
 
 The build downloads the three pinned upstream mods and checks their SHA-256. The generated data needs the upstream

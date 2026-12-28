@@ -7,6 +7,7 @@ import com.mojang.brigadier.arguments.LongArgumentType;
 import com.mojang.brigadier.context.CommandContext;
 import com.mojang.brigadier.exceptions.CommandSyntaxException;
 import com.otectus.allthesculk.ATSConfig;
+import com.otectus.allthesculk.compat.Integrations;
 import com.otectus.allthesculk.diag.BiomeSampler;
 import com.otectus.allthesculk.diag.ChunkScan;
 import com.otectus.allthesculk.diag.InventoryDump;
@@ -62,9 +63,13 @@ public final class ATSCommand {
 
     public static void register(CommandDispatcher<CommandSourceStack> dispatcher) {
         var root = Commands.literal("allthesculk");
-        if (!DonorDimensions.removing()) root.then(Commands.literal("escape").executes(ATSCommand::escape));
+        if (!DonorDimensions.removing() || Integrations.Entry.BEYOND_DEEPEST_DARK.isActive()) {
+            root.then(Commands.literal("escape").executes(ATSCommand::escape));
+        }
         dispatcher.register(root
-                .then(Commands.literal("status").requires(s -> s.hasPermission(2)).executes(ATSCommand::status))
+                .then(Commands.literal("status").requires(s -> s.hasPermission(2))
+                        .executes(c -> status(c, false))
+                        .then(Commands.literal("verbose").executes(c -> status(c, true))))
                 .then(Commands.literal("material").requires(s -> s.hasPermission(2))
                         .then(Commands.argument("id", ResourceLocationArgument.id()).executes(ATSCommand::material)))
                 .then(Commands.literal("arena").requires(s -> s.hasPermission(2))
@@ -90,8 +95,8 @@ public final class ATSCommand {
                 .then(Commands.literal("inventory").requires(s -> s.hasPermission(2)).executes(ATSCommand::inventory)));
     }
 
-    private static int status(CommandContext<CommandSourceStack> ctx) {
-        Status.Report report = Status.build(ctx.getSource().getServer());
+    private static int status(CommandContext<CommandSourceStack> ctx, boolean verbose) {
+        Status.Report report = Status.build(ctx.getSource().getServer(), verbose);
         report.lines().forEach(l -> ctx.getSource().sendSuccess(() -> Component.literal(l), false));
         if (report.problems().isEmpty()) {
             ctx.getSource().sendSuccess(() -> Component.literal("no problems found").withStyle(ChatFormatting.GREEN), false);
@@ -148,7 +153,8 @@ public final class ATSCommand {
         if (s instanceof CavernJigsawStructure cavern) {
             CavernJigsawStructure.CavernPlacement p = cavern.cavern();
             src.sendSuccess(() -> Component.literal("otherside placement: floor y " + p.minFloorY() + ".." + p.maxFloorY()
-                    + ", clearance " + p.clearance() + ", floor_offset " + p.floorOffset() + ", box y " + p.minY() + ".." + p.maxY()), false);
+                    + ", clearance " + p.clearance() + ", floor_offset " + p.floorOffset() + ", box y " + p.minY() + ".." + p.maxY()
+                    + ", min_open_columns " + p.minOpenColumns() + ", require_perimeter_open " + p.requirePerimeterOpen()), false);
             StructureTemplatePool pool = cavern.startPool().value();
             List<StructurePoolElement> elements = pool.getShuffledTemplates(RandomSource.create(0));
             Set<String> sizes = new LinkedHashSet<>();

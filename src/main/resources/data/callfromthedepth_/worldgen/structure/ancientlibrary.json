@@ -23,6 +23,8 @@
     "clearance": 12,
     "floor_offset": -1,
     "min_y": 6,
-    "max_y": 116
+    "max_y": 114,
+    "min_open_columns": 3,
+    "require_perimeter_open": true
   }
 }

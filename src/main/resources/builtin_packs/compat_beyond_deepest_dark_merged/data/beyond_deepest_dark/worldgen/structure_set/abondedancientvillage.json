@@ -1,0 +1,18 @@
+{
+  "structures": [
+    {
+      "structure": "beyond_deepest_dark:abondedancientvillage",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 44,
+    "separation": 16,
+    "salt": 1171856398,
+    "exclusion_zone": {
+      "other_set": "beyond_deepest_dark:abondedancientcity",
+      "chunk_count": 6
+    }
+  }
+}

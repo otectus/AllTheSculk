@@ -1,0 +1,12 @@
+{
+  "type": "forge:remove_features",
+  "biomes": "#allthesculk:otherside",
+  "steps": "underground_structures",
+  "features": [
+    "deep_dark_regrowth:creeper_structure_remnants",
+    "deep_dark_regrowth:illager_structure_remnants",
+    "deep_dark_regrowth:time_capsule_chamber",
+    "deep_dark_regrowth:warden_structure_remnants",
+    "deep_dark_regrowth:wither_structure_remnants"
+  ]
+}

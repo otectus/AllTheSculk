@@ -1,0 +1,27 @@
+{
+  "type": "allthesculk:cavern_jigsaw",
+  "biomes": "#allthesculk:has_structure/beyond_deepest_dark/abondedancientcity",
+  "step": "underground_decoration",
+  "terrain_adaptation": "beard_box",
+  "spawn_overrides": {},
+  "start_pool": "beyond_deepest_dark:abondedancientcity",
+  "size": 7,
+  "max_distance_from_center": 116,
+  "start_height": {
+    "type": "minecraft:constant",
+    "value": {
+      "absolute": 32
+    }
+  },
+  "use_expansion_hack": false,
+  "otherside": {
+    "min_floor_y": 16,
+    "max_floor_y": 72,
+    "clearance": 22,
+    "floor_offset": -1,
+    "min_y": 6,
+    "max_y": 114,
+    "min_open_columns": 3,
+    "require_perimeter_open": true
+  }
+}

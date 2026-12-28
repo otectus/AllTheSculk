@@ -4,21 +4,26 @@ All the Sculk joins three sculk mods into one adventure: **Deeper and Darker**, 
 **Arda's Sculks**. Instead of three separate sculk dimensions with three separate entrances, there is one: Deeper and
 Darker's **Otherside**, filled with the biomes, landmarks, creatures and bosses of all three mods.
 
+![Echoing Forest biome inside the unified Otherside dimension with glowing blue sculk trees](/screenshots/docs/all-the-sculk/echoing-forest-biome.webp "The Echoing Forest inside the unified Otherside landscape combining three sculk mods.")
+
 ## Installing
 
 Install all of these on the client, and on the server if you play multiplayer:
 
-| Mod | Version |
+| Mod / Runtime | Version |
 |---|---|
+| Java | Java 17 (required by Minecraft 1.20.1 / Forge) |
 | Minecraft Forge for 1.20.1 | 47.1.3 or newer (tested on 47.4.23) |
 | Deeper and Darker | 1.3.3 |
 | Call from the Depths | 1.22.1 |
 | Arda's Sculks | 1.4.3.5_1 |
 | GeckoLib | 4.4 or newer (tested on 4.8.4) |
-| All the Sculk | 0.1.1 |
-| JEI (optional, client) | 15.x (tested on 15.20.0.135) |
+| All the Sculk | 0.3.0 |
+| JEI (optional, client) | 15.0 or newer (tested on 15.20.0.135) |
 
-Then create a world as usual. Nothing else is needed: no data pack, world preset or commands.
+Then create a world as usual. Nothing else is needed: no data pack, world preset or commands. If you also play with
+Deeper and Darker add-ons or other Deep Dark mods, All the Sculk `0.3.0` includes modular bridges for 15 optional
+Forge 1.20.1 integrations (zero extra required dependencies); see [Optional integrations](INTEGRATIONS.md).
 
 When you open a world, Minecraft shows a "Worlds using Experimental Settings are not supported" warning. Every world
 with a modded dimension gets it, and it is safe to continue.

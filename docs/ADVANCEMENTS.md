@@ -5,6 +5,8 @@ advancements so they match the single entrance. The three mods' other advancemen
 
 ## The All the Sculk tab
 
+![All the Sculk Advancements screen displaying progression nodes from Otherside entry to boss mastery](/screenshots/docs/all-the-sculk/otherside-advancements-tree.webp "The All the Sculk advancement tree tracking key crafting, exploration, and all seven bosses.")
+
 ```
 All the Sculk                         pick up a Sculk Piece, Heart of the Deep, Echo Shard Fragment or echo shard
 └─ Tooth, Heart and Handle            craft the Depths key
@@ -40,3 +42,15 @@ All the Sculk                         pick up a Sculk Piece, Heart of the Deep, 
 
 Call from the Depths' biome advancements (for example *Poisonous swamps? I've seen them somewhere...*) are earned by
 visiting those biomes in the Otherside.
+
+## Optional integration advancements (`0.3.0`)
+
+When supported optional mods are installed and enabled, their conditional built-in packs append exploration and boss
+nodes to the **All the Sculk** tab:
+
+| Advancement | ID | Frame | Parent | How to earn (compat pack) |
+|---|---|---|---|---|
+| *Whispers in the Stacks* | `allthesculk:compat/spellbooks_library_hint` | goal | `route/enter_otherside` | Enter a Call from the Depths Ancient Library (`callfromthedepth_:ancientlibrary`) in the Otherside (`compat_spellbooks`). Guides you toward cavern-adapted Forgotten Portals. |
+| *Hollowed Marrow* | `allthesculk:compat/delight_marrow_trail` | task | `route/enter_otherside` | Obtain Deeper and Darker's Sculk Bone (`deeperdarker:sculk_bone`) (`compat_delight`). Points to cutting it for Sculk Marrow and Hush Stew. |
+| *Beyond the Integrated Dark* | `allthesculk:compat/explore_beyond_deepest_dark` | goal | `route/enter_otherside` | Visit any of the 6 Beyond Deepest Dark biomes woven into the Otherside (`compat_beyond_deepest_dark_merged`, opt-in). |
+| *Fallen Sovereign* | `allthesculk:compat/boss_ancient_fallen` | challenge | `compat/explore_beyond_deepest_dark` | Defeat the Ancient Fallen (`beyond_deepest_dark:ancientfallen`) (`compat_beyond_deepest_dark_merged`, opt-in). |

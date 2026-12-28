@@ -1,0 +1,29 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "S",
+    "C",
+    "B"
+  ],
+  "key": {
+    "S": {
+      "item": "resonant_synthesis:deeper_shaft"
+    },
+    "C": {
+      "item": "resonant_synthesis:deeper_casing"
+    },
+    "B": {
+      "item": "resonant_synthesis:block_of_the_deeper"
+    }
+  },
+  "result": {
+    "item": "resonant_synthesis:deeper_press",
+    "count": 1
+  }
+}

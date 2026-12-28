@@ -34,9 +34,27 @@ To keep the old Otherside layout instead, put a data pack with Deeper and Darker
 
 ## Updating All the Sculk
 
-Replace the JAR. 0.1.1 needs no world or config changes. A world that crashed on entering the Otherside with "Feature
-order cycle found" loads normally after the update, and a Dormant Shadow Core that refused further trophies accepts
-the kinds it is missing.
+Replace the JAR. Updating `0.1.x` → `0.3.0` needs no world or config changes unless you want to customize `[integrations]` in `config/allthesculk-common.toml`:
+- Without optional add-ons, existing `core` worlds continue identically (`21` biomes, `5` habitats).
+- Adding Groups 1–2 optional mods (`#1`–`#14`) later activates their compatibility bridges automatically on the next load (newly explored Otherside chunks receive adapted dungeons, veins, or Spellbooks ruins while already-generated chunks remain untouched).
+- ProjectE knowledge already stored in a world is never wiped (`compat_emc_guard` blocks transmutation of protected progression items under `PROTECTED`).
+- World profile metadata is saved in `<world>/data/allthesculk_profile.dat`.
+
+## Opt-in Beyond Deepest Dark Merge (`merged_bdd`): Backup, Upgrade, Recovery & Rollback
+
+By default (`enableBeyondDeepestDarkMerge = false`), `beyond_deepest_dark` stays completely unmerged (`beyond_deepest_dark:darkbeyond` remains an independent dimension) while All the Sculk resolves only the Echo Nugget recipe overlap.
+
+### Enabling `merged_bdd` on a world
+- **New worlds:** Set `enableBeyondDeepestDarkMerge = true` in `config/allthesculk-common.toml` before creating the world. The Otherside spawns with all **27 biomes** (`6×5` climate grid) and `world/data/allthesculk_profile.dat` records `merged_bdd`.
+- **Upgrading an existing `core` world:**
+  1. **Shut down the server and back up the entire world folder** (`world/`). Do not delete `dimensions/beyond_deepest_dark/darkbeyond/` region files.
+  2. Set both `enableBeyondDeepestDarkMerge = true` and `beyondDeepestDarkAllowProfileUpgrade = true` in `config/allthesculk-common.toml`. Without `beyondDeepestDarkAllowProfileUpgrade = true`, All the Sculk refuses a silent profile rewrite, warns operators on start, and leaves the world on `core`.
+  3. On load, newly generated Otherside chunks use the 27-biome grid (explored chunks remain untouched). Existing Overworld/Otherside `darkbeyond_portal` frames relight into `deeperdarker:otherside_portal` when touched or clicked with The Depths key.
+  4. `beyond_deepest_dark:darkbeyond` stays registered on disk so items, builds, and players saved there remain recoverable via legacy portals or `/allthesculk escape`.
+
+### Rollback / disabling `merged_bdd`
+- Switching `enableBeyondDeepestDarkMerge` back to `false` on an existing `merged_bdd` save triggers a warning (`refusing silent profile rewrite`) rather than corrupting saved chunk registries.
+- Chunks already explored under `merged_bdd` contain `beyond_deepest_dark:*` blocks and biomes; removing `beyond_deepest_dark` itself from a save where chunks were already explored is not reversible without restoring the pre-upgrade backup. To roll back cleanly, restore the backup made prior to enabling `merged_bdd`.
 
 ## Upgrading the content mods
 

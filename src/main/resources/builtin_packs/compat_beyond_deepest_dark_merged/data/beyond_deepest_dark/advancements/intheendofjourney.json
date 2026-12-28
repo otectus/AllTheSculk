@@ -1,0 +1,96 @@
+{
+  "display": {
+    "icon": {
+      "item": "beyond_deepest_dark:secretmusicdiscepilogue"
+    },
+    "title": {
+      "translate": "advancements.intheendofjourney.title"
+    },
+    "description": {
+      "translate": "advancements.intheendofjourney.descr"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "intheendofjourney_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "beyond_deepest_dark:musicdisccoda"
+            ],
+            "count": {
+              "min": 1,
+              "max": 1
+            }
+          }
+        ]
+      }
+    },
+    "intheendofjourney_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "beyond_deepest_dark:infiniteancientsoullamp"
+            ],
+            "count": {
+              "min": 1,
+              "max": 1
+            }
+          }
+        ]
+      }
+    },
+    "intheendofjourney_2": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "beyond_deepest_dark:liberatorblade"
+            ],
+            "count": {
+              "min": 1,
+              "max": 1
+            }
+          }
+        ]
+      }
+    },
+    "intheendofjourney_3": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "beyond_deepest_dark:ancienttotem"
+            ],
+            "count": {
+              "min": 1,
+              "max": 1
+            }
+          }
+        ]
+      }
+    },
+    "intheendofjourney_4": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "from": "deeperdarker:otherside"
+      }
+    }
+  },
+  "rewards": {
+    "experience": 600,
+    "recipes": [
+      "beyond_deepest_dark:epiloguecraft"
+    ]
+  },
+  "parent": "beyond_deepest_dark:thelastnote"
+}

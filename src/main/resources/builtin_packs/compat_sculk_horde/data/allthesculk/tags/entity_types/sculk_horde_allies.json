@@ -1,0 +1,153 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "deeperdarker:angler_fish",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:sculk_centipede",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:sculk_leech",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:sculk_snapper",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:shattered",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:shriek_worm",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:sludge",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:stalker",
+      "required": false
+    },
+    {
+      "id": "callfromthedepth_:agonysoul",
+      "required": false
+    },
+    {
+      "id": "callfromthedepth_:citadelguardian",
+      "required": false
+    },
+    {
+      "id": "callfromthedepth_:deepdarkestspawn",
+      "required": false
+    },
+    {
+      "id": "callfromthedepth_:deepdarkestspwansecondphase",
+      "required": false
+    },
+    {
+      "id": "callfromthedepth_:injured_ancient_guard",
+      "required": false
+    },
+    {
+      "id": "callfromthedepth_:jaws",
+      "required": false
+    },
+    {
+      "id": "callfromthedepth_:mushroom",
+      "required": false
+    },
+    {
+      "id": "callfromthedepth_:riper",
+      "required": false
+    },
+    {
+      "id": "callfromthedepth_:roteater",
+      "required": false
+    },
+    {
+      "id": "callfromthedepth_:rotwalker",
+      "required": false
+    },
+    {
+      "id": "callfromthedepth_:screamer",
+      "required": false
+    },
+    {
+      "id": "callfromthedepth_:seeker",
+      "required": false
+    },
+    {
+      "id": "callfromthedepth_:tentacle",
+      "required": false
+    },
+    {
+      "id": "callfromthedepth_:tentacleofalientation",
+      "required": false
+    },
+    {
+      "id": "callfromthedepth_:tentacleofblindness",
+      "required": false
+    },
+    {
+      "id": "callfromthedepth_:tentacleofdespair",
+      "required": false
+    },
+    {
+      "id": "callfromthedepth_:tentacleofvenom",
+      "required": false
+    },
+    {
+      "id": "sculks_of_arda:agile_slime",
+      "required": false
+    },
+    {
+      "id": "sculks_of_arda:radioactive_warden",
+      "required": false
+    },
+    {
+      "id": "sculks_of_arda:sculk_boss_1_t",
+      "required": false
+    },
+    {
+      "id": "sculks_of_arda:sculk_creaking",
+      "required": false
+    },
+    {
+      "id": "sculks_of_arda:sculk_creeper",
+      "required": false
+    },
+    {
+      "id": "sculks_of_arda:sculk_enderman",
+      "required": false
+    },
+    {
+      "id": "sculks_of_arda:sculk_fish",
+      "required": false
+    },
+    {
+      "id": "sculks_of_arda:sculk_fox",
+      "required": false
+    },
+    {
+      "id": "sculks_of_arda:sculk_ghost",
+      "required": false
+    },
+    {
+      "id": "sculks_of_arda:sculk_skeleton",
+      "required": false
+    },
+    {
+      "id": "sculks_of_arda:shadow_hunter",
+      "required": false
+    },
+    {
+      "id": "sculks_of_arda:tiny_agile_slime",
+      "required": false
+    }
+  ]
+}

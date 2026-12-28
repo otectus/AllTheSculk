@@ -7,13 +7,15 @@ The **Depths key** (from Call from the Depths) is the only way into the Othersid
 | Ingredient | From | Where to get it before entering |
 |---|---|---|
 | **Sculk Piece** | Arda's Sculks | Ancient City chests (Arda's Sculks adds 1-3 extra rolls to every Ancient City chest; about one roll in three is 1-4 Sculk Pieces). Also dropped by Arda's sculk creepers, endermen and foxes, which spawn in the Overworld's Deep Dark, and by Wardens. |
-| **Heart of the Deep** | Deeper and Darker | Every Warden drops one. |
+| **Heart of the Deep** | Deeper and Darker | Every Warden drops one. (If *Warden Reborn* is installed with `replaceVanillaWarden = true`, keep `rollVanillaWardenLoot = true` in `config/wardenreborn-common.toml`; `/allthesculk status` warns if this blocks Hearts.) |
 | **Echo Shard Fragment** | Call from the Depths | Split one **echo shard** (Ancient City chests) into nine fragments in a crafting grid. Nine fragments make a shard again. |
 
 The Warden Carapace is no longer part of the key. It still comes from Ancient City chests and Wardens and is still
 used for Deeper and Darker's warden gear.
 
 ## Crafting
+
+![JEI crafting grid showing the unified Depths Key recipe for unlocking the Otherside portal](/screenshots/docs/all-the-sculk/jei-depths-key-crafting.webp "Unified Depths Key recipe combining Sculk Piece, Heart of the Deep, and Echo Shard Fragment.")
 
 ```
  .  .  P      P = Sculk Piece (tooth)
@@ -28,6 +30,8 @@ Picking up any of the three ingredients, or an echo shard, unlocks the key, shar
 recipe book. This works even with the `doLimitedCrafting` game rule on.
 
 ## Lighting a portal
+
+![JEI category explaining how the unified Depths Key ignites the reinforced deepslate Otherside portal](/screenshots/docs/all-the-sculk/jei-otherside-portal-guide.webp "JEI integration documents the single unified Depths Key entrance to the Otherside.")
 
 1. Find a **reinforced deepslate frame**. Every Ancient City has a large one at its centre. Reinforced deepslate cannot
    be obtained in survival, so in the Overworld you will use these frames.
@@ -82,3 +86,16 @@ All the Sculk. Those dimensions no longer exist, so:
 - In the Overworld or the Otherside, touching an old portal (or using the key on it) **relights its frame as an
   Otherside portal** (*This old portal has been relit…*). Step out and back in.
 - Anywhere else the old portal simply fades.
+
+## Beyond Deepest Dark (optional merged profile, `0.3.0`)
+
+By default (`enableBeyondDeepestDarkMerge = false`), *Beyond Deepest Dark*'s own dimension and Ancient Prism stay
+untouched. When the opt-in merged profile (`merged_bdd`) is enabled:
+
+- The **Depths key** remains the single entrance to the integrated Otherside.
+- Existing `beyond_deepest_dark:darkbeyond_portal` frames in the Overworld or the Otherside relight into Otherside
+  portals when touched or clicked with the Depths key (frames inside `beyond_deepest_dark:darkbeyond` stay open so
+  players saved there can leave, alongside `/allthesculk escape`).
+- The **Ancient Prism** (`beyond_deepest_dark:darkbeyond`) stops lighting portals and instead acts inside the Otherside
+  as a reusable locator pointing to the nearest **Ancient Tomb** (`#allthesculk:beyond_ancient_tomb`, 3-second cooldown).
+  See [Optional integrations](INTEGRATIONS.md) and [Existing worlds and upgrading](UPGRADING.md).

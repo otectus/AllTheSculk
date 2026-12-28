@@ -1,0 +1,21 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "cataclysm_tools"
+    }
+  ],
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "cataclysm:ignitium_upgrade_smithing_template"
+  },
+  "base": {
+    "item": "deeperdarker:warden_hoe"
+  },
+  "addition": {
+    "item": "cataclysm:ignitium_ingot"
+  },
+  "result": {
+    "item": "cataclysm_tools:ignitium_hoe"
+  }
+}

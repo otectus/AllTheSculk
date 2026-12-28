@@ -8,6 +8,7 @@ Machine-generated map of this mod. Read this first when picking the project up.
 
 | | |
 |---|---|
+| Loader | forge-1.20.1 |
 | Minecraft | 1.20.1 |
 | Forge | 47.4.23 |
 | Java | 17 |
@@ -27,15 +28,16 @@ com.otectus.allthesculk.client                       3 files
 com.otectus.allthesculk.client.compat.jei            4 files
 com.otectus.allthesculk.client.music                 4 files
 com.otectus.allthesculk.command                      1 file
+com.otectus.allthesculk.compat                       9 files
 com.otectus.allthesculk.content                      2 files
 com.otectus.allthesculk.diag                         4 files
 com.otectus.allthesculk.loot                         2 files
 com.otectus.allthesculk.material                     2 files
-com.otectus.allthesculk.mixin                        2 files
-com.otectus.allthesculk.mixin.compat                 2 files
+com.otectus.allthesculk.mixin                        4 files
+com.otectus.allthesculk.mixin.compat                 6 files
 com.otectus.allthesculk.portal                       7 files
 com.otectus.allthesculk.registry                     2 files
-com.otectus.allthesculk.world                        3 files
+com.otectus.allthesculk.world                        4 files
 ```
 
 ## Registered content (11 entries)
@@ -104,6 +106,7 @@ _No datagen providers detected — assets and data JSON are hand-written._
 Run `check_mod.py` for a full consistency check (missing models, lang keys, textures).
 
 <!-- MODMAP:AUTO:END — everything below is hand-maintained and preserved -->
+
 
 ## Current focus
 

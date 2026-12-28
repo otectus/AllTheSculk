@@ -1,0 +1,19 @@
+{
+  "conditions": [
+    {
+      "type": "allthesculk:config",
+      "option": "echoShardSplit"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "callfromthedepth_:echoshardfragment"
+    }
+  ],
+  "result": {
+    "item": "beyond_deepest_dark:echonugget",
+    "count": 1
+  }
+}

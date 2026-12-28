@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "beyond_deepest_dark:darkwaters",
+      "required": false
+    },
+    {
+      "id": "beyond_deepest_dark:forgottenvalley",
+      "required": false
+    }
+  ]
+}

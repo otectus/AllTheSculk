@@ -39,7 +39,8 @@ you are. Use a different frame, or clear the area on the other side.
 ## Bosses
 
 **I used the key and nothing happened.** Hold the key in your *main* hand and click the altar block itself (Sacrificial
-stone, Sorrow stone or Darkstone). If the boss is already alive nearby, the altar refuses and keeps your key.
+stone, Sorrow stone or Darkstone). If the boss is already alive nearby, `AltarGuard` checks `event.getItemStack()`
+(guarding off-hand key uses as well), refuses the summon, and keeps your key.
 
 **The arena's spawner is gone and there's no core.** Cores only appear after a fight that started in that arena with
 All the Sculk installed. An operator can place the core item inside the matching arena.
@@ -48,7 +49,8 @@ All the Sculk installed. An operator can place the core item inside the matching
 Shadow core also needs to stay dark (block light 3 or less); right-click it to see its status.
 
 **My Hollow Agony Key isn't filling.** Kills count only in the Otherside, only for hostile creatures, and only when you
-made the kill. With several hollow keys, the first one in your inventory fills first.
+(or your own *Spellbooks* / ownable summons) made the kill. Killing friendly player summons never counts. With several
+hollow keys, the first one in your inventory fills first.
 
 **My Dim Abyss Key isn't attuning.** Both your feet and your eyes must be at block light 0: no torch, lantern or glowing
 block nearby.
@@ -70,6 +72,34 @@ disk and come back if a server sets `removeDonorDimensions = false`. See [Existi
 
 **Back up your world** before adding All the Sculk to a world in progress.
 
+## Optional integrations (`0.3.0`)
+
+**Why didn't Beyond Deepest Dark merge into the Otherside?** The 27-biome world merge is opt-in and defaults to
+`enableBeyondDeepestDarkMerge = false` in `config/allthesculk-common.toml`. Even when OFF, All the Sculk resolves the
+Echo Shard Nugget recipe conflict automatically. On an existing save, back up the world first and set both
+`enableBeyondDeepestDarkMerge = true` and `beyondDeepestDarkAllowProfileUpgrade = true` (see [Existing worlds](UPGRADING.md)).
+
+**The server warned `refusing silent profile rewrite`.** `<world>/data/allthesculk_profile.dat` locks a save to its
+creation profile (`core` or `merged_bdd`) so toggling `enableBeyondDeepestDarkMerge` does not silently alter an existing
+world's biome grid. Either restore your config to match the saved profile, or follow the backed-up upgrade steps in
+[Existing worlds](UPGRADING.md).
+
+**My Ancient Prism didn't open a portal in merged mode.** With `merged_bdd` active, the Depths key opens the integrated
+Otherside and the Ancient Prism becomes a reusable Ancient Tomb locator inside the Otherside (3-second cooldown).
+
+**Why do the Heart of the Deep, Depths key, or boss keys have no EMC with ProjectE?** Under the default
+`emcPolicy = "PROTECTED"`, All the Sculk zeroes progression-skipping items while keeping ordinary Deeper and Darker
+material values. Set `emcPolicy = "PASSTHROUGH"` in `config/allthesculk-common.toml` if you want unmodified upstream
+EMC values.
+
+**Wardens aren't dropping a Heart of the Deep with Warden Reborn installed.** Check `config/wardenreborn-common.toml`:
+if `replaceVanillaWarden = true`, keep `rollVanillaWardenLoot = true` (or set `replaceVanillaWarden = false`).
+`/allthesculk status` flags this misconfiguration automatically.
+
+**`/allthesculk status` reports a Resonant Synthesis + Create `0.5.x` conflict.** Resonant Synthesis's Create
+integration targets Create `6.0.x` / Flywheel `1.0` and does not load against Create `0.5.1.j`. Either use Create
+`6.0.8` or run Resonant Synthesis without Create.
+
 ## Crashes and warnings
 
 **The game crashed with "Feature order cycle found" when entering the Otherside.** Update to All the Sculk 0.1.1 or
@@ -84,4 +114,4 @@ conflict, handled: everything still generates. The lines that follow name the tw
 
 ## Reporting a problem
 
-Run `/allthesculk status` and include its output, your mod list and `logs/latest.log` in your report.
+Run `/allthesculk status verbose` and include its output, your mod list and `logs/latest.log` in your report.

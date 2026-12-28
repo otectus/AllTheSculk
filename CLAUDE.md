@@ -4,7 +4,7 @@ Forge 1.20.1 (47.4.23), Java 17, ForgeGradle 6, mod id `allthesculk`. Compatibil
 becomes the single sculk dimension for Deeper and Darker 1.3.3, Call from the Depths 1.22.1 (`callfromthedepth_`) and
 Arda's Sculks 1.4.3.5_1 (`sculks_of_arda`). Spec: `All_the_Sculk_Implementation_Handoff.md`.
 
-- Read `MODMAP.md` (decisions, known issues) and `docs/ARCHITECTURE.md` first.
+- Read `MODMAP.md` (decisions, known issues) and `docs/README.md` first.
 - Data under `src/main/resources/data` and `assets/allthesculk` is generated: edit `tools/gen_data.py` /
   `tools/gen_assets.py`, then `python3 -I tools/gen_data.py` (validates IDs). Rebuild the manifest with
   `python3 -I tools/build_manifest.py`.

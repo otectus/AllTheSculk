@@ -40,20 +40,23 @@ mood sounds still come from the biomes; Arda's biomes now have them too, borrowe
 | Soul and heat | Call *Hymn for the Lost Souls* (2), D&D *Overcast Columns* (2), Call *Forgotten Chants* (2), D&D *Deeplands* (1) |
 
 A track in progress keeps playing across biome borders. If the player stays 20 s in a habitat whose pool does not
-contain it, it fades out over 8 s. Each next pick avoids the last two tracks.
+contain it, it fades out over 8 s. Each next pick avoids the last two tracks. Biomes outside any habitat tag fall back
+to `allthesculk:habitat/open_ground`. When the opt-in Beyond Deepest Dark merge (`0.3.0`) is enabled, its 6 biomes are
+tagged into the matching habitat pools so they receive habitat playlists automatically.
 
 **Boss themes**, looping while the boss is alive within range, crossfaded in over 2 s and out over 6 s, held 8 s
 after the boss dies or is left behind:
 
-| Boss | Theme |
-|---|---|
-| Agony Soul | Call *Agony Soul* theme (native) |
-| Injured Marble Guardian | Call *Marble Knight* theme (native) |
-| Deep Darkest Spawn | Call *sbm1*, then *sbm2* for the second phase (native) |
-| Sculk Golem | Call *Dark Spawn Revelations* |
-| Shadow Hunter | Call *Lost Harmony* (RN6 version, unused upstream) |
-| Radioactive Warden | Call *ctf8l2n11s* |
-| Stalker | silence: music fades out while it hunts |
+| Boss | Theme | Range / Priority |
+|---|---|---|
+| Agony Soul | Call *Agony Soul* theme (native) | 64 blocks / 1 |
+| Injured Marble Guardian | Call *Marble Knight* theme (native) | 64 blocks / 1 |
+| Deep Darkest Spawn | Call *sbm1* (phase 1), then *sbm2* (phase 2, native) | 72 blocks / 1 (phase 2: 2) |
+| Sculk Golem | Call *Dark Spawn Revelations* | 64 blocks / 1 |
+| Shadow Hunter | Call *Lost Harmony* (RN6 version, unused upstream) | 64 blocks / 1 |
+| Radioactive Warden | Call *ctf8l2n11s* | 64 blocks / 1 |
+| Stalker | silence: music fades out while it hunts | 32 blocks / 0 |
+| Ancient Fallen *(optional, Beyond Deepest Dark)* | Beyond *Ancient Fallen* theme (`beyond_deepest_dark:ancient_fallen_boss_music`, gain `0.7`) | 72 blocks / 1 |
 
 Call's own one-shot positional boss cues are replaced by these. If something stops the theme (Call's altars still run
 `/stopsound @a`), it restarts within two seconds.

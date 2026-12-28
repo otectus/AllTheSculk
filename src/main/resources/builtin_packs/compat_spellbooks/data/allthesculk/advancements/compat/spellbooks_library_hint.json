@@ -1,0 +1,37 @@
+{
+  "parent": "allthesculk:route/enter_otherside",
+  "display": {
+    "icon": {
+      "item": "darkermagic:mage_journal"
+    },
+    "title": {
+      "translate": "advancements.allthesculk.compat.spellbooks_library_hint.title"
+    },
+    "description": {
+      "translate": "advancements.allthesculk.compat.spellbooks_library_hint.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "in_library": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "dimension": "deeperdarker:otherside",
+                "structure": "callfromthedepth_:ancientlibrary"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

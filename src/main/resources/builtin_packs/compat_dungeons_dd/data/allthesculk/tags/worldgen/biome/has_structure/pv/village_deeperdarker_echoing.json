@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "deeperdarker:echoing_forest",
+      "required": false
+    },
+    "#allthesculk:habitat/temperate_woods"
+  ]
+}

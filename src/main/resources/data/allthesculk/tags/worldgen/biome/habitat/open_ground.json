@@ -1,10 +1,25 @@
 {
   "replace": false,
   "values": [
-    "deeperdarker:deeplands",
-    "deeperdarker:overcast_columns",
-    "callfromthedepth_:deepdepth",
-    "sculks_of_arda:sculk_plains",
-    "sculks_of_arda:sculk_deserts"
+    {
+      "id": "deeperdarker:deeplands",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:overcast_columns",
+      "required": false
+    },
+    {
+      "id": "callfromthedepth_:deepdepth",
+      "required": false
+    },
+    {
+      "id": "sculks_of_arda:sculk_plains",
+      "required": false
+    },
+    {
+      "id": "sculks_of_arda:sculk_deserts",
+      "required": false
+    }
   ]
 }

@@ -6,6 +6,8 @@ block and item from the three mods still exists, still works in its old recipes 
 
 Use `/allthesculk material <id>` (operators) or JEI's *Material Equalization* category to see the record for any item.
 
+![JEI Material Equalization recipe tab normalizing overlapping sculk stone ores and ingots](/screenshots/docs/all-the-sculk/jei-material-equalization-guide.webp "JEI Material Equalization view showing duplicate ores mapped to Deeper and Darker's sculk stone ores.")
+
 ## Rock
 
 - The Otherside is made of **Sculk Stone** (Deeper and Darker). Mining it gives **Cobbled Sculk Stone**.
@@ -62,7 +64,7 @@ and is not treated as one.
 
 | Item | Mod | Used for |
 |---|---|---|
-| Sculk Bone (`deeperdarker:sculk_bone`) | Deeper and Darker, dropped by the Shattered | Sonorous Staff, Soul Elytra; the Echoing Lure |
+| Sculk Bone (`deeperdarker:sculk_bone`) | Deeper and Darker, dropped by the Shattered | Sonorous Staff, Soul Elytra, Echoing Lure (and with *D&D Delight*: cut on a cutting board for Sculk Marrow / Hush Stew) |
 | Sculk Bone (`sculks_of_arda:warden_claws`) | Arda's Sculks, dropped by Arda's sculk creatures | sculk arms, sculk arrows, sculk bone blocks and glass, golden claws |
 
 They are different items and do not stack. Each one's tooltip says which it is and what it makes. Both count as
@@ -72,3 +74,17 @@ trophies for the Shadow core.
 
 Arda's **Ancient World Portal Igniter** opened a dimension that no longer exists. It cannot be crafted, it is hidden
 from creative tabs and JEI, and any copy a player holds or finds is deleted.
+
+## Optional integration material notes (`0.3.0`)
+
+- **Beyond Deepest Dark:** Even without enabling the optional dimension merge, All the Sculk resolves the Echo Shard
+  Nugget recipe conflict cleanly (`1 callfromthedepth_:echoshardfragment → 1 beyond_deepest_dark:echonugget` when
+  `echoShardSplit = true`, or a fallback `1 minecraft:echo_shard → 9 echonugget` when `echoShardSplit = false`).
+- **Create: Deep Dark:** Adds a lossless `9 callfromthedepth_:echoshardfragment → 1 minecraft:echo_shard` Create
+  compacting bridge when `echoShardSplit = true`, without multiplying Echo Shards, Molten Echo, or Echo Cakes.
+- **Resonant Synthesis:** `resonant_synthesis:otherside_fragment` remains distinct from Call's `echoshardfragment`, and
+  Create's Echo Cake / Molten Echo remain distinct from Resonarium / Sculk Cake.
+- **EMC for Deeper and Darker + ProjectE:** Under the default `PROTECTED` policy, ordinary materials keep their EMC
+  values while progression items (Heart of the Deep, Depths key, Sculk Piece, Echo Shard Fragment, boss keys, renewal
+  items, dormant cores, boss spawners, and Warden Upgrade Smithing Templates) stay un-transmutable. See
+  [Optional integrations](INTEGRATIONS.md).

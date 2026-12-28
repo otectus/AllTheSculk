@@ -1,7 +1,13 @@
 {
   "replace": false,
   "values": [
-    "sculks_of_arda:radioactive_balsa_forest",
-    "sculks_of_arda:radioactive_balsa_forest"
+    {
+      "id": "sculks_of_arda:radioactive_balsa_forest",
+      "required": false
+    },
+    {
+      "id": "sculks_of_arda:radioactive_balsa_forest",
+      "required": false
+    }
   ]
 }

@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "entries": [
+    "allthesculk:compat/delight_call_village_kitchen",
+    "allthesculk:compat/delight_sculk_dungeon_kitchen",
+    "allthesculk:compat/delight_gloom_dungeon_kitchen"
+  ]
+}

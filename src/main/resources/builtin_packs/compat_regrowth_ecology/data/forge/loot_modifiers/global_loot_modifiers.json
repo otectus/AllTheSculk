@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "entries": [
+    "allthesculk:compat/regrowth_library_collectibles",
+    "allthesculk:compat/regrowth_fountain_collectibles"
+  ]
+}

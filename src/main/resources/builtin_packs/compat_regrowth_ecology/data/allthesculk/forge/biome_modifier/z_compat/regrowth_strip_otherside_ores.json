@@ -1,0 +1,19 @@
+{
+  "type": "forge:remove_features",
+  "biomes": "#allthesculk:otherside",
+  "steps": "underground_ores",
+  "features": [
+    "deep_dark_regrowth:corrupted_combusted_soul_crystal_block",
+    "deep_dark_regrowth:corrupted_deepslate",
+    "deep_dark_regrowth:enlightened_deepslate",
+    "deep_dark_regrowth:fake_sculk_sensor",
+    "deep_dark_regrowth:fluorescent_moss",
+    "deep_dark_regrowth:galm_hole",
+    "deep_dark_regrowth:overloaded_sculk",
+    "deep_dark_regrowth:sculk_biter",
+    "deep_dark_regrowth:sculk_ribs",
+    "deep_dark_regrowth:sculk_ribs_medium",
+    "deep_dark_regrowth:sculk_ribs_small",
+    "deep_dark_regrowth:sculk_soil"
+  ]
+}

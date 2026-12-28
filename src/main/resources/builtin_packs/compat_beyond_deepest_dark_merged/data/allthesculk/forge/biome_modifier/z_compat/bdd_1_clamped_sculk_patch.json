@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "beyond_deepest_dark:deepabyss",
+  "step": "underground_ores",
+  "features": "allthesculk:otherside/sculk_patch_deep_dark"
+}

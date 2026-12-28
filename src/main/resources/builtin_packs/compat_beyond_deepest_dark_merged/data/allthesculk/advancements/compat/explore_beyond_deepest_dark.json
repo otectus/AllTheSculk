@@ -1,0 +1,132 @@
+{
+  "parent": "allthesculk:route/enter_otherside",
+  "display": {
+    "icon": {
+      "item": "beyond_deepest_dark:darkbeyond"
+    },
+    "title": {
+      "translate": "advancements.allthesculk.compat.explore_beyond_deepest_dark.title"
+    },
+    "description": {
+      "translate": "advancements.allthesculk.compat.explore_beyond_deepest_dark.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "darkwaters": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biome": "beyond_deepest_dark:darkwaters",
+                "dimension": "deeperdarker:otherside"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "deepabyss": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biome": "beyond_deepest_dark:deepabyss",
+                "dimension": "deeperdarker:otherside"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "echocaverns": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biome": "beyond_deepest_dark:echocaverns",
+                "dimension": "deeperdarker:otherside"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "forgottenvalley": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biome": "beyond_deepest_dark:forgottenvalley",
+                "dimension": "deeperdarker:otherside"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "frozendepths": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biome": "beyond_deepest_dark:frozendepths",
+                "dimension": "deeperdarker:otherside"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "quietwoods": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biome": "beyond_deepest_dark:quietwoods",
+                "dimension": "deeperdarker:otherside"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "darkwaters",
+      "deepabyss",
+      "echocaverns",
+      "forgottenvalley",
+      "frozendepths",
+      "quietwoods"
+    ]
+  ]
+}

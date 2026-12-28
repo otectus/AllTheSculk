@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "entries": [
+    "allthesculk:compat/dungeons_gloom_supply",
+    "allthesculk:compat/dungeons_hard_supply",
+    "allthesculk:compat/dungeons_sculk_supply"
+  ]
+}

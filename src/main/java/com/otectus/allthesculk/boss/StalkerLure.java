@@ -93,9 +93,9 @@ public final class StalkerLure {
             event.setCancellationResult(InteractionResult.SUCCESS);
             return;
         }
+        if (!(event.getEntity() instanceof ServerPlayer player)) return;
         event.setCanceled(true);
         event.setCancellationResult(InteractionResult.CONSUME);
-        ServerPlayer player = (ServerPlayer) event.getEntity();
         BlockPos pos = event.getPos();
         if (!isVase(level, pos)) {
             Feedback.actionBar(player, "message.allthesculk.lure.not_vase");
@@ -122,7 +122,9 @@ public final class StalkerLure {
         vases.setDirty();
         if (!player.getAbilities().instabuild) held.shrink(1);
         level.playSound(null, pos, SoundEvents.SCULK_SHRIEKER_SHRIEK, SoundSource.BLOCKS, 0.6F, 1.6F);
-        Feedback.actionBar(player, "message.allthesculk.lure.placed", ATSConfig.LURE_RIPEN_SECONDS.get() / 60);
+        int ripenSeconds = ATSConfig.LURE_RIPEN_SECONDS.get();
+        int displayMinutes = ripenSeconds <= 0 ? 0 : Math.max(1, (ripenSeconds + 30) / 60);
+        Feedback.actionBar(player, "message.allthesculk.lure.placed", displayMinutes);
     }
 
     @SubscribeEvent(priority = EventPriority.HIGH)

@@ -1,0 +1,18 @@
+{
+  "structures": [
+    {
+      "structure": "darkermagic:forgotten_portal",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 1642136474,
+    "spacing": 30,
+    "separation": 12,
+    "exclusion_zone": {
+      "other_set": "deeperdarker:ancient_temple",
+      "chunk_count": 6
+    }
+  }
+}

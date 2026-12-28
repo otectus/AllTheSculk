@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "beyond_deepest_dark:frozendepths",
+  "step": "underground_decoration",
+  "features": "allthesculk:compat/bdd_blobs_frozensculk"
+}

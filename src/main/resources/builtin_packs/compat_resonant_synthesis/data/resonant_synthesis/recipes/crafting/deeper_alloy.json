@@ -1,0 +1,26 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "S": {
+      "item": "minecraft:sculk"
+    },
+    "N": {
+      "item": "resonant_synthesis:nugget_of_the_deeper"
+    }
+  },
+  "pattern": [
+    "SN",
+    "NS"
+  ],
+  "result": {
+    "item": "resonant_synthesis:deeper_alloy",
+    "count": 1
+  }
+}

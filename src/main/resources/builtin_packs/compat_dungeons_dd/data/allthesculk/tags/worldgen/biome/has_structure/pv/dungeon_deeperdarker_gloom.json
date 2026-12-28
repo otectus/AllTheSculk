@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "deeperdarker:overcast_columns",
+      "required": false
+    },
+    "#allthesculk:habitat/wet_decay",
+    {
+      "id": "callfromthedepth_:deepdepth",
+      "required": false
+    }
+  ]
+}

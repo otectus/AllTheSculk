@@ -3,6 +3,13 @@ package com.otectus.allthesculk.diag;
 import com.otectus.allthesculk.ATSConfig;
 import com.otectus.allthesculk.AllTheSculk;
 import com.otectus.allthesculk.Upstream;
+import com.otectus.allthesculk.compat.BeyondDeepestDarkCompat;
+import com.otectus.allthesculk.compat.ConditionalPacks;
+import com.otectus.allthesculk.compat.Integrations;
+import com.otectus.allthesculk.compat.ProjectECompat;
+import com.otectus.allthesculk.compat.SculkHordeCompat;
+import com.otectus.allthesculk.compat.WardenCompat;
+import com.otectus.allthesculk.compat.WorldProfileData;
 import com.otectus.allthesculk.material.MaterialRecords;
 import com.otectus.allthesculk.portal.DonorDimensions;
 import com.otectus.allthesculk.portal.PortalLinks;
@@ -44,6 +51,10 @@ public final class Status {
     public record Report(List<String> lines, List<String> problems) {}
 
     public static Report build(MinecraftServer server) {
+        return build(server, false);
+    }
+
+    public static Report build(MinecraftServer server, boolean verbose) {
         List<String> lines = new ArrayList<>();
         List<String> problems = new ArrayList<>();
 
@@ -81,7 +92,8 @@ public final class Status {
                     + (OthersideGen.isOtherside(gen) ? Upstream.OTHERSIDE_NOISE.location() : "OTHER")
                     + " biome_source=" + gen.getBiomeSource().getClass().getSimpleName()
                     + " placeable=" + placeable.size() + " intended_habitats_enabled=" + enabled + "/" + intended.size());
-            if (intended.size() != 21) problems.add("#allthesculk:otherside has " + intended.size() + " biomes (expected 21)");
+            int expectedBiomes = Integrations.Entry.BEYOND_DEEPEST_DARK.isActive() ? 27 : 21;
+            if (intended.size() != expectedBiomes) problems.add("#allthesculk:otherside has " + intended.size() + " biomes (expected " + expectedBiomes + ")");
             List<ResourceLocation> missing = intended.stream().filter(b -> !placeable.contains(b)).toList();
             if (!missing.isEmpty()) problems.add("integrated biome source is not active; not placeable: " + missing
                     + " (a data pack or older save overrides deeperdarker:otherside; see docs/UPGRADING.md)");
@@ -128,6 +140,60 @@ public final class Status {
                 + mats.records().values().stream().filter(r -> r.canonical().isPresent()).count()
                 + " invalid=" + mats.lastErrors().size());
         mats.lastErrors().forEach(e -> problems.add("material: " + e));
+
+        WorldProfileData profile = WorldProfileData.get(server);
+        String profileWarning = profile.reconcileAndCheckMismatch();
+        if (profileWarning != null) problems.add(profileWarning);
+        List<Integrations.Entry> activeIntegrations = Integrations.activeEntries();
+        lines.add("world profile: " + profile.profile()
+                + " | active integrations (" + activeIntegrations.size() + "): "
+                + (activeIntegrations.isEmpty() ? "none" : activeIntegrations.stream().map(e -> e.id).collect(Collectors.joining(", "))));
+        if (ModList.get().isLoaded("deeperdarker_emc")) {
+            lines.add("emc policy: " + ATSConfig.emcPolicy()
+                    + (ATSConfig.isProtectedEmcPolicy() ? " (progression items guarded)" : " (PASSTHROUGH - upstream EMC active)"));
+            if (ATSConfig.isProtectedEmcPolicy()) {
+                List<String> bypasses = ProjectECompat.findProtectedBypasses();
+                if (!bypasses.isEmpty()) {
+                    problems.add("EMC progression bypasses detected (override or pregenerated cache): " + String.join(", ", bypasses));
+                }
+            }
+        }
+        List<String> expectedPacks = ConditionalPacks.expectedActivePackIds();
+        if (!expectedPacks.isEmpty()) {
+            List<String> missingPacks = expectedPacks.stream().filter(id -> !packs.contains(id)).toList();
+            lines.add("compat packs (" + expectedPacks.size() + "): " + String.join(", ", expectedPacks));
+            if (!missingPacks.isEmpty()) {
+                problems.add("expected built-in compat packs not selected: " + missingPacks);
+            }
+            for (String cid : expectedPacks) {
+                int cidx = packs.indexOf(cid);
+                if (self >= 0 && cidx >= 0 && cidx < self) {
+                    problems.add("compat pack " + cid + " sits below mod:allthesculk (" + cidx + " < " + self + ")");
+                }
+            }
+        }
+        if (ModList.get().isLoaded(BeyondDeepestDarkCompat.MOD_ID)) {
+            if (WorldProfileData.isMergedBddActive(server)) {
+                lines.add("beyond deepest dark: merged into Otherside (27 biomes; legacy dimension kept for recovery; Ancient Fallen defeated=" + profile.isAncientFallenDefeated() + ")");
+            } else if (Integrations.Entry.BEYOND_DEEPEST_DARK.isActive()) {
+                lines.add("beyond deepest dark: merge requested but saved profile is '" + profile.profile() + "' (legacy dimension intact)");
+            } else {
+                lines.add("beyond deepest dark: unmerged (independent dimension beyond_deepest_dark:darkbeyond intact; opt-in merge OFF)");
+            }
+        }
+        if (ModList.get().isLoaded("sculkhorde")) {
+            lines.add("sculk horde: state=" + SculkHordeCompat.describeHordeState());
+        }
+        problems.addAll(WardenCompat.checkKeyRouteBlockers());
+        Integrations.detectConflicts().forEach(c -> problems.add("integration conflict: " + c));
+        if (verbose) {
+            WardenCompat.verboseNotes().forEach(lines::add);
+            lines.add("selected packs (" + packs.size() + "): " + String.join(" -> ", packs));
+            for (Integrations.Entry entry : Integrations.Entry.values()) {
+                lines.add("  [" + entry.group.label + "] " + entry.id + ": state=" + entry.state()
+                        + " (" + Integrations.describeMod(entry.primaryMod) + "; " + entry.inactiveReason() + ")");
+            }
+        }
         return new Report(lines, problems);
     }
 

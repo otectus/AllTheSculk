@@ -1,0 +1,24 @@
+{
+  "type": "allthesculk:cavern_jigsaw",
+  "biomes": "#allthesculk:has_structure/pv/village_deeperdarker_echoing",
+  "step": "surface_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "beard_box",
+  "start_pool": "pv:village_deeperdarker_echoing/centers",
+  "size": 7,
+  "start_height": {
+    "absolute": 64
+  },
+  "max_distance_from_center": 40,
+  "use_expansion_hack": false,
+  "otherside": {
+    "min_floor_y": 18,
+    "max_floor_y": 80,
+    "clearance": 12,
+    "floor_offset": -1,
+    "min_y": 6,
+    "max_y": 114,
+    "min_open_columns": 3,
+    "require_perimeter_open": true
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "name": "callfromthedepth_:ancientprison",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "callfromthedepth_:ancient_prison",
+        "projection": "rigid",
+        "processors": {
+          "processors": [
+            {
+              "processor_type": "minecraft:block_ignore",
+              "blocks": [
+                {
+                  "Name": "minecraft:structure_block"
+                },
+                {
+                  "Name": "callfromthedepth_:deepstone"
+                },
+                {
+                  "Name": "callfromthedepth_:depth_sculk_magma"
+                },
+                {
+                  "Name": "callfromthedepth_:bloodgore"
+                },
+                {
+                  "Name": "callfromthedepth_:swampblock"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

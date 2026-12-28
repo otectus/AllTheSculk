@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "item": "beyond_deepest_dark:wardiniumarmor_helmet"
+    },
+    "title": {
+      "translate": "advancements.leavedarkbeyond.title"
+    },
+    "description": {
+      "translate": "advancements.leavedarkbeyond.descr"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "leavedarkbeyond_0": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "from": "deeperdarker:otherside"
+      }
+    }
+  },
+  "rewards": {
+    "experience": 30
+  },
+  "parent": "beyond_deepest_dark:getabondedsouls"
+}

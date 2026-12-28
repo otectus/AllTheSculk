@@ -26,9 +26,9 @@ All **21 biomes** share the Otherside, arranged by temperature and moisture so t
 forests beside silent forests and black birch woods, acid swamps beside radioactive balsa groves, lost souls valleys
 beside soul sculk plains. Every expedition crosses between authors again and again.
 
-The landmarks of all three mods sit on the cave floors: Deeper and Darker's **Ancient Temple**, Call from the Depths'
-**citadels, libraries, prisons, towers, aqueducts and villages**, and Arda's **temples and outposts**, with each boss's
-arena given room of its own.
+The landmarks of all three mods sit on open cave floors rather than buried in solid rock: Deeper and Darker's **Ancient
+Temple**, Call from the Depths' **citadels, libraries, prisons, towers, aqueducts and villages**, and Arda's **temples
+and outposts**, with each boss's arena given room of its own.
 
 ## Seven bosses, any order, again and again
 
@@ -54,9 +54,9 @@ again**, each in its own way:
 
 ## One soundtrack
 
-A new music director mixes tracks from Deeper and Darker, Call from the Depths and vanilla's Deep Dark into playlists
-for each kind of place, evens out their volume, lets tracks carry across biome borders, and gives **every boss a
-theme**, including Arda's, which had none.
+A client music director mixes tracks from Deeper and Darker, Call from the Depths and vanilla's Deep Dark into playlists
+for each habitat, evens out their volume, lets tracks carry across biome borders, and gives **every boss a theme**,
+including Arda's, which had none (and fades to silence while the Stalker hunts).
 
 ## Fewer duplicates, nothing lost
 
@@ -64,26 +64,50 @@ One kind of ore per mineral in the Otherside's rock, while heated stone, marble,
 gloomslate and every wood stay as they are. Nothing is deleted from the three mods, old blocks still work, and
 tooltips tell look-alike items apart.
 
+## Optional mod integrations (0.3.0)
+
+All the Sculk `0.3.0` requires **no new dependencies**, and adds modular, configurable compatibility for **15 optional
+Forge 1.20.1 Deep Dark and Deeper and Darker mods** that auto-activate only when installed:
+
+- **Deeper and Darker add-ons:** *Dungeons And Villages: Deeper and Darker* (cavern-adapted dungeons & village + regional
+  supplies), *Resonant Synthesis* (extended Otherside veins with or without Create), *Deeper and Darker: Spellbooks*
+  (dedicated-server armor crash fix, cavern-adapted Forgotten Portals, summon credit & Heart-drop guards, library hint),
+  *D&D to Cataclysm Progression* (deterministic Netherite bypass removal), *D&D Delight* (regional pantry supplies &
+  Sculk Bone marrow distinction), *Soul Elytra & Ignitium Fusion* (Mechanical Fusion Anvil support & JEI guidance), and
+  *EMC for D&D / ProjectE* (default `PROTECTED` policy guarding progression items while keeping ordinary material EMC).
+- **Independent Deep Dark & Warden systems:** *Deep Dark: Regrowth* (keeps Overworld biomes/features & Stalker separated,
+  with optional non-spreading ecological collectibles), *Create: Deep Dark* (Create `0.5.1.j` & `6.0.8` lossless 9:1
+  Echo Shard compacting), *Deep Dark Trader* (capped regional emerald trades), *Sculk Horde* (dormant by default, aligned
+  Call/Arda sculk allies, protected portals/altars/cores/spawners), and Warden compatibility guards for *Epic Fight:
+  Super Warden*, *One Warden For Each Ancient City*, and *Warden Reborn*.
+- **Opt-in Beyond Deepest Dark world expansion (`enableBeyondDeepestDarkMerge = false` by default):** resolves the Echo
+  Shard Nugget recipe overlap automatically even when unmerged, or opt in to weave all 6 Beyond Deepest Dark biomes
+  (27 biomes total) and 8 structures into the Otherside with Ancient Prism tomb locating, safe Ancient Fallen rematches,
+  save-profile protection, and `/allthesculk escape`.
+
 ## And more
 
-- **JEI support**: portal, boss encounter, boss renewal and material categories, plus info pages.
-- **An advancement tab** that guides you from the first ingredient to every boss.
-- **Multiplayer-ready**: per-player portal links, protection against double summons, every amount configurable.
+- **JEI support**: portal, boss encounter, boss renewal and material categories, plus info pages for core and active
+  optional integrations.
+- **An advancement tab** that guides you from the first ingredient to every boss (plus optional integration milestones).
+- **Multiplayer-ready**: per-player portal links, double-summon protection, every amount configurable, resilient Otherside
+  feature-order handling, and `/allthesculk status [verbose]` diagnostics.
 - **Works in existing worlds**: new chunks get the new layout; back up first.
-- **Pack-maker friendly**: data-pack overrides for biomes, structures, recipes, loot and materials, with an example pack.
+- **Pack-maker friendly**: data-pack overrides for biomes, structures, recipes, loot, materials and conditional compat
+  packs, with tested example packs.
 
 ---
 
 ## Requirements
 
-- Minecraft **1.20.1**, Forge **47.1.3+**
+- **Java 17**, Minecraft **1.20.1**, Forge **47.1.3+** (tested on **47.4.23**)
 - [Deeper and Darker](https://www.curseforge.com/minecraft/mc-mods/deeperdarker) **1.3.3**
 - [Call from the Depths](https://www.curseforge.com/minecraft/mc-mods/call-from-the-depths) **1.22.1**
 - [Arda's Sculks](https://www.curseforge.com/minecraft/mc-mods/ardas-sculks) **1.4.3.5_1**
-- [GeckoLib](https://www.curseforge.com/minecraft/mc-mods/geckolib) **4.4+**
-- [JEI](https://www.curseforge.com/minecraft/mc-mods/jei) (optional)
+- [GeckoLib](https://www.curseforge.com/minecraft/mc-mods/geckolib) **4.4+** (tested on **4.8.4**)
+- [JEI](https://www.curseforge.com/minecraft/mc-mods/jei) **15.0+** (optional, client-side)
 
-Install everything on both the client and the server.
+Install all required mods on both the client and the server.
 
 ## Documentation
 

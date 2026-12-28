@@ -1,0 +1,11 @@
+{
+  "type": "allthesculk:add_table",
+  "conditions": [
+    {
+      "condition": "forge:loot_table_id",
+      "loot_table_id": "pv:dungeon/sculk_dungeon"
+    }
+  ],
+  "table": "allthesculk:compat/dungeons_regional_supply",
+  "chance_config": "dungeons_regional_supply"
+}

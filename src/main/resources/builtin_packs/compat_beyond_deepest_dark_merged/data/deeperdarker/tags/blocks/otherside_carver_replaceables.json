@@ -1,0 +1,46 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "beyond_deepest_dark:petrifiedsculk",
+      "required": false
+    },
+    {
+      "id": "beyond_deepest_dark:darkwetsculk",
+      "required": false
+    },
+    {
+      "id": "beyond_deepest_dark:quietmossstone",
+      "required": false
+    },
+    {
+      "id": "beyond_deepest_dark:quietstone",
+      "required": false
+    },
+    {
+      "id": "beyond_deepest_dark:sculkmossmud",
+      "required": false
+    },
+    {
+      "id": "beyond_deepest_dark:sculkmud",
+      "required": false
+    },
+    {
+      "id": "beyond_deepest_dark:frozensculk",
+      "required": false
+    },
+    {
+      "id": "beyond_deepest_dark:echostone",
+      "required": false
+    },
+    {
+      "id": "beyond_deepest_dark:fadedsculk",
+      "required": false
+    },
+    {
+      "id": "beyond_deepest_dark:mutesculk",
+      "required": false
+    },
+    "minecraft:ice"
+  ]
+}

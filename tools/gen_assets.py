@@ -186,6 +186,31 @@ LANG.update({
     'jei.allthesculk.info.dormant_radioactive_core': 'Left where the Radioactive Warden\'s spawner stood. Feed it eight radioactive mushrooms and keep at least eight radioactive blocks within four blocks; it charges in ten minutes, faster with more.',
     'jei.allthesculk.info.echo_reliquary': 'A display piece for a spare Sculk Crystal. It does nothing.',
     'jei.allthesculk.info.legacy_ore': 'No longer generates in the Otherside: ordinary ore there is Deeper and Darker\'s sculk stone ore. Placed blocks keep their own drops.',
+    'jei.allthesculk.info.mage_journal': 'Follow clues from Overworld mage houses and Call\'s Ancient Libraries in the Otherside to find Forgotten Portal ruins and Eldritch relics.',
+    'jei.allthesculk.info.sculk_rod': 'Channels Eldritch sculk magic. Look inside Forgotten Portal ruins hidden across open and crystal-fungal caverns of the Otherside.',
+    'jei.allthesculk.info.volume_of_the_deep': 'An Eldritch spellbook fitted for Curios slots. Found alongside spellbound ruins and Forgotten Portals in the Otherside.',
+    'jei.allthesculk.info.sculk_marrow': 'Cut Deeper and Darker\'s Sculk Bone (dropped by the Shattered, distinct from Arda\'s Sculk Bone / Warden Claws) on a Farmer\'s Delight cutting board to prepare Hush Stew.',
+    'jei.allthesculk.info.hush_stew': 'Cook Sculk Marrow, glowing roots, potato, and carrot in a Cooking Pot for Hushed stealth nourishment.',
+    'jei.allthesculk.info.ignitium_soul_elytra_chestplate': 'Fuses a Cataclysm Ignitium Chestplate with Deeper and Darker\'s Soul Elytra in the Mechanical Fusion Anvil. Warden Chestplates upgraded via Ignitium Smithing feed straight into this fusion.',
+    'jei.allthesculk.info.mechanical_fusion_anvil': 'Fuses an Ignitium Chestplate (including one smithed from Warden Armor) with Soul Elytra into an Ignitium Soul Elytra Chestplate.',
+    'jei.allthesculk.info.echo_ingot': 'Compact Netherite Ingot with 100 mB Molten Echo (melted from 4 Echo Shards, or 9 Echo Shard Fragments compacted losslessly per shard).',
+    'jei.allthesculk.info.echo_cake': 'Blaze Burner special cake fuel built from Sculk Flour, Egg, Sugar, and 250 mB Molten Echo (distinct from Resonant Synthesis Resonarium and Sculk Cake).',
+    'jei.allthesculk.info.beyond_prism': 'Ancient Prism (Beyond Deepest Dark merged profile): attunes inside the Otherside to locate the nearest Ancient Tomb instead of opening a separate dimension. The Depths key opens the integrated Otherside.',
+    'jei.allthesculk.info.purged_sacrifice': 'Use on a Sacrificial Table inside an Ancient Tomb to summon the Ancient Fallen (merged profile guards against duplicate summons and preserves the arena for rematches).',
+    'jei.allthesculk.info.sacrificial_table': 'Altar at the heart of an Ancient Tomb. Offer a Purged Sacrifice to challenge or rematch the Ancient Fallen.',
+    'boss.allthesculk.ancient_fallen': 'Ancient Fallen',
+    'message.allthesculk.ancient_fallen_summoning': 'A sacrificial ritual is already awakening nearby.',
+    'message.allthesculk.beyond.prism_wrong_dim': 'The Depths key opens the Otherside frame; attune the Ancient Prism inside the Otherside to locate Ancient Tombs.',
+    'message.allthesculk.beyond.prism_none': 'The Ancient Prism hums quietly: no Ancient Tomb answered within range.',
+    'message.allthesculk.beyond.prism_found': 'Ancient Tomb resonates %s blocks %s (%s, ~, %s).',
+    'advancements.allthesculk.compat.explore_beyond_deepest_dark.title': 'Beyond the Integrated Dark',
+    'advancements.allthesculk.compat.explore_beyond_deepest_dark.description': 'Discover the six Beyond Deepest Dark biomes woven into the Otherside',
+    'advancements.allthesculk.compat.boss_ancient_fallen.title': 'Fallen Sovereign',
+    'advancements.allthesculk.compat.boss_ancient_fallen.description': 'Defeat the Ancient Fallen summoned at a Sacrificial Table in the Otherside',
+    'advancements.allthesculk.compat.spellbooks_library_hint.title': 'Whispers in the Stacks',
+    'advancements.allthesculk.compat.spellbooks_library_hint.description': 'In an Ancient Library, decipher a trail toward a Forgotten Portal hidden in open or crystal-fungal caverns of the Otherside',
+    'advancements.allthesculk.compat.delight_marrow_trail.title': 'Hollowed Marrow',
+    'advancements.allthesculk.compat.delight_marrow_trail.description': 'Slice Deeper and Darker\'s Sculk Bone on a cutting board to extract Sculk Marrow for Hush Stew',
 })
 
 # ---------------------------------------------------------------------------------------------------------------------
@@ -220,6 +245,7 @@ BOSS_THEMES = [  # entity, sound ('' = silence), range, priority
     (f'{ARDA}:shadow_hunter', f'{CALL}:rn6_lostharmony', 64, 1),
     (f'{ARDA}:radioactive_warden', f'{CALL}:ctf8l2n11s', 64, 1),
     (f'{DD}:stalker', '', 32, 0),
+    ('beyond_deepest_dark:ancientfallen', 'beyond_deepest_dark:ancient_fallen_boss_music', 72, 1),
 ]
 
 
@@ -231,6 +257,8 @@ def music_profile(root):
     def gain(event, target):
         key = EVENT_FILE.get(event, event)
         if key not in loud:
+            if event.startswith('beyond_deepest_dark:'):
+                return 0.7
             raise SystemExit(f'no loudness measurement for {event}')
         return round(min(1.0, 10 ** ((target - loud[key]) / 20)), 3)
     tracks = {}
@@ -239,7 +267,8 @@ def music_profile(root):
             tracks[ev] = {'gain': gain(ev, AMBIENT_TARGET_LUFS), 'lufs': loud[EVENT_FILE.get(ev, ev)]}
     for _e, ev, _r, _p in BOSS_THEMES:
         if ev:
-            tracks[ev] = {'gain': gain(ev, BOSS_TARGET_LUFS), 'lufs': loud[EVENT_FILE.get(ev, ev)]}
+            key = EVENT_FILE.get(ev, ev)
+            tracks[ev] = {'gain': gain(ev, BOSS_TARGET_LUFS), 'lufs': loud.get(key, -15.0)}
     return {
         'dimensions': [f'{DD}:otherside'],
         'timing': {'first_delay': [8, 20], 'gap': [30, 90], 'fade_in': 4, 'fade_out': 8, 'habitat_switch': 20,

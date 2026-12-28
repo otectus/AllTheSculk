@@ -1,0 +1,190 @@
+{
+  "project_slug": "all-the-sculk",
+  "project_title": "All the Sculk",
+  "mod_id": "allthesculk",
+  "publish_to_site": true,
+  "versions": ["1.20.1"],
+  "loaders": ["Forge"],
+  "guides": [
+    {
+      "file": "GETTING_STARTED.md",
+      "slug": "all-the-sculk-getting-started",
+      "title": "All the Sculk: Getting Started",
+      "nav_title": "Getting Started",
+      "section": "players",
+      "order": 1,
+      "summary": "Installing Deeper and Darker, Call from the Depths, and Arda's Sculks together, what changes in the world, and the road to every boss."
+    },
+    {
+      "file": "DEPTHS_KEY.md",
+      "slug": "all-the-sculk-depths-key-and-portals",
+      "title": "All the Sculk: The Depths Key and Portals",
+      "nav_title": "Depths Key & Portals",
+      "section": "players",
+      "order": 2,
+      "summary": "Finding the three key ingredients, crafting the Depths key, lighting Ancient City frames, linked return portals, and legacy portal conversion."
+    },
+    {
+      "file": "OTHERSIDE.md",
+      "slug": "all-the-sculk-the-otherside",
+      "title": "All the Sculk: The Otherside",
+      "nav_title": "The Otherside",
+      "section": "players",
+      "order": 3,
+      "summary": "Rules of the unified Otherside dimension, all 21 core biomes grouped by habitat (plus opt-in 27-biome Beyond Deepest Dark expansion), resources, trees, and hazards."
+    },
+    {
+      "file": "LANDMARKS.md",
+      "slug": "all-the-sculk-landmarks",
+      "title": "All the Sculk: Landmarks",
+      "nav_title": "Landmarks",
+      "section": "players",
+      "order": 4,
+      "summary": "Every structure from Deeper and Darker, Call from the Depths, Arda's Sculks, and optional 0.3.0 integrations, with cavern placement, loot, host habitats, and spacing."
+    },
+    {
+      "file": "BOSSES.md",
+      "slug": "all-the-sculk-bosses",
+      "title": "All the Sculk: Bosses & Renewal",
+      "nav_title": "Bosses & Renewal",
+      "section": "players",
+      "order": 5,
+      "summary": "All seven core Otherside bosses (plus optional Ancient Fallen), first-fight triggers, rewards, and how to renew keys, arena cores, and temple vases."
+    },
+    {
+      "file": "MATERIALS.md",
+      "slug": "all-the-sculk-materials",
+      "title": "All the Sculk: Materials & Deduplication",
+      "nav_title": "Materials",
+      "section": "players",
+      "order": 6,
+      "summary": "Canonical ores and blocks in the Otherside, merged duplicate drops, look-alike Sculk Bone items, retired items, and 0.3.0 optional material bridges."
+    },
+    {
+      "file": "ITEMS_AND_RECIPES.md",
+      "slug": "all-the-sculk-items-and-recipes",
+      "title": "All the Sculk: Items and Recipes",
+      "nav_title": "Items & Recipes",
+      "section": "players",
+      "order": 7,
+      "summary": "Every item, changed crafting grid, renewal recipe, optional compat recipe, recipe book unlock, and tag added by All the Sculk."
+    },
+    {
+      "file": "ADVANCEMENTS.md",
+      "slug": "all-the-sculk-advancements",
+      "title": "All the Sculk: Advancements",
+      "nav_title": "Advancements",
+      "section": "players",
+      "order": 8,
+      "summary": "Step-by-step guide to the All the Sculk advancement tab from Ancient City ingredients to every boss, plus optional 0.3.0 integration milestones."
+    },
+    {
+      "file": "MUSIC.md",
+      "slug": "all-the-sculk-music",
+      "title": "All the Sculk: Music",
+      "nav_title": "Music",
+      "section": "players",
+      "order": 9,
+      "summary": "How the Otherside music director mixes habitat playlists, levels track loudness, fades at borders, and plays boss themes (including optional Ancient Fallen)."
+    },
+    {
+      "file": "JEI.md",
+      "slug": "all-the-sculk-jei",
+      "title": "All the Sculk: JEI Integration",
+      "nav_title": "JEI Integration",
+      "section": "players",
+      "order": 10,
+      "summary": "How to inspect Otherside Portal ignition, Boss Encounters, Boss Renewal, and Material Equalization inside JEI."
+    },
+    {
+      "file": "COMMANDS.md",
+      "slug": "all-the-sculk-commands",
+      "title": "All the Sculk: Commands",
+      "nav_title": "Commands",
+      "section": "pack-makers",
+      "order": 11,
+      "summary": "Operator diagnostic commands (/allthesculk status, material, arena, sample, scan, inventory) and player escape commands."
+    },
+    {
+      "file": "CONFIGURATION.md",
+      "slug": "all-the-sculk-configuration",
+      "title": "All the Sculk: Configuration",
+      "nav_title": "Configuration",
+      "section": "pack-makers",
+      "order": 12,
+      "summary": "Complete reference for allthesculk-common.toml, allthesculk-server.toml, and allthesculk-client.toml options and defaults."
+    },
+    {
+      "file": "MULTIPLAYER.md",
+      "slug": "all-the-sculk-multiplayer",
+      "title": "All the Sculk: Multiplayer and Servers",
+      "nav_title": "Multiplayer & Servers",
+      "section": "pack-makers",
+      "order": 13,
+      "summary": "Java 17 and client/server mod parity, optional integration server safety, per-player portal linking, shared boss arenas, and performance benchmarks."
+    },
+    {
+      "file": "UPGRADING.md",
+      "slug": "all-the-sculk-upgrading",
+      "title": "All the Sculk: Existing Worlds and Uninstalling",
+      "nav_title": "Existing Worlds",
+      "section": "pack-makers",
+      "order": 14,
+      "summary": "Adding All the Sculk to an existing save, how removed donor dimensions are handled safely, and backing up before changes."
+    },
+    {
+      "file": "PACK_AUTHORS.md",
+      "slug": "all-the-sculk-pack-authors",
+      "title": "All the Sculk: Pack Author Guide",
+      "nav_title": "Pack Authors",
+      "section": "pack-makers",
+      "order": 15,
+      "summary": "Overriding Otherside biome layouts, conditional compat packs, landmark spacing, material records, recipes, bonus loot, and music via data and resource packs."
+    },
+    {
+      "file": "INTEGRATIONS.md",
+      "slug": "all-the-sculk-integrations",
+      "title": "All the Sculk: Optional Integrations (0.3.0)",
+      "nav_title": "Integrations (0.3.0)",
+      "section": "pack-makers",
+      "order": 16,
+      "summary": "Compatibility matrix, progression routes, config toggles, and survival walkthrough for all 15 optional Forge 1.20.1 integrations."
+    },
+    {
+      "file": "DEPENDENCIES.md",
+      "slug": "all-the-sculk-dependencies",
+      "title": "All the Sculk: Dependencies and Pins",
+      "nav_title": "Dependencies",
+      "section": "reference",
+      "order": 17,
+      "summary": "Exact required upstream mod versions, optional archives, Forge dependency ranges, and archive SHA-256 checksums."
+    },
+    {
+      "file": "VERIFICATION.md",
+      "slug": "all-the-sculk-verification",
+      "title": "All the Sculk: Verification Evidence (0.3.0)",
+      "nav_title": "Verification",
+      "section": "reference",
+      "order": 18,
+      "summary": "25-profile GameTest matrix, five-seed sampling, cavern structure footprint scans, performance controls, and test boundaries."
+    },
+    {
+      "file": "MANIFEST.md",
+      "slug": "all-the-sculk-manifest",
+      "title": "All the Sculk: Content & Equalization Manifest",
+      "nav_title": "Content Manifest",
+      "section": "reference",
+      "order": 19,
+      "summary": "Complete reference table of all Otherside biomes, placed features, structures, mobs, material families, loot tables, and 0.3.0 optional integrations."
+    },
+    {
+      "file": "FAQ.md",
+      "slug": "all-the-sculk-faq",
+      "title": "All the Sculk: FAQ and Troubleshooting",
+      "nav_title": "FAQ & Troubleshooting",
+      "section": "players",
+      "order": 20,
+      "summary": "Answers to common portal, boss, renewal, duplicate item, existing-world, optional integration, and feature-order troubleshooting questions."
+    }
+  ]
+}

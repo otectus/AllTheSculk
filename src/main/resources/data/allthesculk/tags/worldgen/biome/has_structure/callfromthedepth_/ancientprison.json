@@ -4,9 +4,21 @@
     "#allthesculk:habitat/open_ground",
     "#allthesculk:habitat/soul_and_heat",
     "#allthesculk:habitat/wet_decay",
-    "callfromthedepth_:deepdepth",
-    "callfromthedepth_:deepmagma",
-    "callfromthedepth_:deeprot",
-    "callfromthedepth_:deepforest"
+    {
+      "id": "callfromthedepth_:deepdepth",
+      "required": false
+    },
+    {
+      "id": "callfromthedepth_:deepmagma",
+      "required": false
+    },
+    {
+      "id": "callfromthedepth_:deeprot",
+      "required": false
+    },
+    {
+      "id": "callfromthedepth_:deepforest",
+      "required": false
+    }
   ]
 }

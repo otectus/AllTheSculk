@@ -26,6 +26,8 @@ Where to find each landmark: [Landmarks](LANDMARKS.md). All amounts below are de
 
 **Where:** Deeper and Darker's Ancient Temple (open ground, especially the Deeplands).
 
+![Stalker boss emerging near an ancient vase pedestal inside a dark temple room](/screenshots/docs/all-the-sculk/stalker-boss-encounter.webp "Breaking natural ancient vases triggers the Stalker ambush encounter.")
+
 **First fight:** break the ancient vases that generated in the temple. About one vase in six is a trap; of those,
 about one in three releases a **Stalker** (the rest release sculk leeches). Vases you place yourself are always safe.
 No Stalkers on Peaceful.
@@ -53,8 +55,10 @@ temple is refused and not consumed.
 
 **Where:** Call from the Depths' Ancient Sacrificial Bastion (soul ground and woods).
 
+![Agony Soul winged boss floating above an amethyst-tiled bastion arena](/screenshots/docs/all-the-sculk/agony-soul-boss-arena.webp "The winged Agony Soul boss summoned with the Hollow Agony Key.")
+
 **First fight:** a chest in the bastion holds the **Agony key** (with golden apples and a transmutation note). Hold
-the key in your main hand and use it on the **Sacrificial stone**. The key is consumed.
+the key in your main hand and use it on the **Sacrificial stone**. The key is consumed. (`AltarGuard` inspects `event.getItemStack()`, so off-hand key clicks are also guarded against duplicate summons.)
 
 **Rewards:** Soul of agony, Great soul essence.
 
@@ -69,13 +73,17 @@ the key in your main hand and use it on the **Sacrificial stone**. The key is co
 
 Carry the hollow key anywhere in your inventory and **kill 40 hostile creatures in the Otherside** yourself. Each
 kill adds a soul; the item bar and tooltip show progress, with an action-bar message every quarter. At 40 it turns
-into an **Agony key** in the same slot. If you carry several hollow keys, they fill one at a time.
+into an **Agony key** in the same slot. If you carry several hollow keys, they fill one at a time. When *Deeper and
+Darker: Spellbooks* (or other ownable summons) is installed, kills made by your own summons credit you, while killing
+friendly player summons never grants souls.
 
 ---
 
 ## Injured Marble Guardian
 
 **Where:** Call from the Depths' Marble Forge (soul ground).
+
+![Injured Marble Guardian construct boss standing inside a sculk-overgrown amethyst sanctuary](/screenshots/docs/all-the-sculk/marble-guardian-boss-arena.webp "The Injured Marble Guardian inside its Marble Forge sanctuary.")
 
 **First fight:** a chest high in the forge holds the **Sorrow key** (with golden apples and a marble guard note). Use
 it on the **Sorrow stone** at the heart of the forge. The key is consumed.
@@ -127,6 +135,8 @@ Hostile mobs spawn in the dark, which is the point. When attuned, it becomes an 
 
 **Where:** Arda's Sculks' Sculk Golem's hall (open ground, woods and Arda's biomes).
 
+![Sculk Golem towering inside a subterranean sculk stone hall](/screenshots/docs/all-the-sculk/sculk-golem-boss-fight.webp "The armored Sculk Golem boss guarding its sunken hall.")
+
 **First fight:** the **Sculk Golem Spawner** in the hall wakes when a player comes within about 24 blocks, or when
 right-clicked (with a 15-second *Critical Awakening* countdown). The spawner is used up.
 
@@ -149,11 +159,15 @@ Right-click the core at any time to see its progress.
 
 **Where:** Arda's Sculks' Shadow Hunter's arena (woods, caverns and Arda's biomes).
 
+![Shadow Hunter boss stalking across a caged sculk grate arena](/screenshots/docs/all-the-sculk/shadow-hunter-boss-arena.webp "Shadow Hunter boss encounter inside its caged sculk arena.")
+
 **First fight:** the **Shadow Hunter Spawner** wakes when a player comes near, or on right-click. It is used up.
 
 **Rewards:** Sculkerite Long Sword, Deep Dark Upgrade Template.
 
 **Fight again: Dormant Shadow Core.** It appears where the spawner stood after the Hunter is gone.
+
+![Shadow Core renewal pedestal installed inside the cleared Shadow Hunter arena courtyard](/screenshots/docs/all-the-sculk/shadow-core-renewal-altar.webp "A Dormant Shadow Core waiting for trophy offerings and a dark vigil in the cleared arena.")
 
 1. **Offer 16 trophies of at least 4 kinds.** Right-click the core holding a stack; it takes what it needs and
    always keeps one place for each kind still missing, so one kind fills at most 13 places. Once that kind is in,
@@ -172,6 +186,8 @@ Right-click the core at any time to see its progress.
 ## Radioactive Warden
 
 **Where:** Arda's Sculks' Radioactive Warden's grove, in the Radioactive Balsa Forest.
+
+![Glowing green Radioactive Warden standing inside a toxic sculk ruins chamber](/screenshots/docs/all-the-sculk/radioactive-warden-boss.webp "The Radioactive Warden boss variant inside a wasteland chamber.")
 
 **First fight:** the **Radioactive Warden Spawner** wakes when a player comes near, or on right-click. It is used up.
 
@@ -195,7 +211,9 @@ Right-click the core at any time to see its progress.
 - **For everyone, forever.** Keys can be crafted again without limit, cores come back after every fight, lures work
   in every temple. A later group never depends on the first.
 - **No double summons.** A Call from the Depths altar refuses its key while that boss (any phase) is alive within
-  96 blocks; the key is kept.
+  96 blocks (`summonGuardRadius`); the key is kept. Echoing Lures also check this radius for an active Stalker, and in
+  the optional Beyond Deepest Dark merged profile the Ancient Fallen's Sacrificial Table enforces the same guard (minimum
+  16 blocks) plus an active-ritual lock.
 - **Cores are permanent.** They cannot be broken in survival, blown up or pushed. Their item forms exist for server operators and
   can only be placed inside the matching arena.
 - **Progress needs a loaded area.** The Shadow core's vigil, the Radioactive core's charge and the Golem core's
@@ -220,3 +238,20 @@ landmark: roughly 15 to 25 minutes of play plus materials from the same region, 
 
 Server owners can change every amount in `allthesculk-server.toml`, and pack makers can change the recipes and trophy,
 fuel and block tags ([Pack authors](PACK_AUTHORS.md)).
+
+---
+
+## Optional encounter: Ancient Fallen (`0.3.0`, Beyond Deepest Dark merged)
+
+When *Beyond Deepest Dark* is installed and the opt-in merged profile (`enableBeyondDeepestDarkMerge = true`) is active,
+the **Ancient Fallen** (`beyond_deepest_dark:ancientfallen`) joins the Otherside inside cavern-adapted **Ancient Tombs**
+(locatable with the repurposed Ancient Prism):
+
+- **Summon & rematch:** Use a **Purged Sacrifice** (`beyond_deepest_dark:purgedsacrifice`) on the tomb's **Sacrificial
+  Table** (`beyond_deepest_dark:sacrificialtable`). All the Sculk serializes the 10-second ritual, prevents double
+  summons while an Ancient Fallen or ritual is active within `max(16, summonGuardRadius)` blocks, and avoids server-wide
+  `/stopsound @a`.
+- **Non-destructive death & rewards:** Defeating the Ancient Fallen leaves the tomb arena intact for future rematches
+  (instead of overwriting blocks with `fallen_sword_death`) and drops 3 Liberated Souls, 3 Sculk Hearts, 2 Wardinium
+  Scraps, 2 Darkness Essences, and 500 experience, plus the *Soul and Flames* music disc once per world (tracked in
+  `WorldProfileData`). See [Optional integrations](INTEGRATIONS.md).

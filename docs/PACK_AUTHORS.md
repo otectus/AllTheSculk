@@ -50,6 +50,29 @@ biomes (also in `/allthesculk status`). To remove the warning, keep shared featu
 every Otherside biome, or add a placed feature of your own instead of reusing one the biomes already have. Other
 dimensions keep vanilla's behaviour.
 
+## Cavern structure placement (`allthesculk:cavern_jigsaw`)
+
+All 23 Call from the Depths and Arda's Sculks structures in the Otherside — plus optional `0.3.0` adapted structures
+from Dungeons And Villages (4), Spellbooks (`darkermagic:forgotten_portal`, 1), and opt-in merged Beyond Deepest Dark
+(8) — use `"type": "allthesculk:cavern_jigsaw"` with `"terrain_adaptation": "beard_box"` and an optional `"otherside"`
+placement object:
+
+| Field | Default | Range | Meaning |
+|---|---|---|---|
+| `min_floor_y` | `18` | integer | Lowest cavern floor Y scanned for placement. |
+| `max_floor_y` | `80` | integer | Highest cavern floor Y scanned for placement. |
+| `clearance` | `8` | `0`–`128` | Target open air headroom (in blocks) for full-headroom scoring. |
+| `floor_offset` | `-1` | `-64`–`64` | Vertical offset applied relative to the detected cavern floor (`sculk_outpost` sets `-2`). |
+| `min_y` | `6` | integer | Minimum allowed bottom Y of the placed structure bounding box. |
+| `max_y` | `114` | integer | Maximum allowed top/cap Y bound below the Otherside roof. |
+| `min_open_columns` | `3` | `0`–`9` | Minimum number of sampled columns (out of 9: center, 4 perimeter, 4 quadrants) that must have open air headroom. |
+| `require_perimeter_open` | `true` | boolean | Require at least one exterior cardinal perimeter column outside the bounding box to have open cavern headroom. |
+
+- **13 start template pools:** Start pools for Call and Arda landmarks strip `minecraft:air` from `minecraft:block_ignore`
+  so interior rooms and corridors carve cleanly into surrounding cavern rock instead of inheriting solid rock blocks.
+- **Carver replaceables (`#deeperdarker:otherside_carver_replaceables`):** `data/deeperdarker/tags/blocks/otherside_carver_replaceables.json`
+  appends Call and Arda stone/surface blocks (`required: false`) so Otherside cave carvers cut cleanly through donor biome terrain.
+
 ## Material records
 
 ```json
@@ -70,7 +93,39 @@ the ID (`examples/allthesculk_invalid_mapping_demo` demonstrates both kinds). Re
 mapping. The generation and award behaviour itself lives in the feature, recipe and loot-modifier files listed
 above, so an exemption changes both (see the sample pack).
 
-## Sample pack
+## Custom data-pack codecs and conditions
+
+Pack authors can reuse All the Sculk's registered serializers directly:
+
+- **Recipe / advancement condition (`allthesculk:config`):**
+  `{"type": "allthesculk:config", "option": "<name>"}` where `<name>` is one of the five `[content]` booleans in
+  `allthesculk-common.toml`: `echoShardSplit`, `alternativeSoulLamp`, `mixedMasonry`, `echoReliquary`, or `bonusLoot`.
+- **Additive loot modifier (`allthesculk:add_table`):**
+  `{"type": "allthesculk:add_table", "conditions": [...], "table": "<loot_table_id>", "chance_config": ""}` — rolls
+  `table` via `getRandomItemsRaw` (no re-entry) and appends drops. Optional `chance_config` accepts `""` (gated by
+  `bonusLoot`), `"dungeons_regional_supply"` (gated by `enableDungeonsAndVillages` + `dungeonsRegionalSupplyChance`), or
+  `"regrowth_ecological_bridge"` (gated by `enableRegrowth` + `regrowthEcologicalBridge`).
+- **Award canonicalization modifier (`allthesculk:canonical_award`):**
+  `{"type": "allthesculk:canonical_award", "conditions": [...], "mapping": {"<source_item>": "<canonical_item>"}}` —
+  replaces non-NBT stacks in matching non-block-drop loot tables while preserving counts; chains/cycles are rejected at
+  load.
+- **Empty-container structure processor (`allthesculk:fill_empty_container`):**
+  `{"processor_type": "allthesculk:fill_empty_container", "block": "<block_id>", "loot_table": "<loot_table_id>"}` —
+  assigns `loot_table` only to template containers of `block` that have no `LootTable` and no fixed `Items`.
+
+## Conditional built-in compatibility packs (`0.3.0`)
+
+In addition to `mod:allthesculk`, All the Sculk registers **12 modular built-in data packs** (`builtin_packs/compat_*`)
+via `AddPackFindersEvent` whenever their target mods and `config/allthesculk-common.toml` switches are active (`allthesculk:compat_dungeons_dd`, `compat_resonant_synthesis`, `compat_spellbooks`, `compat_cataclysm_progression`, `compat_cataclysm_netherite_removal`, `compat_delight`, `compat_emc_guard`, `compat_regrowth_ecology`, `compat_create_deep_dark`, `compat_sculk_horde`, `compat_beyond_deepest_dark_recipes`, `compat_beyond_deepest_dark_merged`).
+
+- User/server datapacks under `<world>/datapacks/` always load **above** every built-in `allthesculk:compat_*` pack and win on identical file paths.
+- **Cataclysm Netherite bypass overrides:** If your pack intentionally customizes `cataclysm:recipes/smithing/*.json` or tool upgrades, place your datapack override at the same path or set `cataclysmDeterministicNetheriteRemoval = false`.
+- **ProjectE overrides:** Place custom `pe_custom_conversions/*.json` in a world datapack (or set `emcPolicy = "PASSTHROUGH"`). `/allthesculk status verbose` automatically detects and reports any progression item receiving positive EMC under `PROTECTED`.
+- **Sculk Horde tags:** Extend or override `data/allthesculk/tags/entity_types/sculk_horde_allies.json` and `data/sculkhorde/tags/blocks/not_infestable.json` cleanly via standard tag merges.
+
+## Sample packs
+
+`examples/allthesculk_compat_overrides/` demonstrates overriding 0.3.0 compat dungeon supplies, Regrowth collectibles, and Sculk Horde ally entity tags.
 
 `examples/allthesculk_sample_overrides` (tested on a fresh world, seed 20261202):
 

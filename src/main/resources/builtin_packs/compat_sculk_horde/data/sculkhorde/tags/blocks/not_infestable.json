@@ -1,0 +1,49 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:reinforced_deepslate",
+    {
+      "id": "deeperdarker:otherside_portal",
+      "required": false
+    },
+    {
+      "id": "callfromthedepth_:depth_portal",
+      "required": false
+    },
+    {
+      "id": "sculks_of_arda:sculk_world_portal",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:ancient_vase",
+      "required": false
+    },
+    {
+      "id": "callfromthedepth_:stone_of_sacrificial",
+      "required": false
+    },
+    {
+      "id": "callfromthedepth_:corruptedstone",
+      "required": false
+    },
+    {
+      "id": "callfromthedepth_:darkstone",
+      "required": false
+    },
+    {
+      "id": "sculks_of_arda:sculk_golem_spawner",
+      "required": false
+    },
+    {
+      "id": "sculks_of_arda:shadow_hunter_spawner",
+      "required": false
+    },
+    {
+      "id": "sculks_of_arda:radioactive_warden_spawner",
+      "required": false
+    },
+    "allthesculk:dormant_golem_core",
+    "allthesculk:dormant_shadow_core",
+    "allthesculk:dormant_radioactive_core"
+  ]
+}

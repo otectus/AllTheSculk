@@ -1,0 +1,18 @@
+{
+  "structures": [
+    {
+      "structure": "pv:village_deeperdarker_echoing",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 5373248,
+    "spacing": 56,
+    "separation": 28,
+    "exclusion_zone": {
+      "other_set": "callfromthedepth_:deepvillage",
+      "chunk_count": 6
+    }
+  }
+}

@@ -1,8 +1,14 @@
 package com.otectus.allthesculk.test;
 
+import com.google.gson.JsonElement;
+import com.mojang.serialization.JsonOps;
 import com.otectus.allthesculk.AllTheSculk;
 import com.otectus.allthesculk.Upstream;
+import com.otectus.allthesculk.compat.Integrations;
+import com.otectus.allthesculk.diag.Status;
+import com.otectus.allthesculk.world.CavernJigsawStructure;
 import com.otectus.allthesculk.world.FeatureOrder;
+import com.otectus.allthesculk.world.OthersideGen;
 import net.minecraft.core.Holder;
 import net.minecraft.core.HolderSet;
 import net.minecraft.core.registries.Registries;
@@ -12,16 +18,24 @@ import net.minecraft.resources.ResourceKey;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.MinecraftServer;
 import net.minecraft.world.level.Level;
+import net.minecraft.world.level.NoiseColumn;
 import net.minecraft.world.level.biome.Biome;
 import net.minecraft.world.level.biome.FeatureSorter;
+import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.chunk.ChunkGenerator;
 import net.minecraft.world.level.levelgen.GenerationStep;
 import net.minecraft.world.level.levelgen.placement.PlacedFeature;
+import net.minecraft.world.level.levelgen.structure.Structure;
+import net.minecraft.world.level.levelgen.structure.TerrainAdjustment;
+import net.minecraft.world.level.levelgen.structure.pools.StructurePoolElement;
 import net.minecraftforge.gametest.GameTestHolder;
 import net.minecraftforge.gametest.PrefixGameTestTemplate;
 
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Map;
+import java.util.OptionalInt;
 import java.util.function.Function;
 
 /** The Otherside's feature order: identical to vanilla without a cycle, never a crash with one. */
@@ -132,6 +146,105 @@ public class WorldgenGameTests {
             rethrown = true;
         }
         h.assertTrue(rethrown, "other dimensions keep vanilla's behaviour");
+        h.succeed();
+    }
+
+    private static NoiseColumn column(int airFrom, int airTo) {
+        BlockState[] states = new BlockState[128];
+        for (int y = 0; y < 128; y++) {
+            states[y] = (y >= airFrom && y < airTo) ? Blocks.AIR.defaultBlockState() : Blocks.STONE.defaultBlockState();
+        }
+        return new NoiseColumn(0, states);
+    }
+
+    @GameTest(template = "platform")
+    public static void cavernJigsawRejectsSolidRockAndSelectsOpenCavern(GameTestHelper h) {
+        var placement = new CavernJigsawStructure.CavernPlacement(18, 80, 8, -1, 6, 114, 3, true);
+
+        // All-solid columns must be rejected rather than falling back to Y=49 inside stone.
+        NoiseColumn[] solid = new NoiseColumn[9];
+        for (int i = 0; i < 9; i++) solid[i] = column(-1, -1);
+        h.assertTrue(CavernJigsawStructure.chooseBottom(placement, solid, 0, 128, 20, 6, 114).isEmpty(),
+                "solid rock chunk must be rejected");
+
+        // Open center/interior with all 4 perimeter columns solid must be rejected when requirePerimeterOpen=true.
+        NoiseColumn[] sealed = new NoiseColumn[9];
+        sealed[0] = column(30, 50);
+        for (int i = 1; i <= 4; i++) sealed[i] = column(-1, -1);
+        for (int i = 5; i < 9; i++) sealed[i] = column(30, 50);
+        h.assertTrue(CavernJigsawStructure.chooseBottom(placement, sealed, 0, 128, 20, 6, 114).isEmpty(),
+                "sealed pocket without open perimeter must be rejected");
+
+        // Center + 1 perimeter + 2 interior columns open at Y=28..52 selects bottom 27 (floor 28 + offset -1).
+        NoiseColumn[] open = new NoiseColumn[9];
+        for (int i = 0; i < 9; i++) open[i] = column(-1, -1);
+        open[0] = column(28, 52);
+        open[1] = column(28, 52);
+        open[5] = column(28, 52);
+        open[6] = column(28, 52);
+        OptionalInt chosen = CavernJigsawStructure.chooseBottom(placement, open, 0, 128, 20, 6, 114);
+        h.assertTrue(chosen.isPresent() && chosen.getAsInt() == 27, "expected bottom 27, got " + chosen);
+
+        // Tall structure on a high floor (Y=70) clamps below max_y=114 (114 - 60 + 1 = 55) so bedrock roof is untouched.
+        NoiseColumn[] high = new NoiseColumn[9];
+        for (int i = 0; i < 9; i++) high[i] = column(-1, -1);
+        high[0] = column(70, 100);
+        high[2] = column(70, 100);
+        high[5] = column(70, 100);
+        high[6] = column(70, 100);
+        OptionalInt clamped = CavernJigsawStructure.chooseBottom(placement, high, 0, 128, 60, 6, 114);
+        h.assertTrue(clamped.isPresent() && clamped.getAsInt() == 55, "expected clamped bottom 55, got " + clamped);
+        h.succeed();
+    }
+
+    @GameTest(template = "platform")
+    public static void othersideStructuresUseBeardBoxAndClearAir(GameTestHelper h) {
+        MinecraftServer server = h.getLevel().getServer();
+        var structures = server.registryAccess().registryOrThrow(Registries.STRUCTURE);
+        int checked = 0;
+        for (Map.Entry<ResourceKey<Structure>, Structure> e : structures.entrySet()) {
+            ResourceLocation id = e.getKey().location();
+            if (!id.getNamespace().equals(Upstream.CALL) && !id.getNamespace().equals(Upstream.ARDA)) continue;
+            var holder = structures.getHolderOrThrow(e.getKey());
+            if (holder.is(OthersideGen.EXCLUDED)) continue;
+            h.assertTrue(e.getValue() instanceof CavernJigsawStructure, id + " must be CavernJigsawStructure");
+            CavernJigsawStructure cavern = (CavernJigsawStructure) e.getValue();
+            h.assertTrue(cavern.terrainAdaptation() == TerrainAdjustment.BEARD_BOX,
+                    id + " must use beard_box, got " + cavern.terrainAdaptation());
+            h.assertTrue(cavern.cavern().maxY() <= 114 && cavern.cavern().minY() >= 6,
+                    id + " y bounds unsafe: " + cavern.cavern());
+            h.assertTrue(cavern.cavern().minOpenColumns() >= 1, id + " must require open cavern columns");
+            for (StructurePoolElement el : cavern.startPool().value().getShuffledTemplates(h.getLevel().random)) {
+                JsonElement encoded = StructurePoolElement.CODEC.encodeStart(JsonOps.INSTANCE, el)
+                        .result().orElseThrow(() -> new AssertionError("failed to encode pool element for " + id));
+                h.assertTrue(!encoded.toString().contains("\"minecraft:air\""),
+                        id + " start pool still ignores minecraft:air: " + encoded);
+            }
+            checked++;
+        }
+        h.assertTrue(checked == 23, "expected 23 integrated structures, checked " + checked);
+        h.succeed();
+    }
+
+    @GameTest(template = "platform")
+    public static void othersideBiomesHaveOthersideCaveCarver(GameTestHelper h) {
+        var biomes = h.getLevel().getServer().registryAccess().registryOrThrow(Registries.BIOME);
+        var tag = biomes.getTag(Status.OTHERSIDE_BIOMES).orElseThrow();
+        ResourceLocation expectedCarver = new ResourceLocation(Upstream.DD, "cave");
+        int count = 0;
+        for (Holder<Biome> holder : tag) {
+            boolean hasCave = false;
+            for (var carver : holder.value().getGenerationSettings().getCarvers(GenerationStep.Carving.AIR)) {
+                if (carver.unwrapKey().map(k -> k.location().equals(expectedCarver)).orElse(false)) {
+                    hasCave = true;
+                    break;
+                }
+            }
+            h.assertTrue(hasCave, holder.unwrapKey().map(k -> k.location().toString()).orElse("?") + " missing deeperdarker:cave carver");
+            count++;
+        }
+        int expectedBiomes = Integrations.Entry.BEYOND_DEEPEST_DARK.isActive() ? 27 : 21;
+        h.assertTrue(count == expectedBiomes, "expected " + expectedBiomes + " Otherside biomes, checked " + count);
         h.succeed();
     }
 }

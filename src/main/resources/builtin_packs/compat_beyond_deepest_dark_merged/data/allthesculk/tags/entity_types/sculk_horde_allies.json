@@ -1,0 +1,49 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "beyond_deepest_dark:attractor",
+      "required": false
+    },
+    {
+      "id": "beyond_deepest_dark:fadedwarden",
+      "required": false
+    },
+    {
+      "id": "beyond_deepest_dark:outlander",
+      "required": false
+    },
+    {
+      "id": "beyond_deepest_dark:sculkhound",
+      "required": false
+    },
+    {
+      "id": "beyond_deepest_dark:sculkjellyfish",
+      "required": false
+    },
+    {
+      "id": "beyond_deepest_dark:ancientsculkjellyfish",
+      "required": false
+    },
+    {
+      "id": "beyond_deepest_dark:frozensculkjellyfish",
+      "required": false
+    },
+    {
+      "id": "beyond_deepest_dark:sculkfrog",
+      "required": false
+    },
+    {
+      "id": "beyond_deepest_dark:sculkserpent",
+      "required": false
+    },
+    {
+      "id": "beyond_deepest_dark:leper",
+      "required": false
+    },
+    {
+      "id": "beyond_deepest_dark:ancientcustodian",
+      "required": false
+    }
+  ]
+}

@@ -3,7 +3,13 @@
   "values": [
     "#allthesculk:habitat/soul_and_heat",
     "#allthesculk:habitat/temperate_woods",
-    "callfromthedepth_:lostsoulsbiome",
-    "callfromthedepth_:deepforest"
+    {
+      "id": "callfromthedepth_:lostsoulsbiome",
+      "required": false
+    },
+    {
+      "id": "callfromthedepth_:deepforest",
+      "required": false
+    }
   ]
 }

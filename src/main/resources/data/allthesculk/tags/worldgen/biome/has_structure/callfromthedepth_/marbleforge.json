@@ -2,6 +2,9 @@
   "replace": false,
   "values": [
     "#allthesculk:habitat/soul_and_heat",
-    "callfromthedepth_:lostsoulsbiome"
+    {
+      "id": "callfromthedepth_:lostsoulsbiome",
+      "required": false
+    }
   ]
 }

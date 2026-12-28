@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "beyond_deepest_dark:sacrificialtable",
+      "required": false
+    },
+    {
+      "id": "beyond_deepest_dark:ancientbinderstone",
+      "required": false
+    },
+    {
+      "id": "beyond_deepest_dark:ancientblindnessstone",
+      "required": false
+    },
+    {
+      "id": "beyond_deepest_dark:ancientvibrationstone",
+      "required": false
+    }
+  ]
+}

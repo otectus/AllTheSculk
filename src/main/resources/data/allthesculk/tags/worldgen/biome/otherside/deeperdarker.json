@@ -1,9 +1,21 @@
 {
   "replace": false,
   "values": [
-    "deeperdarker:deeplands",
-    "deeperdarker:overcast_columns",
-    "deeperdarker:echoing_forest",
-    "deeperdarker:blooming_caverns"
+    {
+      "id": "deeperdarker:deeplands",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:overcast_columns",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:echoing_forest",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:blooming_caverns",
+      "required": false
+    }
   ]
 }

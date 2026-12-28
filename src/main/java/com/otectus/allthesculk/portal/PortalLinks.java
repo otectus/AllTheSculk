@@ -94,12 +94,18 @@ public final class PortalLinks extends SavedData {
         PortalLinks data = new PortalLinks();
         for (Tag t : tag.getList("links", Tag.TAG_COMPOUND)) {
             CompoundTag e = (CompoundTag) t;
-            data.links.put(PortalKey.load(e.getCompound("from")), PortalKey.load(e.getCompound("to")));
+            Optional<PortalKey> from = PortalKey.tryLoad(e.getCompound("from"));
+            Optional<PortalKey> to = PortalKey.tryLoad(e.getCompound("to"));
+            if (from.isPresent() && to.isPresent()) data.links.put(from.get(), to.get());
         }
         for (Tag t : tag.getList("anchors", Tag.TAG_COMPOUND)) {
             CompoundTag e = (CompoundTag) t;
-            data.anchors.put(e.getUUID("player"),
-                    new Anchor(PortalKey.load(e.getCompound("origin")), PortalKey.load(e.getCompound("arrival"))));
+            if (!e.hasUUID("player")) continue;
+            Optional<PortalKey> origin = PortalKey.tryLoad(e.getCompound("origin"));
+            Optional<PortalKey> arrival = PortalKey.tryLoad(e.getCompound("arrival"));
+            if (origin.isPresent() && arrival.isPresent()) {
+                data.anchors.put(e.getUUID("player"), new Anchor(origin.get(), arrival.get()));
+            }
         }
         return data;
     }

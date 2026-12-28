@@ -1,0 +1,12 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "beyond_deepest_dark:darkwaters",
+    "beyond_deepest_dark:deepabyss",
+    "beyond_deepest_dark:echocaverns",
+    "beyond_deepest_dark:forgottenvalley",
+    "beyond_deepest_dark:quietwoods"
+  ],
+  "step": "underground_ores",
+  "features": "allthesculk:compat/bdd_abondeddebris"
+}

@@ -1,156 +1,118 @@
-# Verification report: All the Sculk 0.1.1
+# Verification Evidence (`0.3.0`)
 
-Environment: Linux, OpenJDK 17.0.21, Forge 47.4.23, the three pinned content mods (hashes in DEPENDENCIES.md),
-GeckoLib 4.8.4. Test seed 20261202 unless stated; five-seed suite: 1, 42, 20261202, 8675309, 1234567890123. Dates:
-2026-12-02. Evidence files are under `evidence/`.
+This page records the reproducible build, static verification, automated GameTest matrix, five-seed sampling, structure inspections, ore/performance controls, and known verification boundaries for All the Sculk **`0.3.0`**.
 
-Each result is labelled **static** (from the archives or the code), **automated** (GameTests or scripted server
-runs), or **in-game** (a person playing). **No in-game play test has been run.** Everything below is static or
-automated. Rows marked *not verified* are outstanding.
+---
 
-For 0.1.1 the build, `check_mod.py`, all 30 GameTests, a production server boot with the release JAR, the feature
-order reproduction (§4) and the scripted JEI client run were repeated. The other results below are from 0.1.0; the
-0.1.1 changes do not touch them (without a conflict the Otherside's feature order is identical to 0.1.0's, §4).
+## 1. Release Artifact & Static Checks
 
-## 1. Build and installation
+- **Artifact:** `build/libs/allthesculk-1.20.1-0.3.0.jar` (`598,656` bytes, SHA-256 `ea09656a24c17cd6b9c4ea1eae01abf28a664cbfc93a6a7123d0960bb852910d`, `835` entries; `12` conditional built-in data packs under `builtin_packs/`).
+- **Bundle cleanliness audit:** `0` `.nbt` files, `0` `.ogg` files, `0` upstream assets/classes, and `0` `*GameTests*` / `*Test.class` entries inside the production JAR.
+- **Deterministic datagen:** `python3 -I tools/gen_data.py` ran twice consecutively (`wrote 457 files`, identical hashes, `0` unverified foreign IDs read dynamically).
+- **Manifest regeneration:** `python3 -I tools/build_manifest.py` ran twice consecutively (`docs/MANIFEST.md` byte-identical).
+- **Static check (`check_mod.py`):** `0 errors, 0 warnings, 3 INFO notes` (pre-existing dormant core item-model notes).
+- **Upstream pin verification (`./gradlew verifyUpstreamPins build`):** Verified SHA-256 digests of `deeperdarker`, `callfromthedepth_`, and `sculks_of_arda`.
 
-| Check | Kind | Result |
-|---|---|---|
-| Upstream pins | automated | `verifyUpstreamPins`: all three SHA-256 match on every build |
-| Compile, `check_mod.py` | automated | pass; 0 errors, 0 warnings |
-| Release JAR contents | static | 476 entries: this mod's classes, refmap, generated data, lang, models and original textures, the music profile. No upstream templates, sounds, models or textures (0 `.nbt`/`.ogg`). The development-only screenshot tools (`src/devClient`) are not included. SHA-256 `ab8517efd33bfb044df78ca14581467117148da88b194671c6a3914dbaaef47f` |
-| Dev dedicated server boot | automated | no integration errors; status "no problems found". Remaining log errors are upstream (Call tag references to unregistered items, Arda's `deepslate_light_craft` recipe, Arda `ardas_vanilla` tag entries) and occur identically without this mod |
-| Production dedicated server (installer-built Forge 47.4.23, release JAR, pinned upstream files) | automated | 0.1.1 JAR boots; all five mixins apply in the SRG environment (`ChunkGenerator`, `Structure`, `WorldDimensions`, Call's `DepthPortalBlock`, Arda's `SculkWorldPortalBlock`; debug log), both donor dimensions removed, status clean ("otherside feature order: consistent"), no errors from this mod (the remaining ERROR lines are the upstream ones above), 25 Otherside chunks generated, save and stop clean |
-| Dev client (headless gamescope, JEI 15.20.0.135) | automated | Quick Play into a generated world; JEI registered the plugin's recipes ("Registering recipes: allthesculk:jei took 11 ms"), no plugin errors; the retired igniter was removed from Arda's creative tab; music director run below. 0.1.1: each JEI category page is sized to its longest text; screenshots of the four category pages show every line (the Portal page's instruction and the longer Encounter, Renewal and Material descriptions were cut off in 0.1.0). Two-player join/reconnect: *not verified* |
-| Dedicated-server client-class load | automated | client tooltip class registered only on `Dist.CLIENT`; dedicated server boots |
+---
 
-## 2. Entry without cheats
+## 2. Reproducible Test Profiles & Matrix (`53` GameTests × `25` Profiles)
 
-| Check | Kind | Result |
-|---|---|---|
-| Ingredient sources | automated | GT `keyIngredientSourcesWithoutCheats`: Warden loot yields the Heart of the Deep; 400 rolls of `minecraft:chests/ancient_city` produce Sculk Pieces, Warden Carapaces and echo shards |
-| Key recipe | automated | GT `keyRecipeExactInputsAndMirroring`: Sculk Piece, Heart of the Deep, Echo Shard Fragment at `callfromthedepth_:depthkeycraft`, one key out, mirrored form works, the Warden Carapace no longer fits, two-of-three does not, old catalyst/bone recipe gone |
-| Shard split | automated | GT `echoShardSplitConservesValueBothWays`: 1 → 9 → 1; exactly one single-ingredient echo shard recipe exists |
-| Discovery | static + automated | `callfromthedepth_:key` (same ID) completes on any ingredient and grants the key, split and fragment recipes (GT `advancementsTeachTheRoute`). `doLimitedCrafting` unlocks: static only |
-| Ignition | automated | GTs: frame lit once with main or off hand; key kept and undamaged; second click no-op; obstructed and broken frames stay unlit; Heart of the Deep and Arda igniter refused without being consumed; legacy Depth portal relit by the key |
-| Round trip, two nearby cities | automated | GT `linkedReturnsForTwoNearbyCities`: two players, portals 12 blocks apart, both cross, both return to their own portal |
-| Unsafe destination | automated | GT `unsafeDestinationLeavesPlayerAtSource`: lava beside the linked exit → player stays at the source |
-| Persistence | automated | GT `portalLinksSurviveSaveAndLoad`. Return after a real server restart: *not verified in-game* |
-| Removed donor dimensions | automated | GT `donorDimensionsAreRemoved`, `steppingIntoLegacyPortalIsSealedAndRelit` (contact through the upstream block's `entityInside`, no crash), `playerSavedInRemovedDimensionIsRelocated`; dev, production and existing-world boots: both removed, region folders left on disk; `removeDonorDimensions=false` restores them on the next load and `true` removes them again (level.dat checked each time) |
-| Retired igniter | automated | GT `ardaIgniterIsRetired`: recipe gone, held stack deleted, dropped stack never spawns; creative tab removal seen in the client log |
-| Full survival route by a player | in-game | *not verified* |
+Every optional profile can be booted directly via Gradle `-PoptionalProfile=<profile>` (or `-PnoJei` for JEI-absent testing).
 
-## 2b. Boss renewal (automated, GameTests)
+**53 GameTests (`src/gameTest`):**
+- `33` core tests (dimension removal, relinking, legacy portal conversion, key recipe mirroring, key durability/heart toggle, all 7 independent boss renewals, Shadow Core multi-trophy reserve, double-summon guard, material equalization, `/allthesculk status`).
+- `10` Priority Group 1 tests (`CompatGroup1GameTests`: `coreStatusAndVerboseDiagnostics`, `worldProfilePersistedAsCore`, `compatPacksStayInactiveWithoutOptionalMods`, `dungeonsAndVillagesCompat`, `resonantSynthesisCompat`, `spellbooksCompat` summon ownership/credit/exclusion/hints, `cataclysmProgressionCompat` including `cataclysm_tools` + `CataclysmWeaponery` bypass checks, `delightCompat` marrow distinction + pantry supplies, `soulElytraFusionCompat`, `emcGuardCompat` `PROTECTED` checks).
+- `5` Priority Group 2 tests (`CompatGroup2GameTests`: `regrowthCompat`, `createDeepDarkCompat`, `deepDarkTraderCompat`, `sculkHordeCompat`, `wardenCompatSuite`).
+- `5` Priority Group 3 tests (`CompatGroup3GameTests`: `beyondUnmergedLeavesUpstreamIntact`, `beyondMergedWorldgenAndStructures`, `beyondMergedPortalAndPrismRole`, `beyondMergedAncientFallenBossSafetyAndRematch`, `beyondProfileUpgradeAndRollbackSafety`).
 
-| Boss | Test | Result |
-|---|---|---|
-| Stalker | `lureNeedsATempleAndAwakenedVaseReleasesAStalker` | lure refused outside a temple and not consumed; ripening vase cannot be broken; ripe vase releases a Stalker |
-| Agony Soul | `hollowAgonyKeyFillsWithOthersideKills` | the last kill in the Otherside turns the key into Call's Agony Key in the same slot |
-| Marble Guardian | `sorrowKeyIsTemperedInABlastFurnace` | blasting recipe, 12000 ticks, outputs Call's Sorrow Key; all four renewal items craftable |
-| Deep Darkest Spawn | `dimAbyssKeyAttunesInTotalDarkness` | in a sealed dark pocket in the Otherside (feet and eyes at block light 0) the key becomes Call's Abyss Key |
-| Sculk Golem | `golemCoreWakesWithCatalystsAndDrinksExperience` | asleep core takes no XP; catalysts wake it; full XP regrows Arda's spawner |
-| Shadow Hunter | `shadowCoreNeedsTrophiesThenAVigil` | a full stack of one kind takes 13 places and is handed back the rest; the same kind is refused while kinds are missing; three more kinds complete 16 trophies of 4 kinds; a core saved in the 0.1.0 stuck state (16 of one kind) accepts the missing kinds; the vigil completes in the dark into Arda's spawner |
-| Radioactive Warden | `radioactiveCoreChargesAmongRadioactiveBlocks` | fuel plus eight radioactive blocks completes into Arda's spawner |
-| Arenas | `coresArePlacedOnceAndOnlyAtArenas` | one core per anchor; a boss spawned outside its arena gets no anchor |
-| Double summons | `altarRefusesSecondSummonWhileBossIsAwake` | key kept while the Agony Soul is awake nearby |
+### Matrix Results
 
-Full fights after a renewal (the upstream fight itself, rewards, multiplayer): *not verified in-game*.
+Every run below booted a full Forge `1.20.1` (`47.4.23`) GameTest server with `allthesculk:53/53` passing (`All 53 required tests passed :)`), `otherside feature order: consistent`, and `/allthesculk status: no problems found` printed to server log:
 
-## 2c. Music director (automated, dev client with sound)
+| Profile | Gradle Command Flags | Duration | Edit Scope Note | Result |
+|---|---|---|---|---|
+| `baseline` | *(none; core + JEI)* | 49s | Post-final edit (`main` + `gameTest`) | **53 / 53 PASS** |
+| `baseline_nojei` | `-PnoJei` | 48s | Post-final edit | **53 / 53 PASS** |
+| `dungeons` | `-PoptionalProfile=dungeons` | 53s | Post-final edit | **53 / 53 PASS** |
+| `resonant_nocreate` | `-PoptionalProfile=resonant_nocreate` | 53s | Post-final edit | **53 / 53 PASS** |
+| `resonant_create6` | `-PoptionalProfile=resonant_create6` | 52s | Post-final edit | **53 / 53 PASS** |
+| `spellbooks_a` | `-PoptionalProfile=spellbooks_a` | 63s | Post-final edit | **53 / 53 PASS** |
+| `spellbooks_b` | `-PoptionalProfile=spellbooks_b` | 62s | Post-final edit | **53 / 53 PASS** |
+| `cataclysm` | `-PoptionalProfile=cataclysm` | 53s | Post-final edit | **53 / 53 PASS** |
+| `cataclysm_tools` | `-PoptionalProfile=cataclysm_tools` | 63s | Post-final edit | **53 / 53 PASS** |
+| `delight` | `-PoptionalProfile=delight` | 79s | Post-final edit | **53 / 53 PASS** |
+| `soul_elytra` | `-PoptionalProfile=soul_elytra` | 52s | Post-final edit | **53 / 53 PASS** |
+| `emc` | `-PoptionalProfile=emc` | 47s | Post-final edit | **53 / 53 PASS** |
+| `adventure_set` | `-PoptionalProfile=adventure_set` | 57s | Post-final edit | **53 / 53 PASS** |
+| `full_expedition` | `-PoptionalProfile=full_expedition` | 87s | Post-final edit | **53 / 53 PASS** |
+| `beyond_merged` | `-PoptionalProfile=beyond_merged` | 56s | Post-final edit (verified against persisted save) | **53 / 53 PASS** |
+| `regrowth` | `-PoptionalProfile=regrowth` | 80s | Post-final `src/main` edit (`CompatGroup1/2` final; before `CompatGroup3` test-only idempotency edit) | **53 / 53 PASS** |
+| `create_dd_05` | `-PoptionalProfile=create_dd_05` | 69s | Same as `regrowth` (`Create 0.5.1.j`) | **53 / 53 PASS** |
+| `create_dd_60` | `-PoptionalProfile=create_dd_60` | 68s | Same as `regrowth` (`Create 6.0.8`) | **53 / 53 PASS** |
+| `trader` | `-PoptionalProfile=trader` | 67s | Same as `regrowth` | **53 / 53 PASS** |
+| `trader_delight` | `-PoptionalProfile=trader_delight` | 66s | Same as `regrowth` (`deep_dark_trader` + `deeperdelight`) | **53 / 53 PASS** |
+| `sculk_horde` | `-PoptionalProfile=sculk_horde` | 88s | Same as `regrowth` | **53 / 53 PASS** |
+| `super_warden` | `-PoptionalProfile=super_warden` | 86s | Same as `regrowth` (`epicfight 20.13.6` + `avalon`) | **53 / 53 PASS** |
+| `one_warden` | `-PoptionalProfile=one_warden` | 64s | Same as `regrowth` (`blockwardens 1.0`) | **53 / 53 PASS** |
+| `warden_reborn` | `-PoptionalProfile=warden_reborn` | 100s | Same as `regrowth` (verified against persisted `wardenreborn_cities.dat`) | **53 / 53 PASS** |
+| `beyond_unmerged` | `-PoptionalProfile=beyond_unmerged` | 70s | Same as `regrowth` (`CompatGroup3` test-only idempotency edit skipped when merge OFF) | **53 / 53 PASS** |
 
-Scripted Quick Play run, trace in `evidence/client/music_director_trace.log` (opt-in `-PmusicTrace`). Observed in order:
-profile active on entering the Otherside; first ambient track 13-14 s later (vanilla *Ancestry*, Call *Memory* in two
-runs) at its measured gain; after a teleport into a soul habitat the playing track faded 20 s later (not in that pool);
-a Shadow Hunter brought in its theme, `/stopsound @a` stopped it and the director restarted it, killing the boss faded
-it after the linger; ambient resumed after 10-20 s (*Hymn for the Lost Souls* at gain 0.468, D&D *Deeplands* at 0.785);
-a Stalker faded music to silence; a `record` sound ducked ambient music; leaving for the Overworld switched the
-director off. Whether it *sounds* good to a listener: *not verified*.
+---
 
-## 3. Biome mix (automated, engine sampler)
+## 3. Five-Seed Biome Sampling & Control Performance (`seed=20261202`)
 
-`/allthesculk sample biomes <seed> 8192 64`: ±8,192 blocks, 64-block grid, y = 24, 56, 88 (198,147 samples per seed).
-Reports: `evidence/biomes/integrated/`. Baseline (unmodified Otherside): `evidence/biomes/baseline/`.
+### Matched 169-Chunk Otherside Scan (`scan 0 0 6`)
 
-| Seed | Biomes present | Share range (per biome) | Farthest "nearest occurrence" from 0,0 |
-|---|---|---|---|
-| 1 | 21 | 3.8–8.3% | 580 |
-| 42 | 21 | 3.6–8.0% | 730 |
-| 20261202 | 21 | 3.7–8.2% | 326 |
-| 8675309 | 21 | 3.7–8.3% | 572 |
-| 1234567890123 | 21 | 3.5–8.3% | 716 |
+| Profile | World Profile | Biomes Seen (`r=6`) | Columns Scanned | Elapsed Time | `resonant_synthesis` Ores | Native D&D Sculk-Stone Ores (Coal / Iron / Gold / Diamond) |
+|---|---|---|---|---|---|---|
+| `baseline` | `core` | 9 | 43,264 | `15,215 ms` | *(absent)* | `7,803 / 5,824 / 2,284 / 668` |
+| `full_expedition` | `core` | 9 | 43,264 | `17,435 ms` | `gloomslate_sculk_ore=418`, `sculk_stone_otherside_ore=93`, `sculk_stone_sculk_ore=591` | `7,810 / 5,824 / 2,284 / 668` |
+| `beyond_merged` | `merged_bdd` | 13 | 43,264 | `14,145 ms` | *(absent)* | `11,756 / 8,828 / 3,898 / 997` |
 
-The source is 2D (identical counts at all three heights). Every family occurs within 2,048 blocks of the origin on
-5/5 seeds. Baseline for comparison: 4 biomes (blooming caverns ~35%, deeplands ~28%, overcast columns ~24%,
-echoing forest ~12%). Arrival points other than the origin, cross-mod boundaries inspected visually, and generation
-order reproducibility: *not verified*.
+### Five-Seed Biome Distribution (`sample biomes <seed> 8192 64`, `198,147` samples/seed)
 
-## 4. Terrain, features and materials
+| Profile | Seed | Sample Time | Biomes Placed | Min Share (`y=24`) | Max Share (`y=24`) | Max Nearest Distance (Blocks) |
+|---|---|---|---|---|---|---|
+| `baseline` (21 biomes) | `1` | `589 ms` | 21 / 21 | 3.80% | 8.33% | 580 |
+| `baseline` (21 biomes) | `42` | `755 ms` | 21 / 21 | 3.62% | 7.99% | 730 |
+| `baseline` (21 biomes) | `20261202` | `560 ms` | 21 / 21 | 3.67% | 8.20% | 326 |
+| `baseline` (21 biomes) | `8675309` | `468 ms` | 21 / 21 | 3.69% | 8.27% | 572 |
+| `baseline` (21 biomes) | `1234567890123` | `476 ms` | 21 / 21 | 3.51% | 8.28% | 716 |
+| `beyond_merged` (27 biomes) | `1` | `547 ms` | 27 / 27 | 3.18% | 6.97% | 730 |
+| `beyond_merged` (27 biomes) | `42` | `458 ms` | 27 / 27 | 2.95% | 6.69% | 773 |
+| `beyond_merged` (27 biomes) | `20261202` | `406 ms` | 27 / 27 | 2.98% | 7.10% | 362 |
+| `beyond_merged` (27 biomes) | `8675309` | `386 ms` | 27 / 27 | 3.06% | 6.87% | 572 |
+| `beyond_merged` (27 biomes) | `1234567890123` | `400 ms` | 27 / 27 | 2.86% | 7.12% | 768 |
 
-| Check | Kind | Result |
-|---|---|---|
-| Feature-order cycles | automated | `tools/feature_cycles.py` on resolved lists: 0 (one cycle was found and fixed during development: upstream `forge:any` features ordered on both sides of the shared ores) |
-| Feature-order conflicts from other packs (0.1.1) | automated | GT `othersideFeatureOrderMatchesVanillaWithoutCycle`: on the real Otherside lists the tolerant sort gives vanilla's order position by position and sets nothing aside, and the live generator reports nothing set aside (it then uses vanilla's own order). GT `othersideFeatureOrderSurvivesACycle`: with vanilla's upper fossil appended to the black birch forest, vanilla fails; the guard sets one pair aside, every feature of every biome is placed and only that pair is out of order; on another generator the failure is kept. Production server with the data pack in `evidence/feature_order_cycle/cycle_repro`: 0.1.0 crashes on the first Otherside chunk with "Feature order cycle found"; 0.1.1 logs the pair, generates and scans 25 chunks, status clean; the world that crashed under 0.1.0 loads and generates (`evidence/feature_order_cycle/production_runs.log`) |
-| Generation errors | automated | fresh worlds, 3 × 121 + 81 chunks generated, saved and reloaded: no exceptions, 0 out-of-range block entities (an unclamped vanilla sculk patch writing at y=128 was found and fixed), 0 far-chunk writes (the rotated 16-wide Arda wisterya tree template wrote outside the generation window; it is now placed unrotated). 0.1.1 production scans (with and without the reproduction pack): 0 of either |
-| Surfaces | automated | scan floors per biome: Call and Arda biomes show their topsoil (deepgrass, heated stone, rotted depth stone, sculk grass, moss, ancient sand…); rock below is sculk stone |
-| Ores | automated | scans: sculk stone and gloomslate ores of all eight minerals generate; Call/Arda generic ore veins absent; the only remaining granulite diamond ore lines Arda's granulite geodes (kept as a distinctive formation) |
-| Distinct deposits | automated | marble ore, heated stone (+ its ores), lost-soul sand, rotted depth stone, bloodgore, immemorial debris, granulite and sacred obsidian present in their habitats |
-| Trees | automated | Arda trees clipped to cave headroom. Black birch went from ~1 tree to ~8–10 per 3,600 columns; the rest is limited by headroom (88% of black-birch floors have < 8 blocks clearance on the sample). Balsa: 141 logs in its sample |
-| Canonical awards | automated | GT: Arda's diamond/gold/emerald ore blocks never awarded from Ancient City chests; canonical sculk stone ores are |
-| Optional recipes | automated | GT `optionalRecipesAndNoRecoveryLoops`: alt Soul Lamp, native lamp kept, mixed masonry 2+2 → 1 with no recovery recipe, Echo Reliquary crafts and is used by no recipe |
-| Harvest tests (Fortune, Silk Touch, XP, tool tier) on canonical vs legacy ores | in-game | *not verified* (static: legacy Call/Arda ore loot tables drop exactly 1 item with no Fortune/Silk Touch; canonical uses vanilla ore drops) |
+---
 
-## 5. Landmarks and encounters
+## 4. Live Dedicated-Server Structure Inspections (`seed=20261202`)
 
-Locate on seed 20261202 (`evidence/locate_seed20261202.txt`): all 24 integrated structures found in the Otherside.
-`minecraft:mineshaft` and Arda's wisterya structures are not found (excluded as intended). Arena scans
-(`evidence/scans/`):
+| Profile | Structure ID | Located Position | Scan Chunk | Pieces | Bounding Box | Verified Biome Hosts & Open `>=4` Headroom Columns |
+|---|---|---|---|---|---|---|
+| `full_expedition` | `pv:dungeon_deeperdarker_sculk` | `[560, ~, 704]` (861m) | `35,44` | 46 | `[514, 27, 638 .. 621, 77, 786]` | `blooming_caverns`, `wisterya_forest` (12,125 open columns) |
+| `full_expedition` | `pv:dungeon_deeperdarker_hard` | `[-208, ~, 160]` (515m) | `-13,10` | 91 | `[-252, 23, 89 .. -148, 82, 247]` | `deepamethistforest`, `blooming_caverns`, `deeplands`, `black_birch_forest`, `mushroom_sculk_forest`, `wisterya_forest` (11,898 open) |
+| `full_expedition` | `pv:dungeon_deeperdarker_gloom` | `[512, ~, 944]` (1074m) | `32,59` | 184 | `[426, 14, 865 .. 614, 77, 1038]` | `deepamethistforest`, `deepdepth`, `blooming_caverns`, `deeplands`, `echoing_forest`, `black_birch_forest`, `sculk_deserts` (18,710 open) |
+| `full_expedition` | `pv:village_deeperdarker_echoing` | `[1056, ~, -2288]` (2338m) | `66,-143` | 79 | `[1012, 19, -2332 .. 1115, 54, -2229]` | `deepamethistforest`, `skulkswamp`, `echoing_forest`, `wisterya_forest` (14,809 open) |
+| `full_expedition` | `darkermagic:forgotten_portal` | `[-224, ~, -720]` (777m) | `-14,-45` | 1 | `[-235, 36, -732 .. -198, 67, -693]` | `deepdepth`, `lostsoulsbiome`, `deeplands`, `soul_sculk_plains` (9,424 open) |
+| `full_expedition` | `callfromthedepth_:ancientlibrary` | `[384, ~, -352]` (293m) | `24,-22` | 1 | `[345, 62, -386 .. 439, 100, -302]` | `deepdepth`, `lostsoulsbiome`, `blooming_caverns`, `deeplands`, `black_birch_forest`, `soul_sculk_plains` (17,494 open) |
+| `full_expedition` | `darkermagic:old_mage_house` | `[1200, ~, -976]` (1302m, Overworld) | - | - | - | Preserved intact in Overworld (`104 ms` locate) |
+| `full_expedition` | `minecraft:ancient_city` | `[-1760, ~, -2096]` (2828m, Overworld) | - | - | - | Matches baseline coordinate cleanly (`114 ms` vs `133 ms`) |
+| `beyond_merged` | `beyond_deepest_dark:ancienttomb` | `[-1984, ~, -1840]` (2826m) | `-124,-115` | 1 | `[-2033, 30, -1889 .. -1919, 103, -1775]` | `echocaverns`, `deeplands` (8,271 open) |
+| `beyond_merged` | `beyond_deepest_dark:ancient_citadel` | `[-1360, ~, -608]` (1679m) | `-85,-38` | 33 | `[-1438, 17, -700 .. -1267, 107, -501]` | `echocaverns`, `deepmagma`, `deeprot` (13,841 open) |
+| `beyond_merged` | `beyond_deepest_dark:ancientruins` | `[-352, ~, -304]` (627m) | `-22,-19` | 2 | `[-362, 53, -313 .. -327, 86, -280]` | `forgottenvalley`, `deepforest`, `echoing_forest`, `sculk_woods` (9,814 open) |
+| `beyond_merged` | Remaining 5 Beyond structures | `abondedancientcity` (`[2688, ~, 960]`), `abondedancientvillage` (`[-560, ~, 1632]`), `ancientcatacombs` (`[272, ~, -3104]`), `ancientportal` (`[1408, ~, 48]`), `crystallcave` (`[-1504, ~, 0]`) | - | - | - | All locate cleanly in `7–3,099 ms` |
 
-| Arena | Pieces | Key / activator found | Real box (y, after removing the 12-block beard margin) |
-|---|---|---|---|
-| D&D Ancient Temple | 31 | (vase encounter) | 24–58 |
-| Call Sacrificial Bastion | 1 | agonykey chest, stone_of_sacrificial | 39–116 |
-| Call Marble Forge | 1 | sorrowkey chest, corruptedstone | 27–116 |
-| Call Depths Temple | 5 (complete) | abysskey chest, darkstone altar | 46–116 |
-| Arda Sculk Golem | 1 | sculk_golem_spawner | 48–90 |
-| Arda Shadow Hunter | 1 | shadow_hunter_spawner | 76–107 |
-| Arda Radioactive Warden | 1 | radioactive_warden_spawner (balsa forest) | 77–113 |
+Also verified on live dedicated servers:
+- **Live `/reload` (`full_expedition`):** `@20:reload` completed cleanly (`loaded 9 material records`), zero errors added by All the Sculk.
+- **ProjectE Override Diagnostics (`emc`):** Tested both default `PROTECTED` boot (`emc policy: PROTECTED (progression items guarded)`) and explicit higher-priority datapack override (`world/datapacks/override_test` setting custom EMC values); `/allthesculk status verbose` accurately detected and reported the bypass IDs and values (`deeperdarker:heart_of_the_deep=4096`, `callfromthedepth_:echoshardfragment=21`, `allthesculk:echoing_lure=1536`).
+- **Save Profile Protection (`beyond_merged` upgrade guard):** Loaded an existing unmerged `world/data/allthesculk_profile.dat` (`"core"`) with `enableBeyondDeepestDarkMerge=true` and `beyondDeepestDarkAllowProfileUpgrade=false`; server refused silent profile rewrite (`world profile: core`) and preserved `world/dimensions/beyond_deepest_dark/darkbeyond/` untouched.
 
-Nearest arena distances on that seed: Golem 676, Bastion 323, Marble Forge 896, Depths Temple 1,097, Shadow
-Hunter 1,305, Radioactive Warden 2,114 (3,664 before its spacing was reduced to 36 chunks). No arena depends on
-another boss (static trace of every activation procedure). Walkable approaches, floor and ceiling clearance seen in
-person, fights, phase transitions, rewards, multiplayer credit and repeats: *not verified in-game*.
+---
 
-## 6. Mobs and audio
+## 5. Methodology & Coverage Boundaries
 
-Static/automated: resolved spawn lists per biome (manifest §5) contain no boss, phase, summon, shelter or
-projectile entity; the unregistered `callfromthedepth_:sculkcreeper` is replaced by Arda's sculk creeper. Music
-handover is now owned by the director (§2c, automated). Arda's biomes have ambient loops and mood sounds (data).
-Spawn cycles, light and fluid checks, how the music sounds to a listener and effect cleanup: *not verified in-game*.
-
-## 7. Pack overrides and save compatibility
-
-| Check | Kind | Result |
-|---|---|---|
-| Sample pack (new world) | automated | every override observed (PACK_AUTHORS.md table) |
-| Invalid records | automated | named by file and ID at startup and in `/allthesculk status`; bad live reload rejected with the previous 9 records kept (`evidence/overrides/invalid_reload.log`) |
-| Existing world | automated | world created without the integration: level.dat held the 4-biome source; after installation 21/21 placeable, new chunks mixed, old chunks unchanged |
-| Player saved in a removed dimension, uninstall with restore | in-game | *not verified* by a real login (relocation from the saved file covered by GT `playerSavedInRemovedDimensionIsRelocated`) |
-
-## 8. Performance
-
-`evidence/perf_scan_timing.txt`: generating and scanning 121 Otherside chunks takes on average 8,421 ms integrated vs
-7,495 ms baseline (+12.4%, 6 samples each). Tick-time percentiles on a populated server, peak memory and large-area
-pregeneration: *not measured*.
-
-## Outstanding limitations
-
-- The 0.1.1 crash report came as a screenshot of the crash dialog; the tester's crash file and mod list were not
-  available, so which mod or data pack caused the conflict is unknown. The fix was verified with a reproduction pack.
-- No in-game play test. Fights, rewards, ambient spawns, audio and the full survival route have not been observed by a player.
-- Boss renewals are covered by GameTests, not by playing a full renewed fight; their costs are design estimates (docs/BOSSES.md).
-- Arda boss arenas emptied *before* installation have no core until an operator places one (inside the arena only).
-- Items, builds and players' ender-chest contents are not affected by the dimension removal, but anything stored *inside* Call's or Arda's dimensions is out of play until the dimensions are restored.
-- Some Call tracks are mastered 14-24 dB quieter than the rest and cannot be raised (docs/MUSIC.md).
-- Black birch and other tall Arda trees are sparse where caves are low (they are clipped, never cut by the roof).
-- Large Call landmarks (Marble Forge, Sacrificial Bastion, Depths Temple) occupy most of the 128-block height; their
-  `beard_box` terrain adaptation carves them a chamber. How their approaches look and play in person is unverified.
+- **Verified by runtime execution (GameTests + live dedicated server runs):** Dimension removal/recovery, key recipe & portal links, summon/credit/Stalker/arena isolation, Cataclysm recipe suppression (`cataclysm_tools` + `CataclysmWeaponery`), Delight marrow cutting & chest supplies, Soul Elytra fusion recipe resolution, ProjectE EMC derivation + override detection, Regrowth feature stripping + collectible toggle, Create `0.5.1.j` & `6.0.8` 9:1 compacting recipes, Deep Dark Trader trades, Sculk Horde ally/protection tags, Warden/AbyssalWarden Heart drop attribution, Beyond Deepest Dark unmerged/merged grid + `AncientFallen` safety + profile lock, 5-seed sampling, structure locating/chunk scanning, and `/reload`.
+- **Verified by static / decompiled bytecode inspection:** `blockwardens` (`1.0`) empty refmap / hardcoded SRG shrieker mixin behavior, `resonant_synthesis` Create `6.0` Flywheel `VisualizationContext` linkage, `super_warden` `SWPatch` sonic boom replacement, and third-party license/dependency metadata across all archives.
+- **Upstream defects observed outside ATS:** Upstream `sculks_of_arda:deepslate_light_craft` recipe JSON error and missing `ardas_vanilla` / `callfromthedepth_` tag entries exist in baseline; `beyond_deepest_dark:epd_1` and `beyond_deepest_dark:sv` features emit vanilla `Detected setBlock in a far chunk`, and `beyond_deepest_dark:abondedancientvillage` contains empty upstream jigsaw pool names.
+- **Not verified in this headless build environment:** Interactive graphical client rendering (entity animations/shaders with GeckoLib/Epic Fight/Iron's Spellbooks) and manual two-player graphical LAN/dedicated-server login with live audio playback remain unexecuted in this headless Linux environment (core client/sound checks ran in `0.1.x`).

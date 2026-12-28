@@ -1,0 +1,23 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "A",
+    "A"
+  ],
+  "key": {
+    "A": {
+      "item": "resonant_synthesis:deeper_alloy"
+    }
+  },
+  "result": {
+    "item": "resonant_synthesis:deeper_shaft",
+    "count": 8
+  }
+}

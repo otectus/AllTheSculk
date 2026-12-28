@@ -1,0 +1,29 @@
+{
+  "replace": true,
+  "comment": "Zeroes progression-skipping stacks after inheritance under ATS PROTECTED policy.",
+  "values": {
+    "after": {
+      "deeperdarker:heart_of_the_deep": "free",
+      "callfromthedepth_:depth": "free",
+      "sculks_of_arda:sculk_world": "free",
+      "sculks_of_arda:sculk_piece": "free",
+      "callfromthedepth_:echoshardfragment": "free",
+      "deeperdarker:warden_upgrade_smithing_template": "free",
+      "deeperdarker:ancient_vase": "free",
+      "callfromthedepth_:agonykey": "free",
+      "callfromthedepth_:sorrowkey": "free",
+      "callfromthedepth_:abysskey": "free",
+      "allthesculk:hollow_agony_key": "free",
+      "allthesculk:unforged_sorrow_key": "free",
+      "allthesculk:dim_abyss_key": "free",
+      "allthesculk:echoing_lure": "free",
+      "allthesculk:golem_core": "free",
+      "allthesculk:shadow_core": "free",
+      "allthesculk:radioactive_core": "free",
+      "sculks_of_arda:sculk_golem_spawner": "free",
+      "sculks_of_arda:shadow_hunter_spawner": "free",
+      "sculks_of_arda:radioactive_warden_spawner": "free",
+      "minecraft:spawner": "free"
+    }
+  }
+}

@@ -2,6 +2,7 @@ package com.otectus.allthesculk.boss;
 
 import com.otectus.allthesculk.Feedback;
 import com.otectus.allthesculk.Upstream;
+import com.otectus.allthesculk.compat.SpellbooksCompat;
 import net.minecraft.core.BlockPos;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.sounds.SoundEvents;
@@ -32,7 +33,9 @@ public final class KeyAttunement {
     public static void onDeath(LivingDeathEvent event) {
         LivingEntity victim = event.getEntity();
         if (victim.level().isClientSide || !(victim instanceof Enemy) || !victim.level().dimension().equals(Upstream.OTHERSIDE)) return;
-        if (!(event.getSource().getEntity() instanceof ServerPlayer player)) return;
+        if (SpellbooksCompat.isPlayerSummon(victim)) return;
+        ServerPlayer player = SpellbooksCompat.resolveKillCreditPlayer(event.getSource());
+        if (player == null) return;
         charge(player, RenewalItem.Kind.AGONY, 1);
     }
 
